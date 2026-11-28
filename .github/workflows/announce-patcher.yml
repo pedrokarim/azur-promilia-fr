@@ -2,7 +2,9 @@ name: Annoncer les versions du patcher sur Discord
 
 on:
   release:
-    types: [published]
+    # « released » : une release stable publiée, ou une version d’essai passée en stable.
+    # Une version d’essai seule ne déclenche rien.
+    types: [released]
   workflow_dispatch:
 
 permissions: {}
