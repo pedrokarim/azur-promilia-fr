@@ -21,8 +21,6 @@ Avant une mise à jour du jeu, ferme-le et clique sur « Désinstaller ». Une
 
 PedroKarim assure la maintenance du patcher français. Pour signaler un problème, rejoins [le Discord Ascencia Realms](https://discord.gg/rTd95UpUEb).
 
-Le launcher se traduit à part, avec [azur-promilia-fr-launcher](https://github.com/pedrokarim/azur-promilia-fr-launcher).
-
 ## Organisation
 
 | Fichier | Rôle |
