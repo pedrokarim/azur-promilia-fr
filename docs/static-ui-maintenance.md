@@ -15,7 +15,7 @@ Remplacer la table dans le bundle actuel puis compresser le bundle. Compléter l
 
 Pour le pack de la couche de mise à jour, recalculer le CRC du segment Unity et celui de l’archive dans le manifeste. Sur ce build, le CRC du segment se trouve à l’offset 8 d’un enregistrement `Bundle` de 56 octets. Celui de l’archive se trouve à l’offset 44 d’un enregistrement `PackRes` de 48 octets. Recalculer le MD5 du manifeste.
 
-Tester l’archive, le manifeste et le fichier `.hash` ensemble sur une copie du jeu. À partir de la 1.2.1, le patcher distribue le segment Unity traduit dans `static-fr/menu.bundle` et ses repères dans `static-fr/menu-patch.json`. Il vérifie le SHA‑256 de l’archive d’origine et les CRC du manifeste actif, puis reconstruit les trois fichiers sur place.
+Tester l’archive, le manifeste et le fichier `.hash` ensemble sur une copie du jeu. Depuis la 1.4.0, le patcher distribue chaque segment Unity modifié (la table des menus et les prefabs de [mise en page](ui-layout.md)) dans `static-fr/`, avec la liste `static-fr/segments.json`. La 1.2.1 à la 1.3.1 n’avaient qu’un segment, `menu.bundle`, décrit par `menu-patch.json`. Il vérifie le SHA‑256 de l’archive d’origine et les CRC du manifeste actif, puis reconstruit les trois fichiers sur place.
 
 Le client possède aussi une copie intégrée dans `StreamingAssets/.res/default_package`. Elle a son propre manifeste. Le pack de la couche de mise à jour ne couvre que cette couche. Un libellé japonais sur un écran qui charge la copie intégrée demande une vérification distincte.
 

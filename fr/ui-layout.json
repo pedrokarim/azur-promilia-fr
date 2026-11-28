@@ -1,0 +1,440 @@
+{
+  "build": "3273853",
+  "about": "Règles de mise en page du pack français, voir docs/ui-layout.md.",
+  "assets": {
+    "assets/resourcesassets/ui/pages/dialogue/dialogwindow.prefab": [
+      {
+        "object": "*/BlackNode/BlackText",
+        "text": {
+          "m_enableWordWrapping": 1
+        },
+        "why": "Narration sur écran noir : le texte revient à la ligne au lieu de sortir de l'écran."
+      }
+    ],
+    "assets/resourcesassets/ui/pages/dialogue/pagestory.prefab": [
+      {
+        "object": "*/BlackNode/BlackText",
+        "text": {
+          "m_enableWordWrapping": 1
+        },
+        "why": "Narration sur écran noir : le texte revient à la ligne au lieu de sortir de l'écran."
+      }
+    ],
+    "assets/resourcesassets/ui/commonmodules/interact/cellcommondialogbuttonshort.prefab": [
+      {
+        "object": "*/Bar/*/txt_content",
+        "text": {
+          "m_enableAutoSizing": 1,
+          "m_fontSizeMin": 15,
+          "m_fontSizeMax": 22
+        },
+        "why": "Choix de dialogue : le texte rétrécit au lieu d'être coupé."
+      }
+    ],
+    "assets/resourcesassets/ui/pages/dialogue/dialogbuttonitem.prefab": [
+      {
+        "object": "*/Bar/*/txt_content",
+        "text": {
+          "m_enableAutoSizing": 1,
+          "m_fontSizeMin": 14,
+          "m_fontSizeMax": 22
+        },
+        "why": "Choix de dialogue : le texte rétrécit au lieu d'être coupé."
+      }
+    ],
+    "assets/resourcesassets/ui/pages/interactive/celldialogueinteractbtn.prefab": [
+      {
+        "object": "*/Bar/*/txt_content",
+        "text": {
+          "m_enableAutoSizing": 1,
+          "m_fontSizeMin": 14,
+          "m_fontSizeMax": 22
+        },
+        "why": "Choix de dialogue : le texte rétrécit au lieu d'être coupé."
+      }
+    ],
+    "assets/resourcesassets/ui/pages/gift/cellinteractitem.prefab": [
+      {
+        "object": "*/Bar/txt_content",
+        "text": {
+          "m_enableAutoSizing": 1,
+          "m_fontSizeMin": 14,
+          "m_fontSizeMax": 24.3
+        },
+        "why": "Choix de dialogue : le texte rétrécit au lieu d'être coupé."
+      }
+    ],
+    "assets/resourcesassets/ui/pages/challengepage/cellchallenge.prefab": [
+      {
+        "object": "cellChallenge/txt_content",
+        "text": {
+          "m_enableWordWrapping": 1
+        },
+        "why": "Objectifs de défi : retour à la ligne, la cellule grandit en hauteur au lieu de laisser la phrase traverser l'écran."
+      }
+    ],
+    "assets/resourcesassets/ui/pages/challengepage/pagechallengemain.prefab": [
+      {
+        "object": "pageChallengeMain/cell/cellChallenge_*/txt_content",
+        "text": {
+          "m_enableWordWrapping": 1
+        },
+        "why": "Objectifs de défi : retour à la ligne, la cellule grandit en hauteur au lieu de laisser la phrase traverser l'écran."
+      }
+    ],
+    "assets/resourcesassets/ui/commonmodules/unit/moduleselectpet.prefab": [
+      {
+        "object": "*/btn_Compare/txt_content",
+        "text": {
+          "m_enableAutoSizing": 1,
+          "m_fontSizeMin": 14,
+          "m_fontSizeMax": 24,
+          "m_characterSpacing": 0
+        },
+        "why": "Boutons Comparer et Recommandé : espacement japonais retiré, le texte rétrécit si besoin."
+      }
+    ],
+    "assets/resourcesassets/ui/pages/heropanel/pagewearpet.prefab": [
+      {
+        "object": "*/btn_Compare/txt_content",
+        "text": {
+          "m_enableAutoSizing": 1,
+          "m_fontSizeMin": 14,
+          "m_fontSizeMax": 24,
+          "m_characterSpacing": 0
+        },
+        "why": "Boutons Comparer et Recommandé : espacement japonais retiré, le texte rétrécit si besoin."
+      }
+    ],
+    "assets/resourcesassets/ui/pages/accessory/moduleaccessorybagcontent.prefab": [
+      {
+        "object": "*/btn_compContent/txt_content",
+        "text": {
+          "m_enableAutoSizing": 1,
+          "m_fontSizeMin": 14,
+          "m_characterSpacing": 0
+        },
+        "why": "Boutons Comparer et Recommandé : espacement japonais retiré, le texte rétrécit si besoin."
+      },
+      {
+        "object": "*/btn_EquipRecommend/txt_content",
+        "text": {
+          "m_enableAutoSizing": 1,
+          "m_fontSizeMin": 14,
+          "m_fontSizeMax": 26,
+          "m_characterSpacing": 0
+        },
+        "why": "Boutons Comparer et Recommandé : espacement japonais retiré, le texte rétrécit si besoin."
+      }
+    ],
+    "assets/resourcesassets/ui/pages/accessory/pageaccessorybag.prefab": [
+      {
+        "object": "*/btn_compContent/txt_content",
+        "text": {
+          "m_enableAutoSizing": 1,
+          "m_fontSizeMin": 14,
+          "m_characterSpacing": 0
+        },
+        "why": "Boutons Comparer et Recommandé : espacement japonais retiré, le texte rétrécit si besoin."
+      },
+      {
+        "object": "*/btn_EquipRecommend/txt_content",
+        "text": {
+          "m_enableAutoSizing": 1,
+          "m_fontSizeMin": 14,
+          "m_fontSizeMax": 26,
+          "m_characterSpacing": 0
+        },
+        "why": "Boutons Comparer et Recommandé : espacement japonais retiré, le texte rétrécit si besoin."
+      }
+    ],
+    "assets/resourcesassets/ui/pages/soulessence/pageaccessorysoulessencelistcontent.prefab": [
+      {
+        "object": "*/btn_compContent/txt_content",
+        "text": {
+          "m_enableAutoSizing": 1,
+          "m_fontSizeMin": 14,
+          "m_characterSpacing": 0
+        },
+        "why": "Boutons Comparer et Recommandé : espacement japonais retiré, le texte rétrécit si besoin."
+      },
+      {
+        "object": "*/btn_EquipRecommend/txt_content",
+        "text": {
+          "m_enableAutoSizing": 1,
+          "m_fontSizeMin": 14,
+          "m_fontSizeMax": 26,
+          "m_characterSpacing": 0
+        },
+        "why": "Boutons Comparer et Recommandé : espacement japonais retiré, le texte rétrécit si besoin."
+      }
+    ],
+    "assets/resourcesassets/ui/pages/soulessence/pageaccessorysoulessenceequipment.prefab": [
+      {
+        "object": "*/btn_Skill/txt_content",
+        "text": {
+          "m_enableAutoSizing": 1,
+          "m_fontSizeMin": 14,
+          "m_fontSizeMax": 24,
+          "m_characterSpacing": 0,
+          "m_lineSpacing": 0
+        },
+        "why": "Boutons Comparer et Recommandé : espacement japonais retiré, le texte rétrécit si besoin. Interligne japonais négatif remis à 0."
+      },
+      {
+        "object": "*/btn_Compare/txt_content",
+        "text": {
+          "m_enableAutoSizing": 1,
+          "m_fontSizeMin": 14,
+          "m_fontSizeMax": 24,
+          "m_characterSpacing": 0,
+          "m_lineSpacing": 0
+        },
+        "why": "Boutons Comparer et Recommandé : espacement japonais retiré, le texte rétrécit si besoin. Interligne japonais négatif remis à 0."
+      },
+      {
+        "object": "*/btn_EquipRecommend/txt_content",
+        "text": {
+          "m_enableAutoSizing": 1,
+          "m_fontSizeMin": 14,
+          "m_fontSizeMax": 26,
+          "m_characterSpacing": 0,
+          "m_lineSpacing": 0
+        },
+        "why": "Boutons Comparer et Recommandé : espacement japonais retiré, le texte rétrécit si besoin. Interligne japonais négatif remis à 0."
+      }
+    ],
+    "assets/resourcesassets/ui/pages/formation/cellformationhud.prefab": [
+      {
+        "object": "*/btn_profession/txt_professionIcon",
+        "text": {
+          "m_enableAutoSizing": 1,
+          "m_fontSizeMin": 12,
+          "m_fontSizeMax": 22
+        },
+        "why": "Badge de rôle (Amplification, Assaut…) : le texte rétrécit pour tenir dans le badge."
+      }
+    ],
+    "assets/resourcesassets/ui/pages/formation/cellquickformationeditpos.prefab": [
+      {
+        "object": "*/btn_profession/txt_professionIcon",
+        "text": {
+          "m_enableAutoSizing": 1,
+          "m_fontSizeMin": 12,
+          "m_fontSizeMax": 22
+        },
+        "why": "Badge de rôle (Amplification, Assaut…) : le texte rétrécit pour tenir dans le badge."
+      }
+    ],
+    "assets/resourcesassets/ui/pages/formation/pagequickformation.prefab": [
+      {
+        "object": "*/btn_profession/txt_professionIcon",
+        "text": {
+          "m_enableAutoSizing": 1,
+          "m_fontSizeMin": 12,
+          "m_fontSizeMax": 22
+        },
+        "why": "Badge de rôle (Amplification, Assaut…) : le texte rétrécit pour tenir dans le badge."
+      }
+    ],
+    "assets/resourcesassets/ui/pages/rogue/outside/pageroguequickformation.prefab": [
+      {
+        "object": "*/btn_profession/txt_professionIcon",
+        "text": {
+          "m_enableAutoSizing": 1,
+          "m_fontSizeMin": 12,
+          "m_fontSizeMax": 22
+        },
+        "why": "Badge de rôle (Amplification, Assaut…) : le texte rétrécit pour tenir dans le badge."
+      }
+    ],
+    "assets/resourcesassets/ui/pages/heropanel/prop/herototalproperty.prefab": [
+      {
+        "object": "*/btn_profession/txt_profession",
+        "text": {
+          "m_enableAutoSizing": 1,
+          "m_fontSizeMin": 12,
+          "m_fontSizeMax": 22,
+          "m_characterSpacing": 0
+        },
+        "why": "Badge de rôle (Amplification, Assaut…) : le texte rétrécit pour tenir dans le badge."
+      }
+    ],
+    "assets/resourcesassets/ui/pages/gacha/pagegacha.prefab": [
+      {
+        "object": "*/txt_poolName",
+        "text": {
+          "m_enableAutoSizing": 1,
+          "m_fontSizeMin": 36,
+          "m_fontSizeMax": 70
+        },
+        "why": "Page d'Observation : titres et boutons rétrécissent au lieu d'être tronqués."
+      },
+      {
+        "object": "*/btn_Gacha*/animroot/txt_Title*",
+        "text": {
+          "m_enableAutoSizing": 1,
+          "m_fontSizeMin": 18,
+          "m_fontSizeMax": 30
+        },
+        "why": "Page d'Observation : titres et boutons rétrécissent au lieu d'être tronqués."
+      },
+      {
+        "object": "*/groupBtn/btn_*/Root/txtShop",
+        "text": {
+          "m_enableAutoSizing": 1,
+          "m_fontSizeMin": 14,
+          "m_fontSizeMax": 26
+        },
+        "why": "Page d'Observation : titres et boutons rétrécissent au lieu d'être tronqués."
+      },
+      {
+        "object": "*/btn_gachaDetail/Root/txt_GachaDetail",
+        "text": {
+          "m_enableAutoSizing": 1,
+          "m_fontSizeMin": 14,
+          "m_fontSizeMax": 26
+        },
+        "why": "Page d'Observation : titres et boutons rétrécissent au lieu d'être tronqués."
+      }
+    ],
+    "assets/resourcesassets/ui/pages/journey/cellstarjourneytarget.prefab": [
+      {
+        "object": "*/txt_taskTitle",
+        "text": {
+          "m_enableAutoSizing": 1,
+          "m_fontSizeMin": 16,
+          "m_fontSizeMax": 28
+        },
+        "why": "Titres des étapes du Voyage des étoiles : le texte rétrécit sur deux lignes au plus."
+      }
+    ],
+    "assets/resourcesassets/ui/pages/journey/pagestarjourney.prefab": [
+      {
+        "object": "*/txt_taskTitle",
+        "text": {
+          "m_enableAutoSizing": 1,
+          "m_fontSizeMin": 16,
+          "m_fontSizeMax": 28
+        },
+        "why": "Titres des étapes du Voyage des étoiles : le texte rétrécit sur deux lignes au plus."
+      }
+    ],
+    "assets/resourcesassets/ui/pages/pet/modulepetboxinfo.prefab": [
+      {
+        "object": "*/Panel_height/Text_height",
+        "text": {
+          "m_enableAutoSizing": 1,
+          "m_fontSizeMin": 14,
+          "m_fontSizeMax": 26,
+          "m_characterSpacing": 0
+        },
+        "why": "Fiches de Kibo (Taille, Vitesse) : espacement japonais retiré, le texte rétrécit si besoin."
+      },
+      {
+        "object": "*/imgBgSpeed/txt_speed",
+        "text": {
+          "m_enableAutoSizing": 1,
+          "m_fontSizeMin": 14,
+          "m_fontSizeMax": 24
+        },
+        "why": "Fiches de Kibo (Taille, Vitesse) : espacement japonais retiré, le texte rétrécit si besoin."
+      }
+    ],
+    "assets/resourcesassets/ui/pages/pet/modulepetcoolieinfo.prefab": [
+      {
+        "object": "*/Panel_height/Text_height",
+        "text": {
+          "m_enableAutoSizing": 1,
+          "m_fontSizeMin": 14,
+          "m_fontSizeMax": 26,
+          "m_characterSpacing": 0
+        },
+        "why": "Fiches de Kibo (Taille, Vitesse) : espacement japonais retiré, le texte rétrécit si besoin."
+      },
+      {
+        "object": "*/imgBgSpeed/txt_speed",
+        "text": {
+          "m_enableAutoSizing": 1,
+          "m_fontSizeMin": 14,
+          "m_fontSizeMax": 24
+        },
+        "why": "Fiches de Kibo (Taille, Vitesse) : espacement japonais retiré, le texte rétrécit si besoin."
+      }
+    ],
+    "assets/resourcesassets/ui/pages/pet/modulepetdetail.prefab": [
+      {
+        "object": "*/Panel_height/Text_height",
+        "text": {
+          "m_enableAutoSizing": 1,
+          "m_fontSizeMin": 14,
+          "m_fontSizeMax": 26,
+          "m_characterSpacing": 0
+        },
+        "why": "Fiches de Kibo (Taille, Vitesse) : espacement japonais retiré, le texte rétrécit si besoin."
+      },
+      {
+        "object": "*/imgBgSpeed/txt_speed",
+        "text": {
+          "m_enableAutoSizing": 1,
+          "m_fontSizeMin": 14,
+          "m_fontSizeMax": 24
+        },
+        "why": "Fiches de Kibo (Taille, Vitesse) : espacement japonais retiré, le texte rétrécit si besoin."
+      }
+    ],
+    "assets/resourcesassets/ui/pages/pet/pagepetbox.prefab": [
+      {
+        "object": "*/Panel_height/Text_height",
+        "text": {
+          "m_enableAutoSizing": 1,
+          "m_fontSizeMin": 14,
+          "m_fontSizeMax": 26,
+          "m_characterSpacing": 0
+        },
+        "why": "Fiches de Kibo (Taille, Vitesse) : espacement japonais retiré, le texte rétrécit si besoin."
+      },
+      {
+        "object": "*/imgBgSpeed/txt_speed",
+        "text": {
+          "m_enableAutoSizing": 1,
+          "m_fontSizeMin": 14,
+          "m_fontSizeMax": 24
+        },
+        "why": "Fiches de Kibo (Taille, Vitesse) : espacement japonais retiré, le texte rétrécit si besoin."
+      },
+      {
+        "object": "*/downBg/btn*/label",
+        "text": {
+          "m_enableAutoSizing": 1,
+          "m_fontSizeMin": 14,
+          "m_fontSizeMax": 26
+        },
+        "why": "Boutons Adieux et Trier de la boîte à Kibo : le texte rétrécit au lieu d'être tronqué."
+      }
+    ],
+    "assets/resourcesassets/ui/pages/petbox/modulepetraceinfo.prefab": [
+      {
+        "object": "*/Panel_height/Text_height",
+        "text": {
+          "m_enableAutoSizing": 1,
+          "m_fontSizeMin": 14,
+          "m_fontSizeMax": 26,
+          "m_characterSpacing": 0
+        },
+        "why": "Fiches de Kibo (Taille, Vitesse) : espacement japonais retiré, le texte rétrécit si besoin."
+      }
+    ],
+    "assets/resourcesassets/ui/pages/petbox/modulepetmountinfo.prefab": [
+      {
+        "object": "*/imgBgSpeed/txt_speed",
+        "text": {
+          "m_enableAutoSizing": 1,
+          "m_fontSizeMin": 14,
+          "m_fontSizeMax": 24
+        },
+        "why": "Fiches de Kibo (Taille, Vitesse) : espacement japonais retiré, le texte rétrécit si besoin."
+      }
+    ]
+  }
+}

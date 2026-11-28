@@ -63595,12 +63595,12 @@
 {"id":1559104,"jp":"星響スキルを発動してエネミーに命中させる {0}/{1}","fr":"Activer la Compétence Écho stellaire et toucher un ennemi {0}/{1}"}
 {"id":1559105,"jp":"「縁結び」を獲得するまで、チャージ攻撃で「縁結び値」を貯める {0}/{1}","fr":"Accumuler des points de « Nouer les liens » avec des Attaques chargées jusqu'à obtenir l'effet « Nouer les liens » {0}/{1}"}
 {"id":1559106,"jp":"「縁結び」効果中、通常攻撃の全コンボを{0}/{1}回発動","fr":"Sous l'effet « Nouer les liens », réaliser un combo complet d'Attaques normales {0}/{1} fois"}
-{"id":1559107,"jp":"通常攻撃の最終段、星響スキルまたは星極スキルを発動した後、攻撃ボタンを長押しして特殊チャージ攻撃を発動する {0}/{1}回","fr":"Après le dernier coup de l'Attaque normale ou l'activation de la Compétence Écho stellaire ou de la Compétence Zénith stellaire, maintenir le bouton d'attaque pour déclencher une Attaque chargée spéciale {0}/{1} fois"}
+{"id":1559107,"jp":"通常攻撃の最終段、星響スキルまたは星極スキルを発動した後、攻撃ボタンを長押しして特殊チャージ攻撃を発動する {0}/{1}回","fr":"Après le dernier coup d'Attaque normale, un Écho stellaire ou un Zénith stellaire, maintenir Attaque pour une Attaque chargée spéciale {0}/{1} fois"}
 {"id":1559108,"jp":"星響スキルを発動する {0}/{1}回","fr":"Activer la Compétence Écho stellaire {0}/{1} fois"}
-{"id":1559109,"jp":"星響スキルを発動した後に攻撃ボタンを押し、星響スキルの追撃を発動する {0}/{1}回","fr":"Après avoir activé la Compétence Écho stellaire, appuyer sur le bouton d'attaque pour déclencher son attaque de suivi {0}/{1} fois"}
+{"id":1559109,"jp":"星響スキルを発動した後に攻撃ボタンを押し、星響スキルの追撃を発動する {0}/{1}回","fr":"Après une Compétence Écho stellaire, appuyer sur Attaque pour son attaque de suivi {0}/{1} fois"}
 {"id":1559110,"jp":"星極スキルを1回発動し、シールドを獲得する {0}/{1}","fr":"Activer une fois la Compétence Zénith stellaire pour obtenir un Bouclier {0}/{1}"}
 {"id":1559111,"jp":"攻撃ボタンを長押しして防御姿勢を取り、3秒経過するか攻撃を受けた後にボタンを離して反撃する {0}/{1}","fr":"Maintenir le bouton d'attaque pour adopter une posture défensive, puis le relâcher après 3 secondes ou après avoir subi une attaque pour contre-attaquer {0}/{1}"}
-{"id":1559112,"jp":"通常攻撃の5段目、星響スキルまたは星極スキルを発動した後、攻撃ボタンを長押しして派生チャージ攻撃を発動する {0}/{1}回","fr":"Après le 5e coup de l'Attaque normale ou l'activation de la Compétence Écho stellaire ou de la Compétence Zénith stellaire, maintenir le bouton d'attaque pour déclencher une variante de l'Attaque chargée {0}/{1} fois"}
+{"id":1559112,"jp":"通常攻撃の5段目、星響スキルまたは星極スキルを発動した後、攻撃ボタンを長押しして派生チャージ攻撃を発動する {0}/{1}回","fr":"Après le 5e coup d'Attaque normale, un Écho stellaire ou un Zénith stellaire, maintenir Attaque pour une variante d'Attaque chargée {0}/{1} fois"}
 {"id":1559113,"jp":"星響スキルをエネミーに命中させ、「焔火」を付与する {0}/{1}","fr":"Toucher un ennemi avec la Compétence Écho stellaire pour lui appliquer « Feu ardent » {0}/{1}"}
 {"id":1559114,"jp":"「焔火」が付与されたエネミーにチャージ攻撃を命中させ、花火を爆発させる {0}/{1}","fr":"Toucher un ennemi affecté par « Feu ardent » avec une Attaque chargée pour faire exploser les feux d'artifice {0}/{1}"}
 {"id":1559115,"jp":"通常攻撃を発動した後、適切なタイミングで攻撃ボタンを押して追撃の1段目を発動する {0}/{1}","fr":"Après une Attaque normale, appuyer sur le bouton d'attaque au bon moment pour déclencher le premier coup de l'attaque de suivi {0}/{1}"}
@@ -64886,7 +64886,7 @@
 {"id":1560404,"jp":"寮建設済み：{0}/{1}","fr":"Dortoirs construits : {0}/{1}"}
 {"id":1560405,"jp":"調査段階：星の結Ⅲで解放","fr":"Étape de recherche : débloquée au Lien des étoiles III"}
 {"id":1560406,"jp":"調査段階：星の結で解放","fr":"Étape de recherche : débloquée au Lien des étoiles"}
-{"id":1560407,"jp":"比較表示","fr":"Afficher la comparaison"}
+{"id":1560407,"jp":"比較表示","fr":"Comparer"}
 {"id":1560408,"jp":"採集物追跡を解除しました。","fr":"Le suivi des ressources à collecter a été annulé."}
 {"id":1560409,"jp":"この異彩キボの図鑑情報はまだ解放されていません。","fr":"Les informations de ce Kibo Variante ne sont pas encore débloquées dans l'encyclopédie."}
 {"id":1560410,"jp":"すべての踏板を重複なく踏む","fr":"Marcher sur toutes les dalles sans passer deux fois sur la même"}

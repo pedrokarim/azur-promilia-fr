@@ -37,6 +37,7 @@ Le launcher se traduit à part, avec [azur-promilia-fr-launcher](https://github.
 | `scripts/fr.mjs` | L'outil : avancement, vérification, lots de travail, fabrication du fichier du patcher. |
 | `fr/static-ui.fr.jsonl` | Les libellés fixes des menus, hors du fichier de traduction : une ligne `{"key", "jp", "en", "fr"}` par entrée de la table `StaticTextConfig` du jeu. |
 | `scripts/static-ui.py` | Tire cette table du pack anglais du patcher et refait le pack français. |
+| `fr/ui-layout.json` | Les réglages de mise en page appliqués aux textes de l'interface (taille automatique, retour à la ligne), voir [docs/ui-layout.md](../docs/ui-layout.md). |
 
 Une traduction est rattachée au texte japonais, et non à son `id`. C'est aussi ce que fait le patcher. Quand une mise à jour du jeu change une phrase, seule cette ligne repasse « à traduire » ; tout le reste tient.
 
