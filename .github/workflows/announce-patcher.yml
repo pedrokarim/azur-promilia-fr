@@ -2,8 +2,8 @@ name: Annoncer les versions du patcher sur Discord
 
 on:
   release:
-    # « released » : une release stable publiée, ou une version d’essai passée en stable.
-    # Une version d’essai seule ne déclenche rien.
+    # « released » : une release stable publiée. Une version d’essai ne déclenche rien, et la
+    # passer en stable par la suite non plus : l’annonce se fait alors à la main.
     types: [released]
   workflow_dispatch:
 
