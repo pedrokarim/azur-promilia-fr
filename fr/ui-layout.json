@@ -465,6 +465,58 @@
           "m_text": "Vous n'avez pas encore obtenu ce personnage."
         },
         "why": "Texte écrit en japonais dans le prefab, jamais remplacé par le jeu."
+      },
+      {
+        "object": "*/txt_name",
+        "when_text": "売り切れ",
+        "text": {
+          "m_text": "Épuisé"
+        },
+        "why": "Texte écrit en japonais dans le prefab, affiché tel quel par le jeu."
+      },
+      {
+        "object": "*/txt_buyTitle",
+        "when_text": "購入後すぐに獲得",
+        "text": {
+          "m_text": "Obtenu immédiatement à l'achat"
+        },
+        "why": "Texte écrit en japonais dans le prefab, affiché tel quel par le jeu."
+      }
+    ],
+    "assets/resourcesassets/ui/pages/petcatalogue/modulepetcatalogmapinfo.prefab": [
+      {
+        "object": "*/txtUp",
+        "when_text": "最も近いものを追跡する",
+        "text": {
+          "m_text": "Suivre le plus proche"
+        },
+        "why": "Texte écrit en japonais dans le prefab, affiché tel quel par le jeu."
+      },
+      {
+        "object": "*/text",
+        "when_text": "このエリアはまだ解放されていません",
+        "text": {
+          "m_text": "Cette zone n'est pas encore débloquée"
+        },
+        "why": "Texte écrit en japonais dans le prefab, affiché tel quel par le jeu."
+      }
+    ],
+    "assets/resourcesassets/ui/pages/petcatalogue/pagepetcatalogdetail.prefab": [
+      {
+        "object": "*/txtUp",
+        "when_text": "最も近いものを追跡する",
+        "text": {
+          "m_text": "Suivre le plus proche"
+        },
+        "why": "Texte écrit en japonais dans le prefab, affiché tel quel par le jeu."
+      },
+      {
+        "object": "*/text",
+        "when_text": "このエリアはまだ解放されていません",
+        "text": {
+          "m_text": "Cette zone n'est pas encore débloquée"
+        },
+        "why": "Texte écrit en japonais dans le prefab, affiché tel quel par le jeu."
       }
     ]
   },

@@ -12126,7 +12126,7 @@
 {"id":1507260,"jp":"美しき秘宝","fr":"Un trésor magnifique"}
 {"id":1507261,"jp":"メインストーリークエスト「あなたに星の輝きを」をクリア","fr":"Terminer l'histoire principale « Un éclat d'étoiles en cadeau »"}
 {"id":1507263,"jp":"千糸で繋ぐ桃縁","fr":"Mille fils pour nouer les amours en fleur"}
-{"id":1507265,"jp":"キャンペーン期間中、累計7日間ログインすると『煌めく痕跡』10個を獲得できます。\n星々を灯し、星原であなただけの冒険の旅を描き出しましょう！","fr":"Connectez-vous pendant 7 jours cumulés durant l'événement pour obtenir 10 Traces scintillantes.\nIlluminez les étoiles et dessinez votre propre aventure à travers les étendues stellaires !"}
+{"id":1507265,"jp":"キャンペーン期間中、累計7日間ログインすると『煌めく痕跡』10個を獲得できます。\n星々を灯し、星原であなただけの冒険の旅を描き出しましょう！","fr":"Connectez-vous 7 jours pendant l'événement pour obtenir 10 Traces scintillantes.\nIlluminez les étoiles et tracez votre propre aventure dans le firmament !"}
 {"id":1507266,"jp":"爽やかな風が山谷を吹き抜け、物語は希望の種と共に芽吹きはじめる。\n綿々と続く想いは、今もなおこの大地を流れている。\nこの地に留まる狼の群れは、再び歩み出すその時を待っている。","fr":"Une brise rafraîchissante traverse les vallées montagneuses, et une histoire commence à germer aux côtés d'une graine d'espoir.\nLes sentiments transmis sans interruption continuent aujourd'hui encore de parcourir cette terre.\nLa meute de loups demeurée en ces lieux attend le jour où elle pourra reprendre sa marche."}
 {"id":1507267,"jp":"星影の予兆","fr":"Présage de l'ombre stellaire"}
 {"id":1507269,"jp":"「星旅の記録・旅立ち」期間中、指定された旅録の内容をクリアすると、「時を紡ぐ誓い」、「星魂の凝晶」などの重要な報酬を獲得できます。同時に、これらの旅録は「星啓経験値」を蓄積し、世界を知るための重要な架け橋となります。","fr":"Durant l'événement « Chronique du voyage stellaire : départ », terminez les objectifs de voyage indiqués pour obtenir de précieuses récompenses, notamment le « Serment qui tisse le temps » et les « Cristaux d'âme stellaire ». Ces objectifs alimentent également votre Réserve d'EXP de révélation stellaire, un précieux moyen d'approfondir votre connaissance du monde."}
@@ -76170,7 +76170,7 @@
 {"id":1667271,"jp":"キボの因子の数が上限に達するため、今回はこれ以上、因子の実を与えられません。","fr":"La limite de facteurs du Kibo serait atteinte. Tu ne peux plus lui donner de Fruits de facteur cette fois-ci."}
 {"id":1667272,"jp":"このキボの因子の数は上限に達しています。既存の因子を1つ選び、新しい因子と入れ替えてください。","fr":"Ce Kibo a atteint sa limite de facteurs. Sélectionne un facteur existant pour le remplacer par le nouveau."}
 {"id":1667273,"jp":"装備品質","fr":"Qualité de l'équipement"}
-{"id":1667274,"jp":"ログイン待ち","fr":"En attente de connexion"}
+{"id":1667274,"jp":"ログイン待ち","fr":"À venir"}
 {"id":1667276,"jp":"サポートキボ<cspace=-0.06em><b><color=#ec8b56>「{0}」</color></b></cspace>を解放しました！","fr":"Kibo de soutien <cspace=-0.06em><b><color=#ec8b56>« {0} »</color></b></cspace> débloqué !"}
 {"id":1667277,"jp":"訓練完了後、お手伝いキボとはお別れとなります。","fr":"Une fois l'entraînement terminé, tu devras te séparer du Kibo assistant."}
 {"id":1667278,"jp":"お手伝いキボを選択","fr":"Sélectionner un Kibo assistant"}
