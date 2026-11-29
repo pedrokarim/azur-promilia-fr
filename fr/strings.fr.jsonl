@@ -8566,7 +8566,7 @@
 {"id":1503693,"jp":"キボの回響素材","fr":"Matériau d'Écho de Kibo"}
 {"id":1503694,"jp":"キボとスターリンクすると、一定確率で獲得","fr":"Peut être obtenu en formant un Lien stellaire avec un Kibo"}
 {"id":1503695,"jp":"農園-孵化杭","fr":"Ferme - Poteau d'éclosion"}
-{"id":1503696,"jp":"キボ図鑑の調査任務を達成で獲得","fr":"À obtenir en terminant une mission de recherche de l'encyclopédie des Kibo"}
+{"id":1503696,"jp":"キボ図鑑の調査任務を達成で獲得","fr":"À obtenir en terminant une mission de recherche des Archives Kibo"}
 {"id":1503697,"jp":"フィフィの反響","fr":"Écho de Fifi"}
 {"id":1503698,"jp":"フィフィ、ファイエル、イグネストの源脈の育成に使用できる。","fr":"Sert à développer la veine source de Fifi, de Fayel et d'Ignest."}
 {"id":1503699,"jp":"モフンガの反響","fr":"Écho de Mohunga"}
@@ -9485,7 +9485,7 @@
 {"id":1504612,"jp":"キボ育成","fr":"Élevage de Kibo"}
 {"id":1504613,"jp":"農園","fr":"Ferme"}
 {"id":1504614,"jp":"基本情報","fr":"Infos de base"}
-{"id":1504615,"jp":"キボ図鑑","fr":"Encyclopédie des Kibo"}
+{"id":1504615,"jp":"キボ図鑑","fr":"Archives Kibo"}
 {"id":1504616,"jp":"伐採","fr":"Bûcheronnage"}
 {"id":1504617,"jp":"採石","fr":"Extraction de pierre"}
 {"id":1504618,"jp":"採鉱","fr":"Extraction de minerai"}
@@ -11193,9 +11193,9 @@
 {"id":1506325,"jp":"プレイヤーと本の距離が遠すぎます。","fr":"Le joueur est trop éloigné du livre."}
 {"id":1506326,"jp":"NPCとの距離が遠すぎるため、この本を獲得できません。","fr":"Trop loin du PNJ : impossible d'obtenir ce livre."}
 {"id":1506327,"jp":"図鑑アイテムの設定が存在しません。","fr":"La configuration de l'objet de l'encyclopédie n'existe pas."}
-{"id":1506328,"jp":"キボ図鑑データが存在しません。","fr":"Les données de l'encyclopédie des Kibo n'existent pas."}
-{"id":1506329,"jp":"キボ図鑑のレベルが足りません。","fr":"Niveau de l'encyclopédie des Kibo insuffisant."}
-{"id":1506330,"jp":"キボ図鑑報酬は受け取り済みです。","fr":"La récompense de l'encyclopédie des Kibo a déjà été récupérée."}
+{"id":1506328,"jp":"キボ図鑑データが存在しません。","fr":"Les données des Archives Kibo n'existent pas."}
+{"id":1506329,"jp":"キボ図鑑のレベルが足りません。","fr":"Niveau des Archives Kibo insuffisant."}
+{"id":1506330,"jp":"キボ図鑑報酬は受け取り済みです。","fr":"La récompense des Archives Kibo a déjà été récupérée."}
 {"id":1506331,"jp":"イベントは開催されていません。","fr":"Cet événement n'est pas en cours."}
 {"id":1506332,"jp":"イベントは終了しました。","fr":"Cet événement est terminé."}
 {"id":1506333,"jp":"イベントリクエストのパラメータに誤りがあります。","fr":"Le paramètre de la requête d'événement est incorrect."}
@@ -15398,7 +15398,7 @@
 {"id":1510589,"jp":"<actionkey>MainInput/MainPetSkillRouletteHold</actionkey> を押すと、<color={highlight}>キボ謎解きグリッド</color>を呼び出せます","fr":"Appuyez sur <actionkey>MainInput/MainPetSkillRouletteHold</actionkey> pour afficher la <color={highlight}>grille d'énigmes des Kibo</color>"}
 {"id":1510590,"jp":"キボを謎解きグリッドに<color={highlight}>編成</color>すると、該当するキボを押すだけで<color={highlight}>そのキボを使って素早く謎解き</color>ができます。","fr":"Une fois un Kibo <color={highlight}>ajouté</color> à la grille d'énigmes, il suffit de le sélectionner pour <color={highlight}>résoudre rapidement les énigmes avec son aide</color>."}
 {"id":1510591,"jp":"キボを謎解きグリッドに<color={highlight}>編成</color>した後、キボを選択して<actionkey>UI/Submit</actionkey> を押すと、<color={highlight}>そのキボを使ってすぐに謎解きできます</color>","fr":"Après avoir <color={highlight}>placé</color> un Kibo dans la grille de résolution d'énigmes, sélectionne-le et appuie sur <actionkey>UI/Submit</actionkey> pour <color={highlight}>résoudre immédiatement l'énigme à l'aide de ce Kibo</color>."}
-{"id":1510592,"jp":"冒険で獲得したキボは、すべて<color={highlight}>キボ図鑑</color>に記録されます。","fr":"Tous les Kibo obtenus en aventure sont enregistrés dans l'<color={highlight}>Encyclopédie des Kibo</color>."}
+{"id":1510592,"jp":"冒険で獲得したキボは、すべて<color={highlight}>キボ図鑑</color>に記録されます。","fr":"Tous les Kibo obtenus en aventure sont enregistrés dans les <color={highlight}>Archives Kibo</color>."}
 {"id":1510593,"jp":"入手済みのキボは図鑑で情報を確認できます。\n各キボには対応する<color={highlight}>調査クエスト</color>があり、完了すると<color={highlight}>豪華な報酬</color>を獲得でき、<color={highlight}>調査レベル</color>もアップします。","fr":"Les informations concernant les Kibo déjà obtenus peuvent être consultées dans l'encyclopédie.\nChaque Kibo possède ses propres <color={highlight}>quêtes de recherche</color>. Les terminer permet d'obtenir de <color={highlight}>généreuses récompenses</color> et d'augmenter le <color={highlight}>niveau de recherche</color>."}
 {"id":1510594,"jp":"調査レベルを上げると追加で<color={highlight}>ステータスボーナス</color>を獲得できます。たくさんのキボを調査しましょう！","fr":"Augmenter le niveau de recherche permet d'obtenir des <color={highlight}>bonus de statistiques</color> supplémentaires. Étudiez autant de Kibo que possible !"}
 {"id":1510595,"jp":"<color={highlight}>キボの潜在能力の実</color>を食べさせると、対応するステータスの<color={highlight}>潜在能力レベル</color>を上げられます。","fr":"Donnez un <color={highlight}>fruit de potentiel de Kibo</color> à un Kibo pour augmenter le <color={highlight}>niveau de potentiel</color> de la statistique correspondante."}
@@ -15812,8 +15812,8 @@
 {"id":1511003,"jp":"<actionkey>UI/Submit</actionkey> で<color={highlight}>心得</color>を開く","fr":"Ouvrir le <color={highlight}>Savoir-faire</color> avec <actionkey>UI/Submit</actionkey>"}
 {"id":1511004,"jp":"<color={highlight}>ヘルプ</color>ボタンを押してください","fr":"Appuyez sur le bouton <color={highlight}>Aide</color>"}
 {"id":1511005,"jp":"<actionkey>UI/Submit</actionkey> で<color={highlight}>ヘルプ</color>を開く","fr":"Ouvrir l'<color={highlight}>Aide</color> avec <actionkey>UI/Submit</actionkey>"}
-{"id":1511006,"jp":"<color={highlight}>キボ図鑑</color>ボタンを押してください","fr":"Appuyez sur le bouton <color={highlight}>Encyclopédie des Kibo</color>"}
-{"id":1511007,"jp":"<actionkey>UI/Submit</actionkey> で<color={highlight}>キボ図鑑</color>を開く","fr":"Ouvrir l'<color={highlight}>Encyclopédie des Kibo</color> avec <actionkey>UI/Submit</actionkey>"}
+{"id":1511006,"jp":"<color={highlight}>キボ図鑑</color>ボタンを押してください","fr":"Appuyez sur le bouton <color={highlight}>Archives Kibo</color>"}
+{"id":1511007,"jp":"<actionkey>UI/Submit</actionkey> で<color={highlight}>キボ図鑑</color>を開く","fr":"Ouvrir les <color={highlight}>Archives Kibo</color> avec <actionkey>UI/Submit</actionkey>"}
 {"id":1511008,"jp":"<color={highlight}>星源の庭</color>ボタンを押してください。","fr":"Appuyez sur le bouton <color={highlight}>Jardin de la source stellaire</color>."}
 {"id":1511009,"jp":"<actionkey>UI/Submit</actionkey> で<color={highlight}>星源の庭</color>を開く","fr":"Ouvrir le <color={highlight}>Jardin des origines stellaires</color> avec <actionkey>UI/Submit</actionkey>"}
 {"id":1511010,"jp":"<color={highlight}>クエスト</color>ボタンを押してください","fr":"Appuyez sur le bouton <color={highlight}>Quêtes</color>"}
@@ -22023,7 +22023,7 @@
 {"id":1517215,"jp":"「ショップ」説明","fr":"Infos « Boutique »"}
 {"id":1517216,"jp":"重複購入が発生した場合は、カスタマーサポートまでお問い合わせください。","fr":"En cas d'achat en double, veuillez contacter l'assistance clientèle."}
 {"id":1517217,"jp":"「浮遊する夢幻」イベント説明","fr":"Présentation de l'événement « Rêves flottants »"}
-{"id":1517218,"jp":"<size=26><b>◆イベント期間◆</b></size>\n<size=24>常設</size>\n\n<size=26><b>◆参加条件◆</b></size>\n<size=24>クエスト「芽吹の谷との出会い」の「テララと話す」をクリア</size>\n\n<size=26><b>◆イベントルール◆</b></size>\n<size=24>イベント開始後、スターリンクをした異なるキボが目標数に達すると（「キボ図鑑」の記録を基準とします）、対応する乗りもの「ウミィカー」を報酬として受け取ることができます。</size>\n","fr":"<size=26><b>◆Période de l'événement◆</b></size>\n<size=24>Permanent</size>\n\n<size=26><b>◆Conditions de participation◆</b></size>\n<size=24>Terminer l'étape « Parler à Terara » de la quête « Rencontre avec la Vallée des Bourgeons »</size>\n\n<size=26><b>◆Règles de l'événement◆</b></size>\n<size=24>Après le lancement de l'événement, établir un Lien stellaire avec le nombre requis de Kibo différents permet d'obtenir la monture « Umy Car » en récompense. Le nombre de Kibo est déterminé à partir des entrées de l'« Encyclopédie des Kibo ».</size>\n"}
+{"id":1517218,"jp":"<size=26><b>◆イベント期間◆</b></size>\n<size=24>常設</size>\n\n<size=26><b>◆参加条件◆</b></size>\n<size=24>クエスト「芽吹の谷との出会い」の「テララと話す」をクリア</size>\n\n<size=26><b>◆イベントルール◆</b></size>\n<size=24>イベント開始後、スターリンクをした異なるキボが目標数に達すると（「キボ図鑑」の記録を基準とします）、対応する乗りもの「ウミィカー」を報酬として受け取ることができます。</size>\n","fr":"<size=26><b>◆Période de l'événement◆</b></size>\n<size=24>Permanent</size>\n\n<size=26><b>◆Conditions de participation◆</b></size>\n<size=24>Terminer l'étape « Parler à Terara » de la quête « Rencontre avec la Vallée des Bourgeons »</size>\n\n<size=26><b>◆Règles de l'événement◆</b></size>\n<size=24>Après le lancement de l'événement, établir un Lien stellaire avec le nombre requis de Kibo différents permet d'obtenir la monture « Umy Car » en récompense. Le nombre de Kibo est déterminé à partir des entrées des « Archives Kibo ».</size>\n"}
 {"id":1517219,"jp":"「危機討伐」ルール説明","fr":"Règles de la « Traque des menaces »"}
 {"id":1517220,"jp":"【参加条件】\nメインストーリー依頼「1-5 民の繁栄」をクリアすると解放\n\n【遊び方紹介】\n危機討伐では、様々な難易度の依頼クエストを受けることができます。\nフィールド探索、原初の潮の消費、キボファイトの実施、農園での生産完了などの行動を行った際、より報酬が豪華な緊急依頼が確率で発生します。\n緊急依頼は1人につき1日あたり最大2回まで発生し、依頼には時間制限があります。忘れずにフレンドと共有して、協力して挑戦をクリアしましょう。\n\n【報酬獲得】\n依頼クエストと緊急依頼の報酬を受け取るには、それぞれ晶鍵石と異彩の晶鍵石を消費します。\n晶鍵石は毎週月曜日に自動で5個回復しますが、所持上限に達すると自動回復しなくなります。\n危機討伐のステージ目標をクリア、または危機討伐の宝箱を開けると、報酬として晶鍵石の欠片を獲得できます。晶鍵石の欠片は危機討伐ショップでレア報酬と交換できます。\n\n【星極連撃】\nマルチモードでは、チームメンバーの1人がボスをブレイクさせた後、他のメンバーが制限時間内に協力攻撃を発動すると、星極連撃が発動し、ボスに大ダメージを与えることができます。\n星極連撃の期間中、ボスの体勢は自動回復しません。全メンバーが星極連撃を完了するか時間切れになると、さらに連撃人数に応じた追加の連撃効果が発動します。\n","fr":"【Conditions de participation】\nDébloqué après avoir terminé la Mission de l'histoire principale « 1-5 : La prospérité du peuple ».\n\n【Fonctionnement】\nLa Traque des menaces permet d'accepter des Missions de différents niveaux de difficulté.\nCertaines activités, comme explorer le monde, dépenser de la Marée originelle, participer à un Duel de Kibo ou terminer une production à la ferme, peuvent faire apparaître des Missions urgentes offrant des récompenses plus généreuses.\nLes Missions urgentes peuvent apparaître jusqu'à 2 fois par personne et par jour, et sont soumises à une limite de temps. Il est recommandé de les partager avec ses amis pour relever ces défis ensemble.\n\n【Obtention des récompenses】\nRécupérer les récompenses des Missions ordinaires et des Missions urgentes nécessite respectivement de consommer des pierres-clés cristallines et des pierres-clés cristallines de Variante.\nLa Réserve de pierres-clés cristallines se reconstitue automatiquement à raison de 5 pierres chaque lundi, jusqu'à atteindre la limite de possession.\nRemplir les objectifs des épreuves de Traque des menaces ou ouvrir les coffres de Traque des menaces permet d'obtenir des fragments de pierre-clé cristalline en récompense. Ces fragments peuvent être échangés contre des récompenses Rares dans la boutique de la Traque des menaces.\n\n【Enchaînement Zénith stellaire】\nEn mode multijoueur, lorsqu'un membre de l'équipe brise la posture du boss, les autres membres peuvent déclencher des attaques coopératives dans le temps imparti pour activer un Enchaînement Zénith stellaire et infliger d'importants DGT au boss.\nPendant un Enchaînement Zénith stellaire, la posture du boss ne se restaure pas automatiquement. Lorsque tous les membres ont terminé leur Enchaînement Zénith stellaire ou que le temps imparti est écoulé, un effet d'enchaînement supplémentaire se déclenche en fonction du nombre de participants.\n"}
 {"id":1517221,"jp":"<size=26><b>◆イベント情報◆</b></size>\n<size=24>冒険者ギルドでは、初代領主を記念するための「凶獣ハンター大会」が開催されています。優勝者には100万ユニの豪華賞金が贈られます！\n多額の債務を抱える源千代には、この賞金がどうしても必要です。しかし、最近「朧影」を抜くことに成功したばかりの彼女は、まだその力をうまく扱えません……\n千代が「朧影」の力を最大限に引き出して大会で優勝できるよう、大先生、千代の修行を手伝い、優勝へ導いてください！</size>\n\n<size=26><b>◆参加条件◆</b></size>\n<size=24>「迫り来る影」クエストを完了</size>\n\n<size=26><b>◆イベントルール◆</b></size>\n<size=24>イベント期間中、星臨者は源千代の居合、制敵、返し技、心眼という4つのスキルの修行を計画し、源千代が「朧影」の力を使いこなして出征ポイントを蓄積し、大会で優勝できるよう手助けします。\n修行と遊歴の中で、千代はさまざまな機縁を獲得し、狩猟時に異なる効果を発揮します。\n源千代に異なる修行方針を選び、さまざまなエンディングを解放して豪華な報酬を獲得しましょう。</size>\n\n<size=26><b>◆イベント報酬◆</b></size>\n<size=24>※イベントで異なるエンディングを解放すると、バージョン特典アニマ「今日も風は凪いでいる」と秘虹晶を獲得できます。\n※イベントで「大会クエスト」を完了すると、アイテム報酬と「流光の欠片」を獲得できます。「流光の欠片」は「星灯り交換所」で豪華な報酬と交換できます。</size>","fr":"<size=26><b>◆Présentation de l'événement◆</b></size>\n<size=24>La Guilde des aventuriers organise le « Tournoi des chasseurs de Bêtes maudites » en hommage au premier seigneur. Une généreuse récompense de 1 000 000 Uni attend la personne qui remportera la victoire !\nAccablée par de lourdes dettes, Minamoto Chiyo a désespérément besoin de cette récompense. Cependant, elle n'est parvenue que récemment à dégainer « Oborokage » et ne maîtrise pas encore pleinement son pouvoir…\nGrand maître, aide Chiyo à poursuivre son entraînement afin qu'elle puisse libérer toute la puissance d'« Oborokage » et remporter le tournoi !</size>\n\n<size=26><b>◆Conditions de participation◆</b></size>\n<size=24>Terminer la quête « L'ombre qui approche »</size>\n\n<size=26><b>◆Règles de l'événement◆</b></size>\n<size=24>Pendant l'événement, Starborn organise l'Entraînement de Minamoto Chiyo autour de quatre compétences : Iaï, Neutralisation, Riposte et Œil intérieur. Il s'agit de l'aider à maîtriser le pouvoir d'« Oborokage », à accumuler des points d'expédition et à remporter le tournoi.\nAu cours de son entraînement et de ses voyages, Chiyo obtient différents Liens providentiels qui produisent des effets variés pendant la chasse.\nChoisir différentes méthodes d'entraînement pour Minamoto Chiyo permet de débloquer plusieurs fins et d'obtenir de généreuses récompenses.</size>\n\n<size=26><b>◆Récompenses de l'événement◆</b></size>\n<size=24>※ Débloquer les différentes fins de l'événement permet d'obtenir l'Anima exclusive à cette version « Aujourd'hui encore, le vent est paisible » ainsi que des cristaux arc-en-ciel secrets.\n※ Terminer les « Quêtes du tournoi » de l'événement permet d'obtenir des objets en récompense ainsi que des « Éclats de lumière ondoyante ». Ces éclats peuvent être échangés contre de généreuses récompenses au « Comptoir d'échange des lueurs stellaires ».</size>"}
@@ -22081,7 +22081,7 @@
 {"id":1517273,"jp":"キボとのスターリンク","fr":"Lien stellaire avec un Kibo"}
 {"id":1517274,"jp":"フィールド探索の過程で、ステラカードを使用してキボとスターリンクし、新しい仲間を獲得しよう","fr":"Au fil de l'exploration du terrain, utilisez des cartes Stella pour établir un Lien stellaire avec des Kibo et accueillir de nouveaux compagnons"}
 {"id":1517275,"jp":"キボを追跡","fr":"Pister un Kibo"}
-{"id":1517276,"jp":"「キボ図鑑」でキボの生息地を確認し、キボが出没する時間と場所を把握しましょう","fr":"Consultez l'habitat des Kibo dans l'« Encyclopédie des Kibo » pour savoir quand et où ils apparaissent"}
+{"id":1517276,"jp":"「キボ図鑑」でキボの生息地を確認し、キボが出没する時間と場所を把握しましょう","fr":"Consultez l'habitat des Kibo dans les « Archives Kibo » pour savoir quand et où ils apparaissent"}
 {"id":1517277,"jp":"上級ステラカードを使用","fr":"Utiliser des cartes Stella avancées"}
 {"id":1517278,"jp":"農園に共鳴の石台を建設後、素材を消費してさまざまな品質のステラカードを製作し、キボとのスターリンク成功率をアップさせよう","fr":"Une fois le socle de résonance construit à la ferme, dépensez des matériaux pour fabriquer des cartes Stella de différentes qualités et augmenter vos chances de réussir le Lien stellaire avec les Kibo"}
 {"id":1517279,"jp":"輝くコインの獲得","fr":"Obtenir des pièces étincelantes"}
@@ -63956,7 +63956,7 @@
 {"id":1559469,"jp":"{0}属性キボの{1}が{2}上昇","fr":"Augmentation de {1} des Kibo d'élément {0} de {2}"}
 {"id":1559470,"jp":"{0}のスターリンク成功率上昇","fr":"Augmentation du taux de réussite du Lien stellaire avec {0}"}
 {"id":1559471,"jp":"-フィールドでキボと出会うと、この項目が解放されます-","fr":"- Rencontrez des Kibo dans la nature pour débloquer cette entrée -"}
-{"id":1559472,"jp":"キボ図鑑リスト","fr":"Liste de l'encyclopédie des Kibo"}
+{"id":1559472,"jp":"キボ図鑑リスト","fr":"Liste des Archives Kibo"}
 {"id":1559473,"jp":"{0}秒以内にチャレンジを達成しよう！","fr":"Terminez le défi en moins de {0} secondes !"}
 {"id":1559474,"jp":"残り{0}時間","fr":"Reste {0} heure(s)"}
 {"id":1559475,"jp":"残り{0}分","fr":"Reste {0} minute(s)"}
