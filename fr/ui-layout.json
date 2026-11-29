@@ -980,11 +980,12 @@
         "text": {
           "m_enableAutoSizing": 1,
           "m_fontSizeMin": 13,
-          "m_fontSizeMax": 22,
+          "m_fontSizeMax": 18,
           "m_enableWordWrapping": 0,
-          "m_margin.z": 0
+          "m_margin.z": 0,
+          "m_fontSize": 18
         },
-        "why": "Info-bulle d'un Kibo sauvage : chaque trait sur une ligne, dans sa colonne de 247 px (cadre de 210 px après l'icône au lieu de 259 qui débordait sur la colonne voisine), taille automatique.",
+        "why": "Info-bulle des Kibo sauvages : un trait par ligne, en taille 18 au lieu de 22 (la taille automatique ne joue pas sur cet écran).",
         "rect": {
           "m_SizeDelta.x": 210,
           "m_AnchoredPosition.x": 139.7
