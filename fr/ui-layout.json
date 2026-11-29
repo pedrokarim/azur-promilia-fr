@@ -564,6 +564,72 @@
         },
         "why": "Récompenses de l'histoire principale : interligne japonais négatif remis à 0, le texte rétrécit pour tenir dans sa pastille."
       }
+    ],
+    "assets/resourcesassets/ui/pages/gameact/modules/modulegameactivitylinkvehicle.prefab": [
+      {
+        "object": "*/txt_content/anim_content/txt_desc",
+        "text": {
+          "m_enableAutoSizing": 1,
+          "m_fontSizeMin": 14,
+          "m_fontSizeMax": 24
+        },
+        "why": "Présentation d'événement : le texte rétrécit pour rester au-dessus de l'aperçu des récompenses."
+      }
+    ],
+    "assets/resourcesassets/ui/pages/gameact/modules/modulegameactivitystarlevel.prefab": [
+      {
+        "object": "*/txt_content/anim_content/txt_desc",
+        "text": {
+          "m_enableAutoSizing": 1,
+          "m_fontSizeMin": 14,
+          "m_fontSizeMax": 22
+        },
+        "why": "Présentation d'événement : le texte rétrécit pour rester au-dessus de l'aperçu des récompenses."
+      }
+    ],
+    "assets/resourcesassets/ui/pages/gameact/modules/activityversionsign/moduleactivityversionsign_1.prefab": [
+      {
+        "object": "*/txt_content/anim_content/txt_desc",
+        "text": {
+          "m_enableAutoSizing": 1,
+          "m_fontSizeMin": 14,
+          "m_fontSizeMax": 22
+        },
+        "why": "Présentation d'événement : le texte rétrécit pour rester au-dessus de l'aperçu des récompenses."
+      }
+    ],
+    "assets/resourcesassets/ui/pages/gameact/modules/moduleactivitycommon.prefab": [
+      {
+        "object": "*/txt_content/anim_content/txt_desc",
+        "text": {
+          "m_enableAutoSizing": 1,
+          "m_fontSizeMin": 14,
+          "m_fontSizeMax": 22
+        },
+        "why": "Présentation d'événement : le texte rétrécit pour rester au-dessus de l'aperçu des récompenses."
+      }
+    ],
+    "assets/resourcesassets/ui/pages/gameact/modules/moduleactivityscenario.prefab": [
+      {
+        "object": "*/txt_content/anim_content/txt_desc",
+        "text": {
+          "m_enableAutoSizing": 1,
+          "m_fontSizeMin": 14,
+          "m_fontSizeMax": 22
+        },
+        "why": "Présentation d'événement : le texte rétrécit pour rester au-dessus de l'aperçu des récompenses."
+      }
+    ],
+    "assets/resourcesassets/ui/pages/gameact/modules/moduleactivityscenario_104001.prefab": [
+      {
+        "object": "*/txt_content/anim_content/txt_desc",
+        "text": {
+          "m_enableAutoSizing": 1,
+          "m_fontSizeMin": 14,
+          "m_fontSizeMax": 24
+        },
+        "why": "Présentation d'événement : le texte rétrécit pour rester au-dessus de l'aperçu des récompenses."
+      }
     ]
   },
   "calls": {
