@@ -26314,16 +26314,16 @@
 {"id":1521570,"jp":"普通のサイズの","fr":"De taille moyenne"}
 {"id":1521571,"jp":"小さな","fr":"Petit"}
 {"id":1521572,"jp":"とても小さな","fr":"Très petit"}
-{"id":1521573,"jp":"同行者のステータスを9%継承","fr":"Hérite de 9 % des statistiques du compagnon"}
-{"id":1521574,"jp":"同行者のステータスを10%継承","fr":"Hérite de 10 % des statistiques du compagnon"}
-{"id":1521575,"jp":"同行者のステータスを11%継承","fr":"Hérite de 11 % des statistiques du compagnon"}
-{"id":1521576,"jp":"同行者のステータスを12%継承","fr":"Hérite de 12 % des statistiques du compagnon"}
-{"id":1521577,"jp":"同行者のステータスを13%継承","fr":"Hérite de 13 % des statistiques du compagnon"}
-{"id":1521578,"jp":"同行者のステータスを14%継承","fr":"Hérite de 14 % des statistiques du compagnon"}
-{"id":1521579,"jp":"同行者のステータスを15%継承","fr":"Hérite de 15 % des statistiques du compagnon"}
-{"id":1521580,"jp":"同行者のステータスを16%継承","fr":"Hérite de 16 % des statistiques du compagnon"}
-{"id":1521581,"jp":"同行者のステータスを17%継承","fr":"Hérite de 17 % des statistiques du compagnon"}
-{"id":1521582,"jp":"同行者のステータスを18%継承","fr":"Hérite de 18 % des statistiques du compagnon"}
+{"id":1521573,"jp":"同行者のステータスを9%継承","fr":"Hérite de 9 % de ses stats"}
+{"id":1521574,"jp":"同行者のステータスを10%継承","fr":"Hérite de 10 % de ses stats"}
+{"id":1521575,"jp":"同行者のステータスを11%継承","fr":"Hérite de 11 % de ses stats"}
+{"id":1521576,"jp":"同行者のステータスを12%継承","fr":"Hérite de 12 % de ses stats"}
+{"id":1521577,"jp":"同行者のステータスを13%継承","fr":"Hérite de 13 % de ses stats"}
+{"id":1521578,"jp":"同行者のステータスを14%継承","fr":"Hérite de 14 % de ses stats"}
+{"id":1521579,"jp":"同行者のステータスを15%継承","fr":"Hérite de 15 % de ses stats"}
+{"id":1521580,"jp":"同行者のステータスを16%継承","fr":"Hérite de 16 % de ses stats"}
+{"id":1521581,"jp":"同行者のステータスを17%継承","fr":"Hérite de 17 % de ses stats"}
+{"id":1521582,"jp":"同行者のステータスを18%継承","fr":"Hérite de 18 % de ses stats"}
 {"id":1521583,"jp":"タフ","fr":"Robuste"}
 {"id":1521584,"jp":"孤高","fr":"Solitaire"}
 {"id":1521585,"jp":"頑丈","fr":"Solide"}
@@ -66020,7 +66020,7 @@
 {"id":1561556,"jp":"必要な素材を所持しています。","fr":"Vous possédez les matériaux requis."}
 {"id":1561557,"jp":"フィールド探索を完了し、各種イベントに参加すると、より多くの報酬を獲得できます。","fr":"Terminer l'exploration du terrain et participer aux divers événements permet d'obtenir davantage de récompenses."}
 {"id":1561558,"jp":"フィールドを探索し続けると報酬が解放されます。","fr":"Poursuivez l'exploration pour débloquer des récompenses."}
-{"id":1561559,"jp":"同行者のステータスが上昇","fr":"Hausse des statistiques du compagnon"}
+{"id":1561559,"jp":"同行者のステータスが上昇","fr":"Hausse de ses stats"}
 {"id":1561560,"jp":"同行者","fr":"Compagnon"}
 {"id":1561561,"jp":"提供確率","fr":"Probabilités d'obtention"}
 {"id":1561562,"jp":"履歴","fr":"Historique"}
