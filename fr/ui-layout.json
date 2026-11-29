@@ -303,10 +303,21 @@
         "object": "*/txt_taskTitle",
         "text": {
           "m_enableAutoSizing": 1,
-          "m_fontSizeMin": 16,
-          "m_fontSizeMax": 28
+          "m_fontSizeMin": 14,
+          "m_fontSizeMax": 28,
+          "m_enableWordWrapping": 0
         },
-        "why": "Titres des étapes du Voyage des étoiles : le texte rétrécit sur deux lignes au plus."
+        "why": "Titres des étapes de la Chronique : sur une ligne, le texte rétrécit au lieu de passer sous la progression."
+      },
+      {
+        "object": "*/text_taskDesc",
+        "text": {
+          "m_enableAutoSizing": 1,
+          "m_fontSizeMin": 14,
+          "m_fontSizeMax": 24,
+          "m_lineSpacing": 0
+        },
+        "why": "Descriptions de la Chronique : interligne japonais négatif remis à 0, le texte rétrécit pour tenir dans la cellule."
       }
     ],
     "assets/resourcesassets/ui/pages/journey/pagestarjourney.prefab": [
@@ -314,10 +325,21 @@
         "object": "*/txt_taskTitle",
         "text": {
           "m_enableAutoSizing": 1,
-          "m_fontSizeMin": 16,
-          "m_fontSizeMax": 28
+          "m_fontSizeMin": 14,
+          "m_fontSizeMax": 28,
+          "m_enableWordWrapping": 0
         },
-        "why": "Titres des étapes du Voyage des étoiles : le texte rétrécit sur deux lignes au plus."
+        "why": "Titres des étapes de la Chronique : sur une ligne, le texte rétrécit au lieu de passer sous la progression."
+      },
+      {
+        "object": "*/text_taskDesc",
+        "text": {
+          "m_enableAutoSizing": 1,
+          "m_fontSizeMin": 14,
+          "m_fontSizeMax": 24,
+          "m_lineSpacing": 0
+        },
+        "why": "Descriptions de la Chronique : interligne japonais négatif remis à 0, le texte rétrécit pour tenir dans la cellule."
       }
     ],
     "assets/resourcesassets/ui/pages/pet/modulepetboxinfo.prefab": [
@@ -517,6 +539,30 @@
           "m_text": "Cette zone n'est pas encore débloquée"
         },
         "why": "Texte écrit en japonais dans le prefab, affiché tel quel par le jeu."
+      }
+    ],
+    "assets/resourcesassets/ui/pages/gameact/modules/modulendaysactivity.prefab": [
+      {
+        "object": "*/cellActivityTarget/AnimRoot/state/*/txt_content",
+        "text": {
+          "m_enableAutoSizing": 1,
+          "m_fontSizeMin": 16,
+          "m_fontSizeMax": 26
+        },
+        "why": "Missions d'événement (Petit héros en formation) : le texte rétrécit au lieu de passer sous la récompense."
+      }
+    ],
+    "assets/resourcesassets/ui/pages/gameact/modules/modulegameactivitymaintaskreward.prefab": [
+      {
+        "object": "*/cellNewBudsInfo/animroot/txt_name",
+        "text": {
+          "m_enableAutoSizing": 1,
+          "m_fontSizeMin": 14,
+          "m_fontSizeMax": 24,
+          "m_lineSpacing": 0,
+          "m_characterSpacing": 0
+        },
+        "why": "Récompenses de l'histoire principale : interligne japonais négatif remis à 0, le texte rétrécit pour tenir dans sa pastille."
       }
     ]
   },
