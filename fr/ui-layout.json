@@ -589,6 +589,15 @@
           "m_characterSpacing": 0
         },
         "why": "Récompenses de l'histoire principale : interligne japonais négatif remis à 0, le texte rétrécit pour tenir dans sa pastille."
+      },
+      {
+        "object": "*/txtroot/animroot/txt_desc",
+        "text": {
+          "m_enableAutoSizing": 1,
+          "m_fontSizeMin": 14,
+          "m_fontSizeMax": 22
+        },
+        "why": "Présentation d'événement : le texte rétrécit pour rester au-dessus de l'aperçu des récompenses."
       }
     ],
     "assets/resourcesassets/ui/pages/gameact/modules/modulegameactivitylinkvehicle.prefab": [
@@ -715,6 +724,68 @@
     "assets/resourcesassets/ui/pages/gameact/modules/moduleactivitycrossindustry.prefab": [
       {
         "object": "*/board/content/txt_desc",
+        "text": {
+          "m_enableAutoSizing": 1,
+          "m_fontSizeMin": 14,
+          "m_fontSizeMax": 22
+        },
+        "why": "Présentation d'événement : le texte rétrécit pour rester au-dessus de l'aperçu des récompenses."
+      }
+    ],
+    "assets/resourcesassets/ui/pages/gameact/modules/moduleguideact.prefab": [
+      {
+        "object": "moduleGuideAct/board/txt_desc",
+        "text": {
+          "m_enableAutoSizing": 1,
+          "m_fontSizeMin": 13,
+          "m_fontSizeMax": 22,
+          "m_lineSpacing": 30
+        },
+        "why": "Lettre de présentation (Chronique du voyage stellaire : départ) : cadre fixe de 165 px qui ne suit plus le texte, interligne réduit, taille automatique ; le texte reste au-dessus de l'aperçu des récompenses.",
+        "fitter": {
+          "m_VerticalFit": 0
+        },
+        "rect": {
+          "m_SizeDelta.y": 165
+        }
+      }
+    ],
+    "assets/resourcesassets/ui/pages/gameact/modules/modulegameactivitydoublereward.prefab": [
+      {
+        "object": "*txt_desc",
+        "text": {
+          "m_enableAutoSizing": 1,
+          "m_fontSizeMin": 14,
+          "m_fontSizeMax": 22
+        },
+        "why": "Présentation d'événement : le texte rétrécit pour rester au-dessus de l'aperçu des récompenses."
+      }
+    ],
+    "assets/resourcesassets/ui/pages/gameact/modules/modulegameactivityspecialprobabilityboost.prefab": [
+      {
+        "object": "*txt_desc",
+        "text": {
+          "m_enableAutoSizing": 1,
+          "m_fontSizeMin": 14,
+          "m_fontSizeMax": 22
+        },
+        "why": "Présentation d'événement : le texte rétrécit pour rester au-dessus de l'aperçu des récompenses."
+      }
+    ],
+    "assets/resourcesassets/ui/pages/gameact/modules/modulelimitedtimeactivity.prefab": [
+      {
+        "object": "*txt_desc",
+        "text": {
+          "m_enableAutoSizing": 1,
+          "m_fontSizeMin": 14,
+          "m_fontSizeMax": 22
+        },
+        "why": "Présentation d'événement : le texte rétrécit pour rester au-dessus de l'aperçu des récompenses."
+      }
+    ],
+    "assets/resourcesassets/ui/pages/gameact/modules/moduleactivityevent8001entrance.prefab": [
+      {
+        "object": "*/txt_Copywriting",
         "text": {
           "m_enableAutoSizing": 1,
           "m_fontSizeMin": 14,
