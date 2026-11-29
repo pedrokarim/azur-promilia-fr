@@ -20,6 +20,8 @@ Le patcher corrige ces cas en modifiant quelques réglages des textes TextMeshPr
 - `object` désigne les textes visés par leur chemin dans la hiérarchie du prefab. `*` remplace n’importe quelle suite de caractères.
 - `count` est le nombre d’objets attendu. La fabrication s’arrête si le prefab a changé et ne correspond plus.
 - `text` modifie le composant TextMeshPro, `rect` le RectTransform de l’objet (`m_SizeDelta.x` pour la largeur).
+- `fitter` modifie le ContentSizeFitter du même objet. Tant qu’il fait suivre le texte au cadre (`m_HorizontalFit` ou `m_VerticalFit` à 2), la taille automatique ne joue jamais : le mettre à 0 et fixer la taille dans `rect`.
+- `when_text` limite la règle à l’objet dont le texte d’origine est celui-ci (textes japonais écrits dans le prefab).
 - `why` dit ce que la règle corrige.
 
 Les réglages utilisés :

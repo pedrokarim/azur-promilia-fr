@@ -304,10 +304,17 @@
         "text": {
           "m_enableAutoSizing": 1,
           "m_fontSizeMin": 14,
-          "m_fontSizeMax": 28,
+          "m_fontSizeMax": 22,
           "m_enableWordWrapping": 0
         },
-        "why": "Titres des étapes de la Chronique : sur une ligne, le texte rétrécit au lieu de passer sous la progression."
+        "why": "Titres de la Chronique : cadre de 330 px qui ne suit plus le texte, une ligne, taille automatique ; le titre ne passe plus sous la progression.",
+        "fitter": {
+          "m_HorizontalFit": 0,
+          "m_VerticalFit": 0
+        },
+        "rect": {
+          "m_SizeDelta.x": 330
+        }
       },
       {
         "object": "*/text_taskDesc",
@@ -317,7 +324,13 @@
           "m_fontSizeMax": 24,
           "m_lineSpacing": 0
         },
-        "why": "Descriptions de la Chronique : interligne japonais négatif remis à 0, le texte rétrécit pour tenir dans la cellule."
+        "why": "Descriptions de la Chronique : hauteur fixe de 60 px, interligne japonais négatif remis à 0, le texte rétrécit pour tenir dans la cellule.",
+        "fitter": {
+          "m_VerticalFit": 0
+        },
+        "rect": {
+          "m_SizeDelta.y": 60
+        }
       }
     ],
     "assets/resourcesassets/ui/pages/journey/pagestarjourney.prefab": [
@@ -326,10 +339,17 @@
         "text": {
           "m_enableAutoSizing": 1,
           "m_fontSizeMin": 14,
-          "m_fontSizeMax": 28,
+          "m_fontSizeMax": 22,
           "m_enableWordWrapping": 0
         },
-        "why": "Titres des étapes de la Chronique : sur une ligne, le texte rétrécit au lieu de passer sous la progression."
+        "why": "Titres de la Chronique : cadre de 330 px qui ne suit plus le texte, une ligne, taille automatique ; le titre ne passe plus sous la progression.",
+        "fitter": {
+          "m_HorizontalFit": 0,
+          "m_VerticalFit": 0
+        },
+        "rect": {
+          "m_SizeDelta.x": 330
+        }
       },
       {
         "object": "*/text_taskDesc",
@@ -339,7 +359,13 @@
           "m_fontSizeMax": 24,
           "m_lineSpacing": 0
         },
-        "why": "Descriptions de la Chronique : interligne japonais négatif remis à 0, le texte rétrécit pour tenir dans la cellule."
+        "why": "Descriptions de la Chronique : hauteur fixe de 60 px, interligne japonais négatif remis à 0, le texte rétrécit pour tenir dans la cellule.",
+        "fitter": {
+          "m_VerticalFit": 0
+        },
+        "rect": {
+          "m_SizeDelta.y": 60
+        }
       }
     ],
     "assets/resourcesassets/ui/pages/pet/modulepetboxinfo.prefab": [
@@ -627,6 +653,72 @@
           "m_enableAutoSizing": 1,
           "m_fontSizeMin": 14,
           "m_fontSizeMax": 24
+        },
+        "why": "Présentation d'événement : le texte rétrécit pour rester au-dessus de l'aperçu des récompenses."
+      }
+    ],
+    "assets/resourcesassets/ui/pages/gameact/modules/modulegameactivitykibobattle.prefab": [
+      {
+        "object": "*/board/content/txt_desc",
+        "text": {
+          "m_enableAutoSizing": 1,
+          "m_fontSizeMin": 14,
+          "m_fontSizeMax": 22
+        },
+        "why": "Présentation d'événement : le texte rétrécit pour rester au-dessus de l'aperçu des récompenses."
+      }
+    ],
+    "assets/resourcesassets/ui/pages/gameact/modules/modulegameactivitykibotravel.prefab": [
+      {
+        "object": "*/board/content/txt_desc",
+        "text": {
+          "m_enableAutoSizing": 1,
+          "m_fontSizeMin": 14,
+          "m_fontSizeMax": 22
+        },
+        "why": "Présentation d'événement : le texte rétrécit pour rester au-dessus de l'aperçu des récompenses."
+      }
+    ],
+    "assets/resourcesassets/ui/pages/gameact/modules/modulegameactivityredungeon.prefab": [
+      {
+        "object": "*/board/content/txt_desc",
+        "text": {
+          "m_enableAutoSizing": 1,
+          "m_fontSizeMin": 14,
+          "m_fontSizeMax": 22
+        },
+        "why": "Présentation d'événement : le texte rétrécit pour rester au-dessus de l'aperçu des récompenses."
+      }
+    ],
+    "assets/resourcesassets/ui/pages/gameact/modules/modulegameactivitytask.prefab": [
+      {
+        "object": "*/board/content/txt_desc",
+        "text": {
+          "m_enableAutoSizing": 1,
+          "m_fontSizeMin": 14,
+          "m_fontSizeMax": 22
+        },
+        "why": "Présentation d'événement : le texte rétrécit pour rester au-dessus de l'aperçu des récompenses."
+      }
+    ],
+    "assets/resourcesassets/ui/pages/gameact/modules/moduleactivitycommit.prefab": [
+      {
+        "object": "*/board/content/txt_desc",
+        "text": {
+          "m_enableAutoSizing": 1,
+          "m_fontSizeMin": 14,
+          "m_fontSizeMax": 22
+        },
+        "why": "Présentation d'événement : le texte rétrécit pour rester au-dessus de l'aperçu des récompenses."
+      }
+    ],
+    "assets/resourcesassets/ui/pages/gameact/modules/moduleactivitycrossindustry.prefab": [
+      {
+        "object": "*/board/content/txt_desc",
+        "text": {
+          "m_enableAutoSizing": 1,
+          "m_fontSizeMin": 14,
+          "m_fontSizeMax": 22
         },
         "why": "Présentation d'événement : le texte rétrécit pour rester au-dessus de l'aperçu des récompenses."
       }
