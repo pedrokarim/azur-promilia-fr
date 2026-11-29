@@ -435,6 +435,37 @@
         },
         "why": "Fiches de Kibo (Taille, Vitesse) : espacement japonais retiré, le texte rétrécit si besoin."
       }
+    ],
+    "assets/resourcesassets/ui/pages/gacha/pagegachashow.prefab": [
+      {
+        "object": "*/groupBottomBtn/Root/btn_*/animroot/txt_Title*",
+        "text": {
+          "m_enableAutoSizing": 1,
+          "m_fontSizeMin": 16,
+          "m_fontSizeMax": 30,
+          "m_enableWordWrapping": 0
+        },
+        "why": "Résultats d'Observation : les boutons rétrécissent sur une ligne au lieu de passer sur deux et de sortir du cadre."
+      }
+    ],
+    "assets/resourcesassets/ui/pages/main/cellmainmenufuncitem.prefab": [
+      {
+        "object": "cellMainMenuFuncItem/txt_name",
+        "text": {
+          "m_fontSizeMin": 14,
+          "m_fontSizeMax": 20
+        },
+        "why": "Menu principal : les libellés restent lisibles et ne touchent plus leurs voisins."
+      }
+    ],
+    "assets/resourcesassets/ui/pages/specialshop/pagecommonfashionbuy.prefab": [
+      {
+        "object": "*/active_unlock/heroUnlock",
+        "text": {
+          "m_text": "Vous n'avez pas encore obtenu ce personnage."
+        },
+        "why": "Texte écrit en japonais dans le prefab, jamais remplacé par le jeu."
+      }
     ]
   },
   "calls": {

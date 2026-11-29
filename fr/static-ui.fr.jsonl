@@ -2,7 +2,7 @@
 {"key": "5F8A70DB", "jp": "", "en": "Choose 1 Anima to designate as the pickup", "fr": "Choisissez 1 Anima à mettre en vedette"}
 {"key": "2F7A37CE", "jp": "", "en": "Formation", "fr": "Équipe"}
 {"key": "8A325B12", "jp": "", "en": "Protagonist Accessory\nStamina Potion", "fr": "Accessoire du personnage principal\nPotion d'endurance"}
-{"key": "0FFE9731", "jp": "1回観測", "en": "Observe x1", "fr": "Observation ×1"}
+{"key": "0FFE9731", "jp": "1回観測", "en": "Observe x1", "fr": "Observer ×1"}
 {"key": "0013E1FB", "jp": "", "en": "There might be a way through here... Want to try?", "fr": "Il y a peut-être un passage par ici… On essaie ?"}
 {"key": "00CADA7D", "jp": "レアリティ", "en": "Rarity", "fr": "Rareté"}
 {"key": "01285E09", "jp": "お試し", "en": "Trial", "fr": "Essai"}
@@ -257,7 +257,7 @@
 {"key": "6B55DD2B", "jp": "", "en": "A Rough Gem Shines", "fr": "L'éclat d'une pierre brute"}
 {"key": "6BC8C974", "jp": "", "en": "Selective Observation Progress", "fr": "Progression de l'Observation sélective"}
 {"key": "6C2C8383", "jp": "", "en": "Open Know-How", "fr": "Ouvrir le Savoir-faire"}
-{"key": "6C3427D7", "jp": "", "en": "Observe x10", "fr": "Observation ×10"}
+{"key": "6C3427D7", "jp": "", "en": "Observe x10", "fr": "Observer ×10"}
 {"key": "6CEE667C", "jp": "", "en": "Current Link Power", "fr": "Puissance de lien actuelle"}
 {"key": "6D19D1F0+1", "jp": "", "en": "Purchasable from Phase 2", "fr": "Achetable à partir de la phase 2"}
 {"key": "6D8DE63E", "jp": "", "en": "Rewards Claimed", "fr": "Récompenses récupérées"}
@@ -3379,7 +3379,7 @@
 {"key": "54E68CDD", "jp": "撃破！", "en": "Defeated!", "fr": "K.O. !"}
 {"key": "55242192", "jp": "", "en": "Southern Valley - Exploration Complete", "fr": "Vallée du Sud - Exploration terminée"}
 {"key": "5536A59F", "jp": "", "en": "No templates yet. Tap \"Create Template\" to add one", "fr": "Aucun modèle. Touchez « Créer un modèle » pour en ajouter un"}
-{"key": "5565E543", "jp": "星祝", "en": "Star Blessing", "fr": "Bénédiction stellaire"}
+{"key": "5565E543", "jp": "星祝", "en": "Star Blessing", "fr": "Bénédiction"}
 {"key": "55A9A93F", "jp": "", "en": "HP+ 360", "fr": "PV+ 360"}
 {"key": "55D4790C", "jp": "", "en": "Number", "fr": "Nombre"}
 {"key": "55E7D4A6", "jp": "", "en": "Chive Pocket", "fr": "Chausson à la ciboulette"}
