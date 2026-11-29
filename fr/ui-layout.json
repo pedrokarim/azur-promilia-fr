@@ -258,6 +258,58 @@
           "m_characterSpacing": 0
         },
         "why": "Badge de rôle (Amplification, Assaut…) : le texte rétrécit pour tenir dans le badge."
+      },
+      {
+        "object": "*/heroPropertyNode/ExBtns/*/txt_giveGift",
+        "count": 3,
+        "text": {
+          "m_enableAutoSizing": 1,
+          "m_fontSizeMin": 14,
+          "m_fontSizeMax": 30,
+          "m_characterSpacing": 0,
+          "m_enableWordWrapping": 0
+        },
+        "why": "Boutons ronds de la fiche (Décoration, Offrir) : espacement japonais de 16 retiré, une ligne, taille automatique ; plus de « Décoratio / n »."
+      },
+      {
+        "object": "*/talentBtn/rankLabel",
+        "text": {
+          "m_enableAutoSizing": 1,
+          "m_fontSizeMin": 13,
+          "m_fontSizeMax": 22
+        },
+        "why": "Niveau d'ascension : cadre de 160 px qui s'arrête au bord du bouton (au lieu de 64 px dont le texte sortait), taille automatique ; il ne passe plus sous « Accordage ».",
+        "rect": {
+          "m_SizeDelta.x": 160
+        }
+      },
+      {
+        "object": "*/btn_heroGrade/dingxian/Text",
+        "text": {
+          "m_characterSpacing": 0
+        },
+        "why": "Accordage : espacement japonais de 19 retiré, le mot décoratif s'arrête plus à droite et laisse la place au Niveau d'ascension."
+      },
+      {
+        "object": "*/Board3/Scaler/skillInfo/txt_title",
+        "text": {
+          "m_enableAutoSizing": 1,
+          "m_fontSizeMin": 13,
+          "m_fontSizeMax": 14
+        },
+        "why": "COMPÉTENCE DE COMBAT : cadre élargi de 144 px vers la droite, bord gauche inchangé ; le losange posé au centre du cadre se décale de 72 px et le titre ne le touche plus.",
+        "rect": {
+          "m_SizeDelta.x": 453,
+          "m_AnchoredPosition.x": -52
+        }
+      },
+      {
+        "object": "*/btn_more/TxtMore",
+        "when_text": "MORE",
+        "text": {
+          "m_text": "PLUS"
+        },
+        "why": "Bouton « MORE » écrit en anglais dans le prefab de la fiche de personnage."
       }
     ],
     "assets/resourcesassets/ui/pages/gacha/pagegacha.prefab": [
@@ -594,10 +646,18 @@
         "object": "*/txtroot/animroot/txt_desc",
         "text": {
           "m_enableAutoSizing": 1,
-          "m_fontSizeMin": 14,
-          "m_fontSizeMax": 22
+          "m_fontSizeMin": 13,
+          "m_fontSizeMax": 22,
+          "m_lineSpacing": 30,
+          "m_overflowMode": 0
         },
-        "why": "Présentation d'événement : le texte rétrécit pour rester au-dessus de l'aperçu des récompenses."
+        "why": "Présentation d'événement : cadre fixe de 116 px (les trois lignes en pointillés du prefab), interligne japonais de 63,9 ramené à 30, taille automatique ; le texte reste au-dessus de la liste des récompenses.",
+        "fitter": {
+          "m_VerticalFit": 0
+        },
+        "rect": {
+          "m_SizeDelta.y": 116
+        }
       }
     ],
     "assets/resourcesassets/ui/pages/gameact/modules/modulegameactivitylinkvehicle.prefab": [
@@ -627,10 +687,15 @@
         "object": "*/txt_content/anim_content/txt_desc",
         "text": {
           "m_enableAutoSizing": 1,
-          "m_fontSizeMin": 14,
-          "m_fontSizeMax": 22
+          "m_fontSizeMin": 13,
+          "m_fontSizeMax": 22,
+          "m_lineSpacing": 30
         },
-        "why": "Présentation d'événement : le texte rétrécit pour rester au-dessus de l'aperçu des récompenses."
+        "why": "Présentation d'événement : cadre de 110 px entre la durée et la liste des récompenses (y 105 à 215), interligne japonais de 100 ramené à 30, taille automatique.",
+        "rect": {
+          "m_SizeDelta.y": 110,
+          "m_AnchoredPosition.y": -10
+        }
       }
     ],
     "assets/resourcesassets/ui/pages/gameact/modules/moduleactivitycommon.prefab": [
@@ -638,10 +703,19 @@
         "object": "*/txt_content/anim_content/txt_desc",
         "text": {
           "m_enableAutoSizing": 1,
-          "m_fontSizeMin": 14,
-          "m_fontSizeMax": 22
+          "m_fontSizeMin": 13,
+          "m_fontSizeMax": 22,
+          "m_lineSpacing": 20,
+          "m_overflowMode": 0
         },
-        "why": "Présentation d'événement : le texte rétrécit pour rester au-dessus de l'aperçu des récompenses."
+        "why": "Présentation d'événement : cadre fixe de 135 px remonté de 17,5 px (y 0 à 135), qui s'arrête au haut du bloc des récompenses ; interligne japonais de 80 ramené à 20, taille automatique ; le texte ne descend plus sur « Aperçu de quelques récompenses ».",
+        "fitter": {
+          "m_VerticalFit": 0
+        },
+        "rect": {
+          "m_SizeDelta.y": 135,
+          "m_AnchoredPosition.y": 17.5
+        }
       }
     ],
     "assets/resourcesassets/ui/pages/gameact/modules/moduleactivityscenario.prefab": [
@@ -649,10 +723,17 @@
         "object": "*/txt_content/anim_content/txt_desc",
         "text": {
           "m_enableAutoSizing": 1,
-          "m_fontSizeMin": 14,
-          "m_fontSizeMax": 22
+          "m_fontSizeMin": 13,
+          "m_fontSizeMax": 22,
+          "m_lineSpacing": 30
         },
-        "why": "Présentation d'événement : le texte rétrécit pour rester au-dessus de l'aperçu des récompenses."
+        "why": "Présentation d'événement : cadre fixe de 130 px depuis le haut du bloc de texte, qui s'arrête au-dessus du libellé de l'aperçu des récompenses ; interligne japonais de 79 ramené à 30, taille automatique.",
+        "fitter": {
+          "m_VerticalFit": 0
+        },
+        "rect": {
+          "m_SizeDelta.y": 130
+        }
       }
     ],
     "assets/resourcesassets/ui/pages/gameact/modules/moduleactivityscenario_104001.prefab": [
@@ -660,10 +741,16 @@
         "object": "*/txt_content/anim_content/txt_desc",
         "text": {
           "m_enableAutoSizing": 1,
-          "m_fontSizeMin": 14,
+          "m_fontSizeMin": 13,
           "m_fontSizeMax": 24
         },
-        "why": "Présentation d'événement : le texte rétrécit pour rester au-dessus de l'aperçu des récompenses."
+        "why": "Présentation d'événement : cadre fixe de 185 px depuis le haut du bloc de texte, qui s'arrête au-dessus du libellé de l'aperçu des récompenses ; taille automatique.",
+        "fitter": {
+          "m_VerticalFit": 0
+        },
+        "rect": {
+          "m_SizeDelta.y": 185
+        }
       }
     ],
     "assets/resourcesassets/ui/pages/gameact/modules/modulegameactivitykibobattle.prefab": [
@@ -671,10 +758,18 @@
         "object": "*/board/content/txt_desc",
         "text": {
           "m_enableAutoSizing": 1,
-          "m_fontSizeMin": 14,
-          "m_fontSizeMax": 22
+          "m_fontSizeMin": 13,
+          "m_fontSizeMax": 22,
+          "m_lineSpacing": 30,
+          "m_overflowMode": 0
         },
-        "why": "Présentation d'événement : le texte rétrécit pour rester au-dessus de l'aperçu des récompenses."
+        "why": "Présentation d'événement : cadre fixe de 130 px qui s'arrête au haut du libellé de l'aperçu des récompenses, interligne japonais de 80,5 ramené à 30, taille automatique.",
+        "fitter": {
+          "m_VerticalFit": 0
+        },
+        "rect": {
+          "m_SizeDelta.y": 130
+        }
       }
     ],
     "assets/resourcesassets/ui/pages/gameact/modules/modulegameactivitykibotravel.prefab": [
@@ -682,10 +777,18 @@
         "object": "*/board/content/txt_desc",
         "text": {
           "m_enableAutoSizing": 1,
-          "m_fontSizeMin": 14,
-          "m_fontSizeMax": 22
+          "m_fontSizeMin": 13,
+          "m_fontSizeMax": 22,
+          "m_lineSpacing": 30,
+          "m_overflowMode": 0
         },
-        "why": "Présentation d'événement : le texte rétrécit pour rester au-dessus de l'aperçu des récompenses."
+        "why": "Présentation d'événement : cadre fixe de 130 px qui s'arrête au haut du libellé de l'aperçu des récompenses, interligne japonais de 80,5 ramené à 30, taille automatique.",
+        "fitter": {
+          "m_VerticalFit": 0
+        },
+        "rect": {
+          "m_SizeDelta.y": 130
+        }
       }
     ],
     "assets/resourcesassets/ui/pages/gameact/modules/modulegameactivityredungeon.prefab": [
@@ -693,10 +796,18 @@
         "object": "*/board/content/txt_desc",
         "text": {
           "m_enableAutoSizing": 1,
-          "m_fontSizeMin": 14,
-          "m_fontSizeMax": 22
+          "m_fontSizeMin": 13,
+          "m_fontSizeMax": 22,
+          "m_lineSpacing": 30,
+          "m_overflowMode": 0
         },
-        "why": "Présentation d'événement : le texte rétrécit pour rester au-dessus de l'aperçu des récompenses."
+        "why": "Présentation d'événement : cadre fixe de 130 px qui s'arrête au haut du libellé de l'aperçu des récompenses, interligne japonais de 80,5 ramené à 30, taille automatique.",
+        "fitter": {
+          "m_VerticalFit": 0
+        },
+        "rect": {
+          "m_SizeDelta.y": 130
+        }
       }
     ],
     "assets/resourcesassets/ui/pages/gameact/modules/modulegameactivitytask.prefab": [
@@ -704,10 +815,17 @@
         "object": "*/board/content/txt_desc",
         "text": {
           "m_enableAutoSizing": 1,
-          "m_fontSizeMin": 14,
-          "m_fontSizeMax": 22
+          "m_fontSizeMin": 13,
+          "m_fontSizeMax": 22,
+          "m_lineSpacing": 30
         },
-        "why": "Présentation d'événement : le texte rétrécit pour rester au-dessus de l'aperçu des récompenses."
+        "why": "Présentation d'événement : cadre fixe de 140 px qui s'arrête au-dessus du libellé placé sur la liste des récompenses, interligne japonais de 62 ramené à 30, taille automatique.",
+        "fitter": {
+          "m_VerticalFit": 0
+        },
+        "rect": {
+          "m_SizeDelta.y": 140
+        }
       }
     ],
     "assets/resourcesassets/ui/pages/gameact/modules/moduleactivitycommit.prefab": [
@@ -715,10 +833,18 @@
         "object": "*/board/content/txt_desc",
         "text": {
           "m_enableAutoSizing": 1,
-          "m_fontSizeMin": 14,
-          "m_fontSizeMax": 22
+          "m_fontSizeMin": 13,
+          "m_fontSizeMax": 22,
+          "m_lineSpacing": 30,
+          "m_overflowMode": 0
         },
-        "why": "Présentation d'événement : le texte rétrécit pour rester au-dessus de l'aperçu des récompenses."
+        "why": "Présentation d'événement : cadre fixe de 170 px qui s'arrête au haut du libellé de l'aperçu des récompenses, interligne japonais de 76,5 ramené à 30, taille automatique.",
+        "fitter": {
+          "m_VerticalFit": 0
+        },
+        "rect": {
+          "m_SizeDelta.y": 170
+        }
       }
     ],
     "assets/resourcesassets/ui/pages/gameact/modules/moduleactivitycrossindustry.prefab": [
@@ -726,10 +852,18 @@
         "object": "*/board/content/txt_desc",
         "text": {
           "m_enableAutoSizing": 1,
-          "m_fontSizeMin": 14,
-          "m_fontSizeMax": 22
+          "m_fontSizeMin": 13,
+          "m_fontSizeMax": 22,
+          "m_lineSpacing": 30,
+          "m_overflowMode": 0
         },
-        "why": "Présentation d'événement : le texte rétrécit pour rester au-dessus de l'aperçu des récompenses."
+        "why": "Présentation d'événement : cadre fixe de 210 px qui s'arrête au-dessus de la liste des récompenses, interligne japonais de 76,5 ramené à 30, taille automatique.",
+        "fitter": {
+          "m_VerticalFit": 0
+        },
+        "rect": {
+          "m_SizeDelta.y": 210
+        }
       }
     ],
     "assets/resourcesassets/ui/pages/gameact/modules/moduleguideact.prefab": [
@@ -752,13 +886,21 @@
     ],
     "assets/resourcesassets/ui/pages/gameact/modules/modulegameactivitydoublereward.prefab": [
       {
-        "object": "*txt_desc",
+        "object": "*/contentDetail/txt_desc",
         "text": {
           "m_enableAutoSizing": 1,
-          "m_fontSizeMin": 14,
-          "m_fontSizeMax": 22
+          "m_fontSizeMin": 13,
+          "m_fontSizeMax": 22,
+          "m_lineSpacing": 30,
+          "m_overflowMode": 0
         },
-        "why": "Présentation d'événement : le texte rétrécit pour rester au-dessus de l'aperçu des récompenses."
+        "why": "Présentation d'événement : cadre fixe de 240 px centré comme à l'origine, qui s'arrête au-dessus du bloc de l'aperçu et du bouton ; interligne japonais de 76,5 ramené à 30, taille automatique.",
+        "fitter": {
+          "m_VerticalFit": 0
+        },
+        "rect": {
+          "m_SizeDelta.y": 240
+        }
       }
     ],
     "assets/resourcesassets/ui/pages/gameact/modules/modulegameactivityspecialprobabilityboost.prefab": [
@@ -774,13 +916,20 @@
     ],
     "assets/resourcesassets/ui/pages/gameact/modules/modulelimitedtimeactivity.prefab": [
       {
-        "object": "*txt_desc",
+        "object": "*/commonContent/txt_desc",
         "text": {
           "m_enableAutoSizing": 1,
-          "m_fontSizeMin": 14,
-          "m_fontSizeMax": 22
+          "m_fontSizeMin": 13,
+          "m_fontSizeMax": 22,
+          "m_lineSpacing": 30
         },
-        "why": "Présentation d'événement : le texte rétrécit pour rester au-dessus de l'aperçu des récompenses."
+        "why": "Présentation d'événement : cadre fixe de 140 px qui s'arrête au-dessus du libellé placé sur la liste des récompenses, interligne japonais de 62 ramené à 30, taille automatique.",
+        "fitter": {
+          "m_VerticalFit": 0
+        },
+        "rect": {
+          "m_SizeDelta.y": 140
+        }
       }
     ],
     "assets/resourcesassets/ui/pages/gameact/modules/moduleactivityevent8001entrance.prefab": [
@@ -788,10 +937,58 @@
         "object": "*/txt_Copywriting",
         "text": {
           "m_enableAutoSizing": 1,
-          "m_fontSizeMin": 14,
-          "m_fontSizeMax": 22
+          "m_fontSizeMin": 13,
+          "m_fontSizeMax": 22,
+          "m_lineSpacing": 30
         },
-        "why": "Présentation d'événement : le texte rétrécit pour rester au-dessus de l'aperçu des récompenses."
+        "why": "Présentation d'événement : interligne japonais de 84 ramené à 30, le texte rétrécit pour tenir dans son cadre de 124 px au-dessus de l'aperçu des récompenses."
+      }
+    ],
+    "assets/resourcesassets/ui/pages/gameact/modules/moduleactivityrewardsguide.prefab": [
+      {
+        "object": "*/CellRewardsGuide/Task/bg/board/Vertical LTableView/Viewport/Content/txt_desc",
+        "text": {
+          "m_enableAutoSizing": 1,
+          "m_fontSizeMin": 13,
+          "m_fontSizeMax": 24,
+          "m_lineSpacing": 0,
+          "m_overflowMode": 0
+        },
+        "why": "Guide des bonus de départ : la description tient dans la zone de 154 px de la carte (cadre de 145 px au lieu de 382), interligne négatif remis à 0, taille automatique ; elle ne sort plus par le bas de la carte.",
+        "rect": {
+          "m_SizeDelta.y": 145
+        }
+      },
+      {
+        "object": "*/CellRewardsGuide/Task/bg/board/titlebg/txt_name",
+        "text": {
+          "m_enableAutoSizing": 1,
+          "m_fontSizeMin": 16,
+          "m_fontSizeMax": 32
+        },
+        "why": "Guide des bonus de départ : titre de carte sur 360 px au lieu de 279, même bord gauche, taille automatique ; il s'arrête avant le bord droit de la carte.",
+        "rect": {
+          "m_SizeDelta.x": 360,
+          "m_AnchoredPosition.x": -235.7
+        }
+      }
+    ],
+    "assets/resourcesassets/ui/pages/flymsg/pre_petboard.prefab": [
+      {
+        "object": "*/gene_cells/cell/cellItemElement_*/bg/txt_article",
+        "count": 4,
+        "text": {
+          "m_enableAutoSizing": 1,
+          "m_fontSizeMin": 13,
+          "m_fontSizeMax": 22,
+          "m_enableWordWrapping": 0,
+          "m_margin.z": 0
+        },
+        "why": "Info-bulle d'un Kibo sauvage : chaque trait sur une ligne, dans sa colonne de 247 px (cadre de 210 px après l'icône au lieu de 259 qui débordait sur la colonne voisine), taille automatique.",
+        "rect": {
+          "m_SizeDelta.x": 210,
+          "m_AnchoredPosition.x": 139.7
+        }
       }
     ]
   },
