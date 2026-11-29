@@ -41,7 +41,7 @@ Après une mise à jour du jeu, il faut refaire l’index des bundles, vérifier
 
 ## Choix de dialogue : le correctif à chaud
 
-Le jeu coupe le texte des choix de dialogue dans son code (`Lens.Gameplay.UI.CellInteractItem.ClampInteractText`) : un retour à la ligne tous les 15 caractères, sans regarder les espaces, et « ... » au-delà de 30. Aucune donnée ne règle ces longueurs.
+Le jeu coupe le texte des choix de dialogue dans son code (`Lens.Gameplay.UI.CellInteractItem.ClampInteractText`) : un retour à la ligne tous les 15 caractères, sans regarder les espaces, et `...` au-delà de 30. Aucune donnée ne règle ces longueurs.
 
 Le jeu embarque le système de correctif à chaud de HybridCLR, sans jamais l’appeler sur ce build. Le patcher pose donc, dans `fr/ui-layout.json` (`calls`), un appel à `CsHotfix.ApplyHotfix2` sur l’événement `m_OnCameraLive` de la caméra du monde. Le chargeur lit alors un paquet que le patcher dépose dans `StreamingAssets/CodeRes/HybridCLR/HotfixDlls` : un manifeste et une petite DLL qui remplace `ClampInteractText`. Le texte reste entier et TextMeshPro revient à la ligne entre les mots. `GameAssembly.dll` n’est pas modifié, et le patcher ne pose rien si son empreinte n’est pas celle du build prévu.
 
