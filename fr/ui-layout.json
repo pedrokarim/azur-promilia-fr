@@ -436,5 +436,15 @@
         "why": "Fiches de Kibo (Taille, Vitesse) : espacement japonais retiré, le texte rétrécit si besoin."
       }
     ]
+  },
+  "calls": {
+    "assets/resourcesassets/program/camera/pre_worldvirtualcamera.prefab": [
+      {
+        "event": "m_Transitions.m_OnCameraLive",
+        "type": "CsHotfix, Assembly-CSharp",
+        "method": "ApplyHotfix2",
+        "why": "Charge le correctif à chaud du patcher (choix de dialogue entiers) quand la caméra du monde devient active."
+      }
+    ]
   }
 }

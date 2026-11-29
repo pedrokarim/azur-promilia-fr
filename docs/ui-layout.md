@@ -13,7 +13,7 @@ Le patcher corrige ces cas en modifiant quelques réglages des textes TextMeshPr
   "object": "cellCommonDialogButtonShort/toggle_select/*/txt_content",
   "count": 2,
   "text": { "m_enableAutoSizing": 1, "m_fontSizeMin": 15, "m_fontSizeMax": 22 },
-  "why": "Choix de dialogue courts : le texte rétrécit au lieu de finir en points de suspension."
+  "why": "Choix de dialogue courts : le texte rétrécit au lieu de finir en points de suspension."
 }
 ```
 
@@ -38,3 +38,11 @@ Les fichiers du jeu sont chiffrés : la fabrication se fait sur une machine qui
 Le patcher vérifie le SHA-256 de chaque archive d’origine et les CRC du manifeste actif avant de poser un segment. Une archive qui ne correspond plus, après une mise à jour du jeu, reste en japonais d’origine, et le patcher l’indique. Le même mécanisme pose la table des menus fixes, voir [static-ui-maintenance.md](static-ui-maintenance.md).
 
 Après une mise à jour du jeu, il faut refaire l’index des bundles, vérifier que chaque règle trouve encore ses objets, puis refaire le pack.
+
+## Choix de dialogue : le correctif à chaud
+
+Le jeu coupe le texte des choix de dialogue dans son code (`Lens.Gameplay.UI.CellInteractItem.ClampInteractText`) : un retour à la ligne tous les 15 caractères, sans regarder les espaces, et « ... » au-delà de 30. Aucune donnée ne règle ces longueurs.
+
+Le jeu embarque le système de correctif à chaud de HybridCLR, sans jamais l’appeler sur ce build. Le patcher pose donc, dans `fr/ui-layout.json` (`calls`), un appel à `CsHotfix.ApplyHotfix2` sur l’événement `m_OnCameraLive` de la caméra du monde. Le chargeur lit alors un paquet que le patcher dépose dans `StreamingAssets/CodeRes/HybridCLR/HotfixDlls` : un manifeste et une petite DLL qui remplace `ClampInteractText`. Le texte reste entier et TextMeshPro revient à la ligne entre les mots. `GameAssembly.dll` n’est pas modifié, et le patcher ne pose rien si son empreinte n’est pas celle du build prévu.
+
+Les choix affichés avant la première arrivée dans le monde ouvert (prologue) gardent la coupe d’origine.
