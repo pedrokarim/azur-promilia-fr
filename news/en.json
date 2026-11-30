@@ -6,10 +6,40 @@
     "source": "https://pjs-static.azurpromilia.jp/project-3/announcement/prod/ec4c698e8c0335131d63711a2a307fee/index.html"
   },
   {
+    "category": "event",
+    "title": "Flower Haze in My Heart",
+    "body": "Event period\nNovember 26, 2026, after official launch – December 17, 2026, at 4:59 (UTC+9).\n\nObservation details\nDuring the event, the limited-time 5-star Anima Flower Dance (Assault) and the limited-time 4-star Anima Heart Drawn to Fragile Paper (Assault) can be obtained through Flower Haze in My Heart.\n\nThe drop rates of the 4-star Anima Future Star (Amplification) and It Doesn't Hurt～♪ (Support) will be significantly increased.\n\nFlower Haze in My Heart is a Bonded Hearts Observation. The guaranteed 5-star Anima counter is shared between Observations of the same type and carries over to future Bonded Hearts Observations. This counter is not shared with other Observation types.\n\nFor more information, please check Observation Details in the game.",
+    "source": "https://pjs-static.azurpromilia.jp/project-3/announcement/prod/6de918ddad8104f5b882099da0373dc0/index.html"
+  },
+  {
+    "category": "system",
+    "title": "Profile Card temporarily disabled",
+    "body": "Dear Starborn,\n\nThank you for playing Azur Promilia.\n\nWe have found an issue with the Profile Card feature (your Starborn profile screen). To address it, the feature has been temporarily disabled. It will return once the fix is complete.\n\nCompensation for this issue will be sent later by in-game mail.\n\nWe sincerely apologize for the inconvenience. Thank you for your continued support of Azur Promilia.\n\nThe Azur Promilia Operations Team",
+    "source": "https://pjs-static.azurpromilia.jp/project-3/announcement/prod/f33b2f7f778054f01094843b89747921/index.html"
+  },
+  {
+    "category": "system",
+    "title": "November 29 update",
+    "body": "Dear Starborn,\n\nA data update was applied on November 29 at 15:10. No maintenance is required for this update. Please restart the game and download the updated data.\n\nBug fixes\n\nFarm\n- Under certain conditions, pressing the button to leave the farm did not work.\n\nQuests\n- In some main quests, the story did not start properly, which blocked quest progress.\n\nDisplay and features\n- Some features or displays did not work correctly on certain screens.\n\nClient\n- Some temporary files kept accumulating, and disk usage kept growing.\n\nWe sincerely apologize for the inconvenience. Thank you for your continued support of Azur Promilia.\n\nThe Azur Promilia Operations Team",
+    "source": "https://pjs-static.azurpromilia.jp/project-3/announcement/prod/783558790a68558926240937ed84e0e4/index.html"
+  },
+  {
+    "category": "system",
+    "title": "November 27 update",
+    "body": "Dear Starborn,\n\nA data update was applied on November 27 at 23:25. No maintenance is required for this update. Please restart the game and download the updated data.\n\nBug fixes\n\nTutorial\n- If Kibo had already been placed up to the limit, the same guidance could occasionally repeat.\n- Purchasing the free Stella Card first prevented the tutorial from progressing.\n- Opening the wheel with a registered mount showed the mount screen first and blocked the tutorial.\n\nFarm\n- In Tushan Xiaoyu's Exclusive Hostel, parts of her body overlapped unnaturally while idle.\n- After leaving Echoes of the Heavenly Way, selecting the job of a team Kibo at the Farm HQ showed blank slots in the Kibo list.\n- Tapping the button repeatedly when receiving a Kibo by mail could occasionally break the Kibo Hut display.\n- On mobile, the button for viewing locked farm recipes was misplaced.\n\nCharacters and combat\n- Under certain conditions, Lan Xiangzi was not displayed correctly in combat.\n- The level-up effect did not appear when characters leveled up.\n\nDisplay and text\n- Part of the description was cut off on page 2 of the Star Zenith Chain help.\n- The Kibo Encyclopedia was not displayed correctly on iPad.\n- In Activity Quests, the move button's text overlapped its arrow.\n- The text of some Kibo Factors was cut off.\n- Some quest names were displayed in the wrong position.\n- Text overlapped in the sender field of mail.\n\nText updates\n- Some text has been corrected.\n\nWe sincerely apologize for the inconvenience. Thank you for your continued support of Azur Promilia.\n\nThe Azur Promilia Operations Team",
+    "source": "https://pjs-static.azurpromilia.jp/project-3/announcement/prod/49482c622a795bb7162aa2bc540042d5/index.html"
+  },
+  {
     "category": "system",
     "title": "Launch gift and download issues",
     "body": "Dear Starborn,\n\nThank you for playing Azur Promilia.\n\nSince the official launch, many Starborn have been enjoying their adventures across the continent of Promilia. The entire operations team sincerely appreciates your support.\n\nAs a token of our gratitude, we are giving away Glittering Trace ×10. Please log in and claim your rewards through the in-game mail system.\n\nAvailability: Until maintenance begins on January 5, 2027.\n\nEligibility: Start playing the game and unlock the mail feature before maintenance begins on January 5, 2027.\n\nMail expiration: 30 days.\n\nWe would also like to provide an update regarding the current gameplay experience.\n\nSome players have reported difficulties downloading and updating game data. We have identified issues where large data downloads or unstable network connections may cause lengthy downloads and data verification, stalled progress, or repeated data verification loops on the login screen.\n\nWe take these issues and all player feedback seriously and will continue implementing improvements gradually.\n\nWe sincerely thank everyone for their continued support and assistance in investigating these issues.\n\nThe Azur Promilia Operations Team",
     "source": "https://pjs-static.azurpromilia.jp/project-3/announcement/prod/976cbc5331a490928e32dd1e6d3e8bf5/index.html"
+  },
+  {
+    "category": "game",
+    "title": "Survey",
+    "body": "Dear Starborn,\n\nWe are running a survey to improve your game experience, and we would love to hear your thoughts.\n\nHow to respond\nOpen Mail from the in-game main menu and follow the link in the survey mail.\n\nParticipation reward\nUni ×2,000, attached to the survey mail.\n\nCompletion reward\nOnce you submit the survey, Secret Rainbow Crystal ×60 will be sent to you by in-game mail.\n\nWe look forward to your feedback.",
+    "source": "https://pjs-static.azurpromilia.jp/project-3/announcement/prod/8d237051a85e8cc68fbcfc7a3cb9060b/index.html"
   },
   {
     "category": "game",
@@ -64,5 +94,23 @@
     "title": "Chasing the Evening Mist",
     "body": "Availability\nAvailable from November 26, 2026, after official launch.\n\nUnlock requirements\nComplete Main Story Chapter 1: Young Wings.\n\nEvent details\nClear Ring of Genesis VII in Echoes of the Heavenly Way with a 3-star rating to obtain the 4-star character Han Youyou (Amplification · Fire & Wood).",
     "source": "https://pjs-static.azurpromilia.jp/project-3/announcement/prod/ba84152aeb3f4a7790c0bbe81001412f/index.html"
+  },
+  {
+    "category": "event",
+    "title": "Star Journey Record",
+    "body": "Availability\nAvailable from November 26, 2026, after official launch.\n\nUnlock requirements\nProgress through Main Story Chapter 1: First Time in Sprout Valley until you complete After Starlinking.\n\nEvent details\nDuring the event, complete Star Journey Record missions to earn Record Points. Claim rewards at each tier based on your total points.\n\nThe event offers a total of Pure Trace ×40 and Vow of Woven Time ×1. Use Vow of Woven Time to choose one of the following 5-star Anima: Rebirth (Support), Call of the Spirits (Support), Secret of the Kitchen (Assault), Feelings Taking Wing at Night (Explosion), Beneath the Azure Sky (Break), Energy Resupply (Break), Secret Rite Beneath the Moon (Assault), Dream of a Thousand Moons (Amplification), Thorough Cleaning (Break), and In Training (Explosion).",
+    "source": "https://pjs-static.azurpromilia.jp/project-3/announcement/prod/e9f4c7d2865eaf0f6e6bec31c104a63f/index.html"
+  },
+  {
+    "category": "event",
+    "title": "Gifts from the Star Sea",
+    "body": "Availability\nAvailable from November 26, 2026, after official launch.\n\nUnlock requirements\nProgress through Main Story Chapter 1: First Time in Sprout Valley until you complete Proceed.\n\nEvent details\nLog in during the event to claim rewards. Login rewards refresh daily at 5:00 (UTC+9).\n\nEvent rewards\nLog in for a total of 7 days to receive Pure Trace ×10, the 4-star character Nono (Break · Earth), and the mount Bouncy Adventurer.",
+    "source": "https://pjs-static.azurpromilia.jp/project-3/announcement/prod/4791ac70c1cf2823020d959b60683010/index.html"
+  },
+  {
+    "category": "event",
+    "title": "Starfall Journal",
+    "body": "Event period\nNovember 26, 2026, after official launch – January 5, 2027, at 4:59 (UTC+9).\n\nUnlock requirements\nProgress through Main Story Chapter 1: First Time in Sprout Valley until you complete Proceed.\n\nEvent details\nLog in during the event to claim the day's reward. Login rewards refresh daily at 5:00 (UTC+9).\n\nEvent rewards\nLog in for a total of 7 days to receive Glittering Trace ×10.",
+    "source": "https://pjs-static.azurpromilia.jp/project-3/announcement/prod/74e351d3590614ce4dabd5632f38aefc/index.html"
   }
 ]
