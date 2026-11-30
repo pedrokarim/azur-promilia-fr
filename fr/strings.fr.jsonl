@@ -16554,8 +16554,8 @@
 {"id":1511745,"jp":"【手紙】郵便局の手紙を解放×1","fr":"【Lettre】 Débloque une lettre du bureau de poste ×1"}
 {"id":1511746,"jp":"【物語】物語×1を解放","fr":"【Histoire】 Débloque une histoire ×1"}
 {"id":1511747,"jp":"【属性】キャラクターHP+55","fr":"【Attribut】 PV du personnage +55"}
-{"id":1511748,"jp":"<物語>物語×1を解放し、完了すると秘虹晶×25を獲得","fr":"<Histoire> Débloque une histoire ×1 ; une fois terminée, obtient Cristal d'arc-en-ciel secret ×25"}
-{"id":1511749,"jp":"<物語>物語×1を解放し、完了すると絆アニマ×1を獲得","fr":"<Histoire> Débloque une histoire ×1 ; une fois terminée, obtient Anima de Lien ×1"}
+{"id":1511748,"jp":"<物語>物語×1を解放し、完了すると秘虹晶×25を獲得","fr":"Histoire : débloque une histoire ×1 ; une fois terminée, obtient Cristal d'arc-en-ciel secret ×25"}
+{"id":1511749,"jp":"<物語>物語×1を解放し、完了すると絆アニマ×1を獲得","fr":"Histoire : débloque une histoire ×1 ; une fois terminée, obtient Anima de Lien ×1"}
 {"id":1511750,"jp":"訪問","fr":"Visite"}
 {"id":1511751,"jp":"マーカー","fr":"Repère"}
 {"id":1511752,"jp":"モーレンが与える雷属性ダメージが25%増加する。\n通常攻撃の4段目または5段目を発動している間、自身のよろけ耐性が上昇する。","fr":"Augmente de 25 % les DGT de Foudre infligés par Morwyn.\nAugmente sa résistance au déséquilibre pendant le 4e ou le 5e coup de son Attaque normale."}
@@ -63841,7 +63841,7 @@
 {"id":1559354,"jp":"飛行中は編成を変更できません。","fr":"Impossible de modifier la composition de l'équipe en plein vol."}
 {"id":1559355,"jp":"ボスエリアへワープしますか？","fr":"Voulez-vous vous téléporter dans la zone du boss ?"}
 {"id":1559356,"jp":"ボーナス一覧","fr":"Liste des bonus"}
-{"id":1559357,"jp":"<昇臨度{0}>","fr":"<Niveau d'ascension {0}>"}
+{"id":1559357,"jp":"<昇臨度{0}>","fr":"Niveau d'ascension {0}"}
 {"id":1559358,"jp":"星祝一覧","fr":"Liste des Bénédictions stellaires"}
 {"id":1559359,"jp":"授与済み","fr":"Accordé"}
 {"id":1559360,"jp":"未授与","fr":"Non accordé"}
