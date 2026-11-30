@@ -1,5 +1,5 @@
 {
-  "build": "3273853",
+  "build": "3283940",
   "about": "Règles de mise en page du pack français, voir docs/ui-layout.md.",
   "assets": {
     "assets/resourcesassets/ui/pages/dialogue/dialogwindow.prefab": [
@@ -91,7 +91,42 @@
           "m_fontSizeMax": 24,
           "m_characterSpacing": 0
         },
-        "why": "Boutons Comparer et Recommandé : espacement japonais retiré, le texte rétrécit si besoin."
+        "why": "Boutons Comparer et Recommandé : espacement japonais retiré, le texte rétrécit si besoin. Cadre du texte de 126 × 44 px, icône décalée à gauche pour lui laisser la place.",
+        "count": 1,
+        "rect": {
+          "m_AnchoredPosition.x": 20,
+          "m_SizeDelta.x": 126,
+          "m_SizeDelta.y": 44
+        }
+      },
+      {
+        "object": "*/btn_Compare/img_icon*",
+        "count": 2,
+        "rect": {
+          "m_AnchoredPosition.x": -64.4
+        },
+        "why": "Boutons Comparer et Recommandé : espacement japonais retiré, le texte rétrécit si besoin. Cadre du texte de 126 × 44 px, icône décalée à gauche pour lui laisser la place."
+      },
+      {
+        "object": "*/btn_*ecommend/text",
+        "count": 2,
+        "text": {
+          "m_enableWordWrapping": 0,
+          "m_enableAutoSizing": 1,
+          "m_fontSizeMax": 22
+        },
+        "rect": {
+          "m_SizeDelta.x": 0
+        },
+        "why": "Bouton « Recommandé » : le cadre du texte prend toute la largeur du bouton (44 px à l’origine), une ligne, taille automatique jusqu’à 22 ; la mention « RECOMMENDED » descend sous le mot."
+      },
+      {
+        "object": "*/btn_*ecommend/text/e",
+        "count": 2,
+        "rect": {
+          "m_AnchoredPosition.y": -24.5
+        },
+        "why": "Bouton « Recommandé » : le cadre du texte prend toute la largeur du bouton (44 px à l’origine), une ligne, taille automatique jusqu’à 22 ; la mention « RECOMMENDED » descend sous le mot."
       }
     ],
     "assets/resourcesassets/ui/pages/heropanel/pagewearpet.prefab": [
@@ -103,7 +138,42 @@
           "m_fontSizeMax": 24,
           "m_characterSpacing": 0
         },
-        "why": "Boutons Comparer et Recommandé : espacement japonais retiré, le texte rétrécit si besoin."
+        "why": "Boutons Comparer et Recommandé : espacement japonais retiré, le texte rétrécit si besoin. Cadre du texte de 126 × 44 px, icône décalée à gauche pour lui laisser la place.",
+        "count": 1,
+        "rect": {
+          "m_AnchoredPosition.x": 20,
+          "m_SizeDelta.x": 126,
+          "m_SizeDelta.y": 44
+        }
+      },
+      {
+        "object": "*/btn_Compare/img_icon*",
+        "count": 2,
+        "rect": {
+          "m_AnchoredPosition.x": -64.4
+        },
+        "why": "Boutons Comparer et Recommandé : espacement japonais retiré, le texte rétrécit si besoin. Cadre du texte de 126 × 44 px, icône décalée à gauche pour lui laisser la place."
+      },
+      {
+        "object": "*/btn_*ecommend/text",
+        "count": 2,
+        "text": {
+          "m_enableWordWrapping": 0,
+          "m_enableAutoSizing": 1,
+          "m_fontSizeMax": 22
+        },
+        "rect": {
+          "m_SizeDelta.x": 0
+        },
+        "why": "Bouton « Recommandé » : le cadre du texte prend toute la largeur du bouton (44 px à l’origine), une ligne, taille automatique jusqu’à 22 ; la mention « RECOMMENDED » descend sous le mot."
+      },
+      {
+        "object": "*/btn_*ecommend/text/e",
+        "count": 2,
+        "rect": {
+          "m_AnchoredPosition.y": -24.5
+        },
+        "why": "Bouton « Recommandé » : le cadre du texte prend toute la largeur du bouton (44 px à l’origine), une ligne, taille automatique jusqu’à 22 ; la mention « RECOMMENDED » descend sous le mot."
       }
     ],
     "assets/resourcesassets/ui/pages/accessory/moduleaccessorybagcontent.prefab": [
@@ -989,6 +1059,488 @@
         "rect": {
           "m_SizeDelta.x": 210,
           "m_AnchoredPosition.x": 139.7
+        }
+      }
+    ],
+    "assets/resourcesassets/ui/pages/dungeoncrisesconfrontation/pagecrisesconfrontationdetail.prefab": [
+      {
+        "object": "*/InfoOffset/levelInfo/txtTitle",
+        "count": 1,
+        "text": {
+          "m_fontSize": 18,
+          "m_fontSizeBase": 18,
+          "m_characterSpacing": 0
+        },
+        "rect": {
+          "m_AnchoredPosition.y": 27
+        },
+        "why": "Niveau et élément recommandés : taille 18 au lieu de 24, espacement japonais de 5 retiré ; les deux lignes s’écartent (y 27 et −20) et les icônes d’élément passent sous leur libellé, ancrées à son bord gauche : « Niveau recommandé : Niv. » ne touche plus la carte du boss."
+      },
+      {
+        "object": "*/InfoOffset/levelInfo/txtTitle/txt_level",
+        "count": 1,
+        "text": {
+          "m_fontSize": 18,
+          "m_fontSizeBase": 18,
+          "m_characterSpacing": 0
+        },
+        "why": "Niveau et élément recommandés : taille 18 au lieu de 24, espacement japonais de 5 retiré ; les deux lignes s’écartent (y 27 et −20) et les icônes d’élément passent sous leur libellé, ancrées à son bord gauche : « Niveau recommandé : Niv. » ne touche plus la carte du boss."
+      },
+      {
+        "object": "*/InfoOffset/levelInfo/txtRecommend",
+        "count": 1,
+        "text": {
+          "m_fontSize": 18,
+          "m_fontSizeBase": 18,
+          "m_characterSpacing": 0
+        },
+        "rect": {
+          "m_AnchoredPosition.y": -20
+        },
+        "why": "Niveau et élément recommandés : taille 18 au lieu de 24, espacement japonais de 5 retiré ; les deux lignes s’écartent (y 27 et −20) et les icônes d’élément passent sous leur libellé, ancrées à son bord gauche : « Niveau recommandé : Niv. » ne touche plus la carte du boss."
+      },
+      {
+        "object": "*/InfoOffset/levelInfo/txtRecommend/list_element",
+        "count": 1,
+        "rect": {
+          "m_AnchorMin.x": 0,
+          "m_AnchorMax.x": 0,
+          "m_AnchoredPosition.x": -42.5,
+          "m_AnchoredPosition.y": -42
+        },
+        "why": "Niveau et élément recommandés : taille 18 au lieu de 24, espacement japonais de 5 retiré ; les deux lignes s’écartent (y 27 et −20) et les icônes d’élément passent sous leur libellé, ancrées à son bord gauche : « Niveau recommandé : Niv. » ne touche plus la carte du boss."
+      }
+    ],
+    "assets/resourcesassets/ui/pages/dungeonentrust/mainentrustdetail/pagemainentrustdetail.prefab": [
+      {
+        "object": "*/InfoOffset/levelInfo/txtTitle",
+        "count": 1,
+        "text": {
+          "m_fontSize": 18,
+          "m_fontSizeBase": 18,
+          "m_characterSpacing": 0
+        },
+        "rect": {
+          "m_AnchoredPosition.y": 27
+        },
+        "why": "Niveau et élément recommandés : taille 18 au lieu de 24, espacement japonais de 5 retiré ; les deux lignes s’écartent (y 27 et −20) et les icônes d’élément passent sous leur libellé, ancrées à son bord gauche : « Niveau recommandé : Niv. » ne touche plus la carte du boss."
+      },
+      {
+        "object": "*/InfoOffset/levelInfo/txtTitle/txt_level",
+        "count": 1,
+        "text": {
+          "m_fontSize": 18,
+          "m_fontSizeBase": 18,
+          "m_characterSpacing": 0
+        },
+        "why": "Niveau et élément recommandés : taille 18 au lieu de 24, espacement japonais de 5 retiré ; les deux lignes s’écartent (y 27 et −20) et les icônes d’élément passent sous leur libellé, ancrées à son bord gauche : « Niveau recommandé : Niv. » ne touche plus la carte du boss."
+      },
+      {
+        "object": "*/InfoOffset/levelInfo/txtRecommend",
+        "count": 1,
+        "text": {
+          "m_fontSize": 18,
+          "m_fontSizeBase": 18,
+          "m_characterSpacing": 0
+        },
+        "rect": {
+          "m_AnchoredPosition.y": -20
+        },
+        "why": "Niveau et élément recommandés : taille 18 au lieu de 24, espacement japonais de 5 retiré ; les deux lignes s’écartent (y 27 et −20) et les icônes d’élément passent sous leur libellé, ancrées à son bord gauche : « Niveau recommandé : Niv. » ne touche plus la carte du boss."
+      },
+      {
+        "object": "*/InfoOffset/levelInfo/txtRecommend/list_element",
+        "count": 1,
+        "rect": {
+          "m_AnchorMin.x": 0,
+          "m_AnchorMax.x": 0,
+          "m_AnchoredPosition.x": -42.5,
+          "m_AnchoredPosition.y": -42
+        },
+        "why": "Niveau et élément recommandés : taille 18 au lieu de 24, espacement japonais de 5 retiré ; les deux lignes s’écartent (y 27 et −20) et les icônes d’élément passent sous leur libellé, ancrées à son bord gauche : « Niveau recommandé : Niv. » ne touche plus la carte du boss."
+      }
+    ],
+    "assets/resourcesassets/ui/pages/dungeonentrust/weeklyboss/pagedungeonentrustweeklybosssingle.prefab": [
+      {
+        "object": "*/InfoOffset/levelInfo/txtTitle",
+        "count": 1,
+        "text": {
+          "m_fontSize": 18,
+          "m_fontSizeBase": 18,
+          "m_characterSpacing": 0
+        },
+        "rect": {
+          "m_AnchoredPosition.y": 27
+        },
+        "why": "Niveau et élément recommandés : taille 18 au lieu de 24, espacement japonais de 5 retiré ; les deux lignes s’écartent (y 27 et −20) et les icônes d’élément passent sous leur libellé, ancrées à son bord gauche : « Niveau recommandé : Niv. » ne touche plus la carte du boss."
+      },
+      {
+        "object": "*/InfoOffset/levelInfo/txtTitle/txt_level",
+        "count": 1,
+        "text": {
+          "m_fontSize": 18,
+          "m_fontSizeBase": 18,
+          "m_characterSpacing": 0
+        },
+        "why": "Niveau et élément recommandés : taille 18 au lieu de 24, espacement japonais de 5 retiré ; les deux lignes s’écartent (y 27 et −20) et les icônes d’élément passent sous leur libellé, ancrées à son bord gauche : « Niveau recommandé : Niv. » ne touche plus la carte du boss."
+      },
+      {
+        "object": "*/InfoOffset/levelInfo/txtRecommend",
+        "count": 1,
+        "text": {
+          "m_fontSize": 18,
+          "m_fontSizeBase": 18,
+          "m_characterSpacing": 0
+        },
+        "rect": {
+          "m_AnchoredPosition.y": -20
+        },
+        "why": "Niveau et élément recommandés : taille 18 au lieu de 24, espacement japonais de 5 retiré ; les deux lignes s’écartent (y 27 et −20) et les icônes d’élément passent sous leur libellé, ancrées à son bord gauche : « Niveau recommandé : Niv. » ne touche plus la carte du boss."
+      },
+      {
+        "object": "*/InfoOffset/levelInfo/txtRecommend/list_element",
+        "count": 1,
+        "rect": {
+          "m_AnchorMin.x": 0,
+          "m_AnchorMax.x": 0,
+          "m_AnchoredPosition.x": -42.5,
+          "m_AnchoredPosition.y": -42
+        },
+        "why": "Niveau et élément recommandés : taille 18 au lieu de 24, espacement japonais de 5 retiré ; les deux lignes s’écartent (y 27 et −20) et les icônes d’élément passent sous leur libellé, ancrées à son bord gauche : « Niveau recommandé : Niv. » ne touche plus la carte du boss."
+      }
+    ],
+    "assets/resourcesassets/ui/pages/dungeonmaterial/moduledungeonmaterialformationdetail.prefab": [
+      {
+        "object": "*/InfoOffset/levelInfo/txtTitle",
+        "count": 1,
+        "text": {
+          "m_fontSize": 18,
+          "m_fontSizeBase": 18,
+          "m_characterSpacing": 0
+        },
+        "rect": {
+          "m_AnchoredPosition.y": 27
+        },
+        "why": "Niveau et élément recommandés : taille 18 au lieu de 24, espacement japonais de 5 retiré ; les deux lignes s’écartent (y 27 et −20) et les icônes d’élément passent sous leur libellé, ancrées à son bord gauche : « Niveau recommandé : Niv. » ne touche plus la carte du boss."
+      },
+      {
+        "object": "*/InfoOffset/levelInfo/txtTitle/txt_level",
+        "count": 1,
+        "text": {
+          "m_fontSize": 18,
+          "m_fontSizeBase": 18,
+          "m_characterSpacing": 0
+        },
+        "why": "Niveau et élément recommandés : taille 18 au lieu de 24, espacement japonais de 5 retiré ; les deux lignes s’écartent (y 27 et −20) et les icônes d’élément passent sous leur libellé, ancrées à son bord gauche : « Niveau recommandé : Niv. » ne touche plus la carte du boss."
+      },
+      {
+        "object": "*/InfoOffset/levelInfo/txtRecommend",
+        "count": 1,
+        "text": {
+          "m_fontSize": 18,
+          "m_fontSizeBase": 18,
+          "m_characterSpacing": 0
+        },
+        "rect": {
+          "m_AnchoredPosition.y": -20
+        },
+        "why": "Niveau et élément recommandés : taille 18 au lieu de 24, espacement japonais de 5 retiré ; les deux lignes s’écartent (y 27 et −20) et les icônes d’élément passent sous leur libellé, ancrées à son bord gauche : « Niveau recommandé : Niv. » ne touche plus la carte du boss."
+      },
+      {
+        "object": "*/InfoOffset/levelInfo/txtRecommend/list_element",
+        "count": 1,
+        "rect": {
+          "m_AnchorMin.x": 0,
+          "m_AnchorMax.x": 0,
+          "m_AnchoredPosition.x": -42.5,
+          "m_AnchoredPosition.y": -42
+        },
+        "why": "Niveau et élément recommandés : taille 18 au lieu de 24, espacement japonais de 5 retiré ; les deux lignes s’écartent (y 27 et −20) et les icônes d’élément passent sous leur libellé, ancrées à son bord gauche : « Niveau recommandé : Niv. » ne touche plus la carte du boss."
+      }
+    ],
+    "assets/resourcesassets/ui/pages/dungeonmaterial/pagedungeonmaterialformation.prefab": [
+      {
+        "object": "*/InfoOffset/levelInfo/txtTitle",
+        "count": 1,
+        "text": {
+          "m_fontSize": 18,
+          "m_fontSizeBase": 18,
+          "m_characterSpacing": 0
+        },
+        "rect": {
+          "m_AnchoredPosition.y": 27
+        },
+        "why": "Niveau et élément recommandés : taille 18 au lieu de 24, espacement japonais de 5 retiré ; les deux lignes s’écartent (y 27 et −20) et les icônes d’élément passent sous leur libellé, ancrées à son bord gauche : « Niveau recommandé : Niv. » ne touche plus la carte du boss."
+      },
+      {
+        "object": "*/InfoOffset/levelInfo/txtTitle/txt_level",
+        "count": 1,
+        "text": {
+          "m_fontSize": 18,
+          "m_fontSizeBase": 18,
+          "m_characterSpacing": 0
+        },
+        "why": "Niveau et élément recommandés : taille 18 au lieu de 24, espacement japonais de 5 retiré ; les deux lignes s’écartent (y 27 et −20) et les icônes d’élément passent sous leur libellé, ancrées à son bord gauche : « Niveau recommandé : Niv. » ne touche plus la carte du boss."
+      },
+      {
+        "object": "*/InfoOffset/levelInfo/txtRecommend",
+        "count": 1,
+        "text": {
+          "m_fontSize": 18,
+          "m_fontSizeBase": 18,
+          "m_characterSpacing": 0
+        },
+        "rect": {
+          "m_AnchoredPosition.y": -20
+        },
+        "why": "Niveau et élément recommandés : taille 18 au lieu de 24, espacement japonais de 5 retiré ; les deux lignes s’écartent (y 27 et −20) et les icônes d’élément passent sous leur libellé, ancrées à son bord gauche : « Niveau recommandé : Niv. » ne touche plus la carte du boss."
+      },
+      {
+        "object": "*/InfoOffset/levelInfo/txtRecommend/list_element",
+        "count": 1,
+        "rect": {
+          "m_AnchorMin.x": 0,
+          "m_AnchorMax.x": 0,
+          "m_AnchoredPosition.x": -42.5,
+          "m_AnchoredPosition.y": -42
+        },
+        "why": "Niveau et élément recommandés : taille 18 au lieu de 24, espacement japonais de 5 retiré ; les deux lignes s’écartent (y 27 et −20) et les icônes d’élément passent sous leur libellé, ancrées à son bord gauche : « Niveau recommandé : Niv. » ne touche plus la carte du boss."
+      }
+    ],
+    "assets/resourcesassets/ui/pages/multipleteam/pagemultipleteam.prefab": [
+      {
+        "object": "*/InfoOffset/levelInfo/txtTitle",
+        "count": 1,
+        "text": {
+          "m_fontSize": 18,
+          "m_fontSizeBase": 18,
+          "m_characterSpacing": 0
+        },
+        "rect": {
+          "m_AnchoredPosition.y": 27
+        },
+        "why": "Niveau et élément recommandés : taille 18 au lieu de 24, espacement japonais de 5 retiré ; les deux lignes s’écartent (y 27 et −20) et les icônes d’élément passent sous leur libellé, ancrées à son bord gauche : « Niveau recommandé : Niv. » ne touche plus la carte du boss."
+      },
+      {
+        "object": "*/InfoOffset/levelInfo/txtTitle/txt_level",
+        "count": 1,
+        "text": {
+          "m_fontSize": 18,
+          "m_fontSizeBase": 18,
+          "m_characterSpacing": 0
+        },
+        "why": "Niveau et élément recommandés : taille 18 au lieu de 24, espacement japonais de 5 retiré ; les deux lignes s’écartent (y 27 et −20) et les icônes d’élément passent sous leur libellé, ancrées à son bord gauche : « Niveau recommandé : Niv. » ne touche plus la carte du boss."
+      },
+      {
+        "object": "*/InfoOffset/levelInfo/txtRecommend",
+        "count": 1,
+        "text": {
+          "m_fontSize": 18,
+          "m_fontSizeBase": 18,
+          "m_characterSpacing": 0
+        },
+        "rect": {
+          "m_AnchoredPosition.y": -20
+        },
+        "why": "Niveau et élément recommandés : taille 18 au lieu de 24, espacement japonais de 5 retiré ; les deux lignes s’écartent (y 27 et −20) et les icônes d’élément passent sous leur libellé, ancrées à son bord gauche : « Niveau recommandé : Niv. » ne touche plus la carte du boss."
+      },
+      {
+        "object": "*/InfoOffset/levelInfo/txtRecommend/list_element",
+        "count": 1,
+        "rect": {
+          "m_AnchorMin.x": 0,
+          "m_AnchorMax.x": 0,
+          "m_AnchoredPosition.x": -42.5,
+          "m_AnchoredPosition.y": -42
+        },
+        "why": "Niveau et élément recommandés : taille 18 au lieu de 24, espacement japonais de 5 retiré ; les deux lignes s’écartent (y 27 et −20) et les icônes d’élément passent sous leur libellé, ancrées à son bord gauche : « Niveau recommandé : Niv. » ne touche plus la carte du boss."
+      }
+    ],
+    "assets/resourcesassets/ui/pages/petdueloutside/pagepetduelmain.prefab": [
+      {
+        "object": "*/offset_moduleRecElement/moduleRecElement/hor_left/txtTip1",
+        "count": 1,
+        "text": {
+          "m_fontSize": 18,
+          "m_fontSizeBase": 18,
+          "m_fontSizeMin": 18,
+          "m_fontSizeMax": 18,
+          "m_enableAutoSizing": 0,
+          "m_enableWordWrapping": 0
+        },
+        "why": "Duel de Kibo, bandeau des recommandations : libellés en taille fixe 18 sur une ligne (la taille automatique et le retour à la ligne se battaient avec le groupe de mise en page), fitters retirés des textes que le groupe dimensionne déjà, 8 px entre les blocs."
+      },
+      {
+        "object": "*/offset_moduleRecElement/moduleRecElement/hor_right/*",
+        "count": 2,
+        "text": {
+          "m_fontSize": 18,
+          "m_fontSizeBase": 18,
+          "m_fontSizeMin": 18,
+          "m_fontSizeMax": 18,
+          "m_enableAutoSizing": 0,
+          "m_enableWordWrapping": 0
+        },
+        "fitter": {
+          "m_HorizontalFit": 0,
+          "m_VerticalFit": 0
+        },
+        "why": "Duel de Kibo, bandeau des recommandations : libellés en taille fixe 18 sur une ligne (la taille automatique et le retour à la ligne se battaient avec le groupe de mise en page), fitters retirés des textes que le groupe dimensionne déjà, 8 px entre les blocs."
+      },
+      {
+        "object": "*/offset_moduleRecElement/moduleRecElement",
+        "count": 1,
+        "layout": {
+          "m_Spacing": 8
+        },
+        "why": "Duel de Kibo, bandeau des recommandations : libellés en taille fixe 18 sur une ligne (la taille automatique et le retour à la ligne se battaient avec le groupe de mise en page), fitters retirés des textes que le groupe dimensionne déjà, 8 px entre les blocs."
+      },
+      {
+        "object": "*/offset_moduleRecElement/moduleRecElement/hor_left",
+        "count": 1,
+        "layout": {
+          "m_Spacing": 8
+        },
+        "why": "Duel de Kibo, bandeau des recommandations : libellés en taille fixe 18 sur une ligne (la taille automatique et le retour à la ligne se battaient avec le groupe de mise en page), fitters retirés des textes que le groupe dimensionne déjà, 8 px entre les blocs."
+      },
+      {
+        "object": "*/offset_moduleRecElement/moduleRecElement/hor_right",
+        "count": 1,
+        "layout": {
+          "m_Spacing": 8
+        },
+        "why": "Duel de Kibo, bandeau des recommandations : libellés en taille fixe 18 sur une ligne (la taille automatique et le retour à la ligne se battaient avec le groupe de mise en page), fitters retirés des textes que le groupe dimensionne déjà, 8 px entre les blocs."
+      }
+    ],
+    "assets/resourcesassets/ui/commonmodules/unit/modulepetrecommendfilter.prefab": [
+      {
+        "object": "*/btn_*ecommend/text",
+        "count": 2,
+        "text": {
+          "m_enableWordWrapping": 0,
+          "m_enableAutoSizing": 1,
+          "m_fontSizeMax": 22
+        },
+        "rect": {
+          "m_SizeDelta.x": 0
+        },
+        "why": "Bouton « Recommandé » : le cadre du texte prend toute la largeur du bouton (44 px à l’origine), une ligne, taille automatique jusqu’à 22 ; la mention « RECOMMENDED » descend sous le mot."
+      },
+      {
+        "object": "*/btn_*ecommend/text/e",
+        "count": 2,
+        "rect": {
+          "m_AnchoredPosition.y": -24.5
+        },
+        "why": "Bouton « Recommandé » : le cadre du texte prend toute la largeur du bouton (44 px à l’origine), une ligne, taille automatique jusqu’à 22 ; la mention « RECOMMENDED » descend sous le mot."
+      }
+    ],
+    "assets/resourcesassets/ui/pages/task/moduletask.prefab": [
+      {
+        "object": "*TaskItem/cell/cellTaskDetail/root/buttonHit",
+        "count": 2,
+        "layout": {
+          "m_ChildControlWidth": 0
+        },
+        "why": "Suivi des quêtes, objectif à suivre (textTrace) : rien ne bornait sa largeur, le groupe lui donnait toute la longueur du texte et la ligne sortait loin à droite. Le groupe ne règle plus les largeurs, le texte garde un cadre de 326 px, revient à la ligne et la hauteur suit (hauteurs toujours réglées par le groupe)."
+      },
+      {
+        "object": "*TaskItem/cell/cellTaskDetail/root/buttonHit/textTrace",
+        "count": 2,
+        "rect": {
+          "m_SizeDelta.x": 326
+        },
+        "why": "Suivi des quêtes, objectif à suivre (textTrace) : rien ne bornait sa largeur, le groupe lui donnait toute la longueur du texte et la ligne sortait loin à droite. Le groupe ne règle plus les largeurs, le texte garde un cadre de 326 px, revient à la ligne et la hauteur suit (hauteurs toujours réglées par le groupe)."
+      },
+      {
+        "object": "*TaskItem/cell/cellTaskDetail/root/buttonTaskInfo/textTarget",
+        "count": 2,
+        "text": {
+          "m_lineSpacing": 0
+        },
+        "why": "Suivi des quêtes, détail de l’étape (textTarget) : la largeur est déjà bornée à 370 px et le texte revient à la ligne ; l’interligne japonais de −12 est remis à 0 pour que les lignes françaises (accents, jambages) ne se touchent pas."
+      }
+    ],
+    "assets/resourcesassets/ui/pages/task/cellnewtaskitem.prefab": [
+      {
+        "object": "cellNewTaskItem/cell/cellTaskDetail/root/buttonHit",
+        "count": 1,
+        "layout": {
+          "m_ChildControlWidth": 0
+        },
+        "why": "Nouvelle quête (cellNewTaskItem), objectif à suivre : même mise en page que le suivi des quêtes, cadre de 326 px au lieu de toute la longueur du texte, retour à la ligne, hauteur qui suit."
+      },
+      {
+        "object": "cellNewTaskItem/cell/cellTaskDetail/root/buttonHit/textTrace",
+        "count": 1,
+        "rect": {
+          "m_SizeDelta.x": 326
+        },
+        "why": "Nouvelle quête (cellNewTaskItem), objectif à suivre : même mise en page que le suivi des quêtes, cadre de 326 px au lieu de toute la longueur du texte, retour à la ligne, hauteur qui suit."
+      },
+      {
+        "object": "cellNewTaskItem/cell/cellTaskDetail/root/buttonTaskInfo/textTarget",
+        "count": 1,
+        "text": {
+          "m_lineSpacing": 0
+        },
+        "why": "Nouvelle quête (cellNewTaskItem), détail de l’étape : interligne japonais de −12 remis à 0 pour les lignes françaises."
+      }
+    ],
+    "assets/resourcesassets/ui/pages/home/homestation/pagestation.prefab": [
+      {
+        "object": "pageStation/Board/emptyPet/desc",
+        "count": 1,
+        "fitter": {
+          "m_HorizontalFit": 0
+        },
+        "rect": {
+          "m_SizeDelta.x": 800
+        },
+        "why": "Ferme, message « Il manque des Kibo… » (texte 1561255) : le ContentSizeFitter donnait au cadre la longueur de la plus longue ligne, et la phrase sortait du panneau de gauche des deux côtés. Cadre fixe de 800 px centré sur le panneau (879 px), le texte revient à la ligne ; le haut du cadre ne bouge pas, les lignes descendent vers le bouton."
+      },
+      {
+        "object": "pageStation/Board/coolieInfo/root/status/conditionContent/text",
+        "text": {
+          "m_enableWordWrapping": 0,
+          "m_enableAutoSizing": 1,
+          "m_fontSizeMin": 13,
+          "m_fontSizeMax": 22,
+          "m_HorizontalAlignment": 1
+        },
+        "why": "Affectation, libellé « Conditions d’affectation » (static-ui 17541502) : la case de 88 px, faite pour quatre caractères japonais, coupait le texte sur trois lignes. Une ligne alignée à gauche dans un cadre de 200 px dont le bord gauche reste en place, taille automatique.",
+        "rect": {
+          "m_SizeDelta.x": 200,
+          "m_AnchoredPosition.x": -2.42
+        }
+      },
+      {
+        "object": "pageStation/Board/coolieInfo/root/status/conditionContent/text/text_e",
+        "count": 1,
+        "rect": {
+          "m_AnchoredPosition.x": 130.69
+        },
+        "why": "Affectation, mention décorative « CONDITION », enfant du libellé : elle garde son écart d’origine avec le bord droit du libellé élargi (30,69 px) au lieu de retomber au milieu de « Conditions d’affectation »."
+      },
+      {
+        "object": "pageStation/Board/coolieInfo/root/status/conditionContent/horizontal_condition/conditionText",
+        "count": 1,
+        "layout": {
+          "m_ChildControlWidth": 0
+        },
+        "why": "Affectation, pastille des gabarits demandés : le groupe ne règle plus la largeur du texte. La pastille mesure 250 px (texte de 220 px et marges de 15 px) au lieu de suivre une liste qui la débordait."
+      },
+      {
+        "object": "pageStation/Board/coolieInfo/root/status/conditionContent/horizontal_condition/conditionText/txt_condition",
+        "text": {
+          "m_enableWordWrapping": 0,
+          "m_enableAutoSizing": 1,
+          "m_fontSizeMin": 11,
+          "m_fontSizeMax": 22
+        },
+        "why": "Affectation, pastille des gabarits demandés (liste suivie du texte 1559756) : cadre fixe de 220 px, une ligne, taille automatique ; deux gabarits restent en 22, la liste des quatre rétrécit pour tenir dans la pastille.",
+        "rect": {
+          "m_SizeDelta.x": 220
         }
       }
     ]

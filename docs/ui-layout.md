@@ -21,8 +21,11 @@ Le patcher corrige ces cas en modifiant quelques réglages des textes TextMeshPr
 - `count` est le nombre d’objets attendu. La fabrication s’arrête si le prefab a changé et ne correspond plus.
 - `text` modifie le composant TextMeshPro, `rect` le RectTransform de l’objet (`m_SizeDelta.x` pour la largeur).
 - `fitter` modifie le ContentSizeFitter du même objet. Tant qu’il fait suivre le texte au cadre (`m_HorizontalFit` ou `m_VerticalFit` à 2), la taille automatique ne joue jamais : le mettre à 0 et fixer la taille dans `rect`.
+- `layout` modifie le groupe de mise en page (Horizontal ou Vertical Layout Group) posé sur l’objet, par exemple `m_Spacing`.
 - `when_text` limite la règle à l’objet dont le texte d’origine est celui-ci (textes japonais écrits dans le prefab).
 - `why` dit ce que la règle corrige.
+
+Une règle qui porte `text` ou `when_text` vise des textes TextMeshPro. Sans eux, elle vise n’importe quel objet du prefab (une icône, un groupe de mise en page) et doit donner `count`, car `*` traverse aussi les niveaux de la hiérarchie. La fabrication refuse qu’un même composant soit modifié par deux règles, parce qu’après une écriture la relecture en mémoire rend l’ancien objet et que la première règle serait perdue.
 
 Les réglages utilisés :
 
@@ -32,6 +35,9 @@ Les réglages utilisés :
 | `m_enableWordWrapping` | Retour à la ligne automatique en bout de cadre. |
 | `m_characterSpacing`, `m_lineSpacing` | Espacement des lettres et interligne, réglés pour le japonais. |
 | `m_SizeDelta.x` | Largeur du cadre. |
+| `m_AnchorMin.x`, `m_AnchorMax.x`, `m_AnchoredPosition` | Ancrage et position du cadre dans son parent. |
+| `m_Spacing` (dans `layout`) | Espace entre les éléments d’un groupe de mise en page. |
+| `m_ChildControlWidth` (dans `layout`) | À 0, le groupe ne règle plus la largeur de ses enfants : chacun garde celle de son `rect`. Sert quand un texte sans `LayoutElement` prendrait toute sa longueur sur une ligne. |
 
 ## Fabrication
 
@@ -47,4 +53,4 @@ Le jeu coupe le texte des choix de dialogue dans son code (`Lens.Gameplay.UI.Cel
 
 Le jeu embarque le système de correctif à chaud de HybridCLR, sans jamais l’appeler sur ce build. Le patcher pose donc, dans `fr/ui-layout.json` (`calls`), un appel à `CsHotfix.ApplyHotfix2` sur l’événement `m_OnCameraLive` de la caméra du monde. Le chargeur lit alors un paquet que le patcher dépose dans `StreamingAssets/CodeRes/HybridCLR/HotfixDlls` : un manifeste et une petite DLL qui remplace `ClampInteractText`. Le texte reste entier et TextMeshPro revient à la ligne entre les mots. `GameAssembly.dll` n’est pas modifié, et le patcher ne pose rien si son empreinte n’est pas celle du build prévu.
 
-Les choix affichés avant la première arrivée dans le monde ouvert (prologue) gardent la coupe d’origine.
+Les choix affichés avant la première arrivée dans le monde ouvert (prologue) gardent la coupe d’origine. Le titre de la quête suivie est dans le même cas à l’ouverture d’une session : le suivi des quêtes est construit avant que la caméra du monde devienne active, et le titre garde la coupe à 9 caractères jusqu’à ce que le jeu le recalcule (changement d’étape, autre quête suivie). Les événements qui partent plus tôt sont dans des archives que le patcher ne pose pas : la fin de l’écran de démarrage (`onAllComplete` de `pageSplashscreen.prefab`) est dans `StreamingAssets/.res/static_package`, et l’écran de connexion n’est pas dans les archives de `.res/default_package`.
