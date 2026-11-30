@@ -172,11 +172,17 @@ function protectedTokens(text) {
   return (text.match(PROTECTED_TOKEN) ?? []).sort().join('|');
 }
 
+// Seul ajout permis au japonais : un nombre mis en bleu, dans le bleu que le jeu emploie pour ses
+// propres variables dans les confirmations (`<color=#4D92E7>{0}</color>`, id 1561384). Sert aux
+// fenêtres d'achat, où le nombre collé au nom de l'objet se lisait mal.
+const ADDED_HIGHLIGHT = /<color=#4D92E7>(\{\d+\})<\/color>/g;
+
 /** Retourne la liste des erreurs d'une traduction, vide si elle est bonne. */
 function validate(jp, fr) {
   const errors = [];
   if (!fr.trim()) errors.push('traduction vide');
-  if (protectedTokens(jp) !== protectedTokens(fr)) {
+  const expected = protectedTokens(jp);
+  if (expected !== protectedTokens(fr) && expected !== protectedTokens(fr.replace(ADDED_HIGHLIGHT, '$1'))) {
     errors.push(`variables ou balises différentes du japonais : attendu [${protectedTokens(jp)}], trouvé [${protectedTokens(fr)}]`);
   }
   return errors;

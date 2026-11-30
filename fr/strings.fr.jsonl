@@ -64819,7 +64819,7 @@
 {"id":1560336,"jp":"すべて交換","fr":"Tout échanger"}
 {"id":1560337,"jp":"すべて交換済み","fr":"Tout échangé"}
 {"id":1560338,"jp":"交換済み","fr":"Échangé"}
-{"id":1560339,"jp":"{0}{1}を消費して以上の商品と交換しますか？","fr":"Dépenser {0}{1} en échange des articles ci-dessus ?"}
+{"id":1560339,"jp":"{0}{1}を消費して以上の商品と交換しますか？","fr":"Dépenser <color=#4D92E7>{0}</color> {1} en échange des articles ci-dessus ?"}
 {"id":1560340,"jp":"通貨が不足しているため交換できません。","fr":"Monnaie insuffisante pour effectuer l'échange."}
 {"id":1560341,"jp":"ペア演出","fr":"Animation à deux"}
 {"id":1560342,"jp":"シングル演出","fr":"Scène en solo"}
@@ -65394,7 +65394,7 @@
 {"id":1560919,"jp":"先に整理優先度を選択してください。","fr":"Veuillez d'abord sélectionner une priorité de rangement."}
 {"id":1560920,"jp":"移植","fr":"Transplanter"}
 {"id":1560922,"jp":"職種・{0}","fr":"Métier : {0}"}
-{"id":1560923,"jp":"合計{0}{1}必要です。現在{2}{3}所持しています。{4}{5}を消費して購入しますか？","fr":"Il en faut {0}{1} au total. Vous possédez actuellement {2}{3}. Dépenser {4}{5} pour l'acheter ?"}
+{"id":1560923,"jp":"合計{0}{1}必要です。現在{2}{3}所持しています。{4}{5}を消費して購入しますか？","fr":"Il en faut <color=#4D92E7>{0}</color> {1} au total. Vous possédez actuellement <color=#4D92E7>{2}</color> {3}. Dépenser <color=#4D92E7>{4}</color> {5} pour l'acheter ?"}
 {"id":1560924,"jp":"{0}が不足しています。チャージ画面へ移動しますか？","fr":"{0} insuffisant. Aller à l'écran de recharge ?"}
 {"id":1560925,"jp":"農園の畑の上限","fr":"Limite de champs de la ferme"}
 {"id":1560926,"jp":"農園で作業するキボの上限","fr":"Nombre maximal de Kibo travaillant à la ferme"}
@@ -65412,7 +65412,7 @@
 {"id":1560938,"jp":"一部アイテムが対応するアイテムに変換されました。","fr":"Certains objets ont été convertis en objets correspondants."}
 {"id":1560939,"jp":"メールへ移動してキボを受け取ってください。","fr":"Veuillez consulter votre courrier pour récupérer le Kibo."}
 {"id":1560940,"jp":"{0}がいっぱいです。","fr":"{0} est plein."}
-{"id":1560941,"jp":"{0}{1}を消費して{2}{3}を回復できます。\n本日の残り回数：{4}回","fr":"Dépensez {0}{1} pour récupérer {2}{3}.\nUtilisations restantes aujourd'hui : {4}"}
+{"id":1560941,"jp":"{0}{1}を消費して{2}{3}を回復できます。\n本日の残り回数：{4}回","fr":"Dépensez <color=#4D92E7>{0}</color> {1} pour récupérer <color=#4D92E7>{2}</color> {3}.\nUtilisations restantes aujourd'hui : <color=#4D92E7>{4}</color>"}
 {"id":1560942,"jp":"無料受け取り","fr":"Récupérer gratuitement"}
 {"id":1560943,"jp":"{0}を消費して、伝書契約を1回結びますか？","fr":"Dépenser {0} pour conclure 1 contrat de messagerie ?"}
 {"id":1560944,"jp":"{0}を消費して、プレミアム漫遊記を1回解放しますか？","fr":"Dépenser {0} pour débloquer 1 fois le Carnet de voyage premium ?"}
@@ -65491,8 +65491,8 @@
 {"id":1561017,"jp":"マッチングをキャンセルしました。","fr":"La recherche d'équipe a été annulée."}
 {"id":1561018,"jp":"行動を開始しますか？（2人以上で開始可能）","fr":"Commencer l'action ? (2 joueurs minimum)"}
 {"id":1561019,"jp":"パーティから脱退しますか？","fr":"Quitter le groupe ?"}
-{"id":1561020,"jp":"チームの目標を【難易度{0}{1}】に変更しますか？","fr":"Changer l'objectif de l'équipe en 【Difficulté {0}{1}】 ?"}
-{"id":1561021,"jp":"{0}がチームの目標を【難易度{1}{2}】に変更しようとしています。","fr":"{0} veut changer l'objectif de l'équipe en 【Difficulté {1}{2}】."}
+{"id":1561020,"jp":"チームの目標を【難易度{0}{1}】に変更しますか？","fr":"Changer l'objectif de l'équipe en 【Difficulté {0} {1}】 ?"}
+{"id":1561021,"jp":"{0}がチームの目標を【難易度{1}{2}】に変更しようとしています。","fr":"{0} veut changer l'objectif de l'équipe en 【Difficulté {1} {2}】."}
 {"id":1561022,"jp":"メンバーが行動の開始を促しています。","fr":"Un membre invite le groupe à commencer l'action."}
 {"id":1561023,"jp":"制限なし","fr":"Sans limite"}
 {"id":1561024,"jp":"星識レベル{0}以上","fr":"Niveau de Savoir stellaire {0} ou plus"}
@@ -65720,8 +65720,8 @@
 {"id":1561246,"jp":"キボとのお別れは取り消せません。慎重に操作してください。","fr":"Se séparer d'un Kibo est irréversible. Procédez avec prudence."}
 {"id":1561247,"jp":"キボとのお別れは取り消せません。特殊個体はデフォルト状態に戻ります。","fr":"Se séparer d'un Kibo est irréversible. Un individu spécial retourne à son état par défaut."}
 {"id":1561248,"jp":"イベントで獲得：{0}","fr":"À obtenir lors de l'événement : {0}"}
-{"id":1561249,"jp":"{1}が{0}枚不足しています。{2}{3}を消費して購入しますか？","fr":"Il vous manque {0} exemplaire(s) de {1}. Dépenser {2}{3} pour l'acheter ?"}
-{"id":1561250,"jp":"{1}が{0}枚不足しています。{2}{3}を消費して購入しますか？現在{4}{5}を所持しています。追加で{6}{7}を消費し、交換して購入しますか？","fr":"Il vous manque {0} exemplaire(s) de {1}. Dépenser {2}{3} pour les acheter ? Vous possédez actuellement {4}{5}. Dépenser {6}{7} supplémentaires pour effectuer l'échange et l'achat ?"}
+{"id":1561249,"jp":"{1}が{0}枚不足しています。{2}{3}を消費して購入しますか？","fr":"Il vous manque <color=#4D92E7>{0}</color> exemplaire(s) de {1}. Dépenser <color=#4D92E7>{2}</color> {3} pour l'acheter ?"}
+{"id":1561250,"jp":"{1}が{0}枚不足しています。{2}{3}を消費して購入しますか？現在{4}{5}を所持しています。追加で{6}{7}を消費し、交換して購入しますか？","fr":"Il vous manque <color=#4D92E7>{0}</color> exemplaire(s) de {1}. Dépenser <color=#4D92E7>{2}</color> {3} pour les acheter ? Vous possédez actuellement <color=#4D92E7>{4}</color> {5}. Dépenser <color=#4D92E7>{6}</color> {7} supplémentaires pour effectuer l'échange et l'achat ?"}
 {"id":1561251,"jp":"{0}が不足しています。ショップでチャージしますか？","fr":"{0} insuffisant. Recharger à la boutique ?"}
 {"id":1561252,"jp":"任意の修行エンディングを評価Aでクリアすると解放されます。","fr":"Se débloque en terminant n'importe quelle fin d'entraînement avec l'évaluation A."}
 {"id":1561253,"jp":"すでにチームに編成されています。","fr":"Fait déjà partie de l'équipe."}
