@@ -222,7 +222,7 @@
 {"key": "5CD6DC81", "jp": "", "en": "Unlock All", "fr": "Tout débloquer"}
 {"key": "5CD8CB2B", "jp": "現在のレベル", "en": "Current Level", "fr": "Niveau actuel"}
 {"key": "5CF0D356", "jp": "", "en": "Kibo Series", "fr": "Série de Kibo"}
-{"key": "5CF6A9BB", "jp": "", "en": "\\\\xA530", "fr": "\\\\xA530"}
+{"key": "5CF6A9BB", "jp": "", "en": "\\\\xA530", "fr": "\\xA530"}
 {"key": "5D3D1089", "jp": "昇臨プレビュー", "en": "Ascension Preview", "fr": "Aperçu de l'ascension"}
 {"key": "5D7B46D6", "jp": "", "en": "A  BLANK  SPPACE", "fr": "UN  ESPACE  VIDE"}
 {"key": "5DA86BD1", "jp": "", "en": "Refund enhancement and training materials", "fr": "Rendre les matériaux de renforcement et d'Entraînement"}
@@ -445,7 +445,7 @@
 {"key": "BCAF02EB", "jp": "", "en": "Inherits 10% of the wearer's stats", "fr": "Hérite de 10 % des statistiques du porteur"}
 {"key": "BD40094C", "jp": "", "en": "View Fated Bond Vow", "fr": "Voir le serment du Lien du destin"}
 {"key": "BEDE9B24", "jp": "", "en": "EVENT STORE", "fr": "BOUTIQUE D'ÉVÉNEMENT"}
-{"key": "BF20FECF", "jp": "", "en": "Elite\\xB7Spirit Butterfly Title", "fr": "Titre Élite·Papillon spirituel"}
+{"key": "BF20FECF", "jp": "", "en": "Elite\\xB7Spirit Butterfly Title", "fr": "Élite·Morphore"}
 {"key": "BF3C6A10", "jp": "未獲得", "en": "Not Obtained", "fr": "Non obtenu"}
 {"key": "BF78F822", "jp": "", "en": " Observations to obtain", "fr": " Observations pour l'obtenir"}
 {"key": "BFB3EB0B", "jp": "", "en": "Game System Description Game System Description Game System Description Game System Description Game System Description", "fr": "Description du système de jeu Description du système de jeu Description du système de jeu Description du système de jeu Description du système de jeu"}
@@ -591,7 +591,7 @@
 {"key": "00D61084", "jp": "", "en": "Create Character", "fr": "Créer un personnage"}
 {"key": "00DCF32C", "jp": "", "en": "Required: 0/25", "fr": "Requis : 0/25"}
 {"key": "01132943", "jp": "大型", "en": "Large", "fr": "Grand"}
-{"key": "01247419", "jp": "", "en": "2-Pc: CRIT +15%\\\n2-Pc: CRIT +15%", "fr": "2 pièces : CRIT +15 %\\\n2 pièces : CRIT +15 %"}
+{"key": "01247419", "jp": "", "en": "2-Pc: CRIT +15%\\\n2-Pc: CRIT +15%", "fr": "2 pièces : CRIT +15 %\\n2 pièces : CRIT +15 %"}
 {"key": "0144478B", "jp": "", "en": "~ Wishlist: 15/30 ~", "fr": "~ Liste de souhaits : 15/30 ~"}
 {"key": "0149763D", "jp": "", "en": "[Beneath the Azure Sky] The 3rd hit of the Normal Attack deals Fire DMG in an area and inflicts Burn on targets hit, dealing DMG equal to 30% of ATK every second.", "fr": "[Sous le ciel azur] Le 3e coup de l'Attaque normale inflige des DGT de Feu de zone et applique Brûlure aux cibles touchées, qui subissent chaque seconde des DGT équivalant à 30 % de l'ATQ."}
 {"key": "0164520A", "jp": "", "en": "Reward Preview", "fr": "Aperçu des récompenses"}
@@ -630,7 +630,7 @@
 {"key": "037661A1", "jp": "", "en": "Lv.24", "fr": "Niv. 24"}
 {"key": "039445AE", "jp": "", "en": "You can send another ready check in 23s.", "fr": "Vous pourrez renvoyer une invitation de préparation dans 23 s."}
 {"key": "0398B981", "jp": "", "en": "Star Nest of the Aberrant Vein", "fr": "Nid stellaire de la veine aberrante"}
-{"key": "03AF8168", "jp": "", "en": "The journey isn't over yet; the story of the stars awaits a new chapter... The journey isn't over yet; the story of the stars awaits a\\\nnew chapter...", "fr": "Le voyage n'est pas encore fini ; l'histoire des étoiles attend un nouveau chapitre… Le voyage n'est pas encore fini ; l'histoire des étoiles attend un\\\nnouveau chapitre…"}
+{"key": "03AF8168", "jp": "", "en": "The journey isn't over yet; the story of the stars awaits a new chapter... The journey isn't over yet; the story of the stars awaits a\\\nnew chapter...", "fr": "Le voyage n'est pas encore fini. L'histoire que tissent les étoiles s'apprête à ouvrir un nouveau chapitre… Le voyage n'est pas encore fini. L'histoire que tissent les étoiles s'apprête à ouvrir un nouveau chapitre…"}
 {"key": "03C7C0AC", "jp": "", "en": "s", "fr": "s"}
 {"key": "03F38597", "jp": "", "en": "Speed", "fr": "Vitesse"}
 {"key": "04183FF6", "jp": "確率詳細", "en": "Rate Details", "fr": "Détail des probabilités"}
@@ -639,7 +639,7 @@
 {"key": "044DCBC4", "jp": "開始", "en": "Start", "fr": "Démarrer"}
 {"key": "047F7871", "jp": "", "en": "Prismatic", "fr": "Prismatique"}
 {"key": "04F11051", "jp": "", "en": "Restores 9% of the character's Max HP, plus an additional 4000 HP1", "fr": "Rend 9 % des PV max du personnage, plus 4000 PV supplémentaires1"}
-{"key": "04FEBE01", "jp": "", "en": "'lv:'", "fr": "'lv:'"}
+{"key": "04FEBE01", "jp": "", "en": "'lv:'", "fr": "lv:"}
 {"key": "0530287B", "jp": "", "en": "Plains Area", "fr": "Zone des plaines"}
 {"key": "0537A64D", "jp": "クイック選択", "en": "Quick Select", "fr": "Sélection rapide"}
 {"key": "0541026D", "jp": "", "en": "X3", "fr": "X3"}
@@ -661,7 +661,7 @@
 {"key": "07024743", "jp": "", "en": "No characters can be reset.", "fr": "Aucun personnage ne peut être réinitialisé."}
 {"key": "07026F7C", "jp": "", "en": "Lv.15", "fr": "Niv. 15"}
 {"key": "07348D3D", "jp": "", "en": "Auto-collect seeds from harvests", "fr": "Collecter auto. les graines des récoltes"}
-{"key": "07569551", "jp": "", "en": "Hunt\\xB7Aura", "fr": "Chasse·Aura"}
+{"key": "07569551", "jp": "", "en": "Hunt\\xB7Aura", "fr": "Chasse·Fore"}
 {"key": "078C9865", "jp": "", "en": "Fake Cabbird, True Boaraga", "fr": "Faux Cabbird, vrai Boaraga"}
 {"key": "07B1830E", "jp": "", "en": "Select Active Character", "fr": "Choisir le personnage contrôlé"}
 {"key": "07F7C278", "jp": "", "en": "Bonus Obtained:", "fr": "Bonus obtenu :"}
@@ -772,7 +772,7 @@
 {"key": "1278FDBD", "jp": "", "en": "Kibo (3rd)", "fr": "Kibo (3e)"}
 {"key": "12795470", "jp": "", "en": "Dialogue option is an optiona 15-character option", "fr": "L'option de dialogue est une option facultative de 15 caractères"}
 {"key": "12918B4E", "jp": "", "en": "Switch to Build", "fr": "Passer en mode construction"}
-{"key": "12982FAE", "jp": "", "en": "'Space\n\n\n'", "fr": "'Espace\n\n\n'"}
+{"key": "12982FAE", "jp": "", "en": "'Space\n\n\n'", "fr": "Espace\\n\\n\\n"}
 {"key": "12B942D8", "jp": "", "en": "Murderous Sword Aura00000000000", "fr": "Aura d'épée meurtrière00000000000"}
 {"key": "12C19AB0", "jp": "", "en": "Splendid Basket??", "fr": "Panier splendide ??"}
 {"key": "1307F6DC", "jp": "", "en": "This is a closed beta test version whose data will be deleted after the test, and it does not represent final quality.", "fr": "Ceci est une version de bêta fermée dont les données seront supprimées après le test ; elle ne reflète pas la qualité finale."}
@@ -780,7 +780,7 @@
 {"key": "1318633C", "jp": "完成！", "en": "Done!", "fr": "Terminé !"}
 {"key": "131F6F6B", "jp": "露出", "en": "Exposure", "fr": "Exposition"}
 {"key": "1327D7A0", "jp": "チーム脱退", "en": "Leave Team", "fr": "Quitter l'équipe"}
-{"key": "132BF2BE", "jp": "", "en": "'Q\n\n\n'", "fr": "'Q\n\n\n'"}
+{"key": "132BF2BE", "jp": "", "en": "'Q\n\n\n'", "fr": "Q\\n\\n\\n"}
 {"key": "133E95A5", "jp": "", "en": "MI_Ready", "fr": "MI_Ready"}
 {"key": "133FD33A", "jp": "", "en": "Completing Star Blessing will consume the following items. Perform Star Blessing in bulk?", "fr": "Effectuer la Bénédiction stellaire consommera les objets suivants. Effectuer la Bénédiction stellaire en masse ?"}
 {"key": "1347135B", "jp": "智慧の星泉", "en": "Star Spring of Wisdom", "fr": "Source stellaire de la sagesse"}
@@ -923,7 +923,7 @@
 {"key": "1F893B13", "jp": "", "en": "Hold to drag seeds", "fr": "Maintenez pour faire glisser les graines"}
 {"key": "1F97BB83", "jp": "", "en": "Cultivation Points", "fr": "Points de culture"}
 {"key": "1FB68761", "jp": "", "en": "GENE", "fr": "GÈNE"}
-{"key": "1FC508FB", "jp": "", "en": "Away\\\nBack soon", "fr": "Indisponible\\\nDe retour bientôt"}
+{"key": "1FC508FB", "jp": "", "en": "Away\\\nBack soon", "fr": "Indisponible\\nDe retour bientôt"}
 {"key": "1FF34386", "jp": "", "en": "The 3rd hit of a Normal Attack deals AoE Fire DMG and burns targets hit, dealing 30% of ATK as DMG every second (8s).", "fr": "Le 3e coup de l'Attaque normale inflige des DGT de Feu de zone et brûle les cibles touchées, qui subissent des DGT égaux à 30 % de l'ATQ chaque seconde (8 s)."}
 {"key": "20083A6B", "jp": "紫ボタンの効果音", "en": "Purple Button Sound Effect", "fr": "Effet sonore du bouton violet"}
 {"key": "2030FEA0", "jp": "キボ評価", "en": "Kibo Rating", "fr": "Évaluation du Kibo"}
@@ -1096,7 +1096,7 @@
 {"key": "306DAFA7", "jp": "", "en": "SoulEssence", "fr": "Essence d'âme"}
 {"key": "307345BF", "jp": "寒悠悠", "en": "Han Youyou", "fr": "Han Youyou"}
 {"key": "307DD9D6", "jp": "未達成", "en": "Incomplete", "fr": "Non accompli"}
-{"key": "30ACC1AC", "jp": "", "en": "'MAX\n\n\n'", "fr": "'MAX\n\n\n'"}
+{"key": "30ACC1AC", "jp": "", "en": "'MAX\n\n\n'", "fr": "MAX\\n\\n\\n"}
 {"key": "30CF3873", "jp": "", "en": "Go to Dispatch", "fr": "Aller à l'Affectation"}
 {"key": "30E2A471", "jp": "", "en": "You can change the Starborn's appearance in-game", "fr": "Vous pouvez changer l'apparence de Starborn en jeu"}
 {"key": "31878984", "jp": "再挑戦", "en": "Retry", "fr": "Réessayer"}
@@ -1181,7 +1181,7 @@
 {"key": "3A723A09", "jp": "", "en": "Confirm Stand Panel Look", "fr": "Confirmer l'apparence du panneau"}
 {"key": "3A84B850", "jp": "", "en": "CHAPTER.3", "fr": "CHAPITRE.3"}
 {"key": "3A9CB790", "jp": "", "en": "Level-Up Rewards", "fr": "Récompenses de montée de niveau"}
-{"key": "3AB24C01", "jp": "", "en": "- S E N T -'", "fr": "- E N V O Y É -'"}
+{"key": "3AB24C01", "jp": "", "en": "- S E N T -'", "fr": "- E N V O Y É -"}
 {"key": "3AD2CBA2", "jp": "", "en": "Cancel Matchmaking", "fr": "Annuler la recherche"}
 {"key": "3B415FBA", "jp": "", "en": "1111111111111111111111111111111111111111111111111111111111111111111111111111111111111", "fr": "1111111111111111111111111111111111111111111111111111111111111111111111111111111111111"}
 {"key": "3B8EB3C9", "jp": "", "en": "Agreed", "fr": "D'accord"}
@@ -1242,7 +1242,7 @@
 {"key": "40E161E2", "jp": "", "en": "Prioritize low-quality materials", "fr": "Matériaux de basse qualité en priorité"}
 {"key": "41128CCE", "jp": "", "en": "If the rate-up target fails to appear 2 times in total, the 3rd is guaranteed to be the rate-up target. Changing or clearing Focus resets the non-rate-up count. Please take note.", "fr": "Si la cible en vedette n'apparaît pas 2 fois au total, la 3e fois est garantie. Modifier ou retirer la Concentration remet à zéro ce compteur. Veuillez en prendre note."}
 {"key": "41529076", "jp": "", "en": "y", "fr": "y"}
-{"key":"41754CDC","jp":"","en":"Pammy Team Survey Report <Part 1>","fr":"Rapport d'enquête de l'équipe Pammy (partie 1)"}
+{"key": "41754CDC", "jp": "", "en": "Pammy Team Survey Report <Part 1>", "fr": "Rapport d'enquête de l'équipe Pammy (partie 1)"}
 {"key": "419A9311", "jp": "", "en": "Riding Requirements", "fr": "Conditions de monte"}
 {"key": "41A35857", "jp": "", "en": "NPC Rally", "fr": "Ralliement de PNJ"}
 {"key": "421AAE18", "jp": "", "en": "Defeat the target within 10 min", "fr": "Vaincre la cible en 10 min"}
@@ -1626,7 +1626,7 @@
 {"key": "68A31BD0", "jp": "", "en": "Power of the Wolf Pack", "fr": "Puissance de la meute"}
 {"key": "68B14D6B", "jp": "", "en": "Yield", "fr": "Rendement"}
 {"key": "68B6C810", "jp": "", "en": "Done", "fr": "Terminé"}
-{"key": "68E5696C", "jp": "", "en": "APPVER:'", "fr": "APPVER:'"}
+{"key": "68E5696C", "jp": "", "en": "APPVER:'", "fr": "APPVER:"}
 {"key": "68E69347", "jp": "", "en": "~Craft~", "fr": "~Fabrication~"}
 {"key": "68F414A8", "jp": "", "en": "The annual Fleece Amateur Shrub Trimming Contest went ahead as scheduled, but this year something astonishing happened. For a rookie reporter like me, a scoop falling out of the sky like this was a true godsend, and I bounded to the scene like a Followg leaping at bait.\nMr. Palm, from the Rosia Empire, entered at a friend's invitation and won with his piece \"The Perfect Square,\" earning the highest score in contest history. But at what should have been a moment of celebration, right after accepting the prize, he charged at the second-place entry with garden shears in hand. In just three snips, the runner-up piece \"Dancing Chimomo\" became \"Smooth Xiaoyu\": every branch lopped off, the shrub left a perfect sphere.\nAs a result, Mr. Palm was stripped of his eligibility and his title for deliberately vandalizing another contestant's work.\nAsked about his motive afterward, he admitted he's actually a bit high-strung...\n\"A friend talked me into entering. Said, 'Trim that thing into a square and you'll make some Uni.' It wasn't hard, so I finished quickly, but what the person next to me cut... I just couldn't stand it. Don't those extra branches bother you? Ugh, I was so uncomfortable I couldn't stop breaking out in a cold sweat...\"\n\"Shut up!\"\nMid-interview, the creator of \"Dancing Chimomo\" came running over.\n\"That's a Chimomo, not a Xiaoyu! And those branches weren't extra! They're an abstract rendering of Chimomo's tentacles!\"\nThe heated argument turned the heads of the other contestants and spectators one after another. Oops, looks like another fistfight has broken out. At this rate I won't be short of material for the next issue.\nIn any case, the title went to the de facto third place: Paul, a boy living in Fleece. His piece, titled \"Burning Art,\" was highly original, made not with garden shears but by trimming the shrub with fire. The scorch marks dotting the lush green shrub are scars where the plant was torn by flame, and the remaining branches and leaves reaching upward with those scars show an indomitable vitality that left a powerful impression on viewers. This piece is truly the most concrete expression of the pain of growing up.", "fr": "Le concours annuel de taille d'arbustes amateur de Fleece s'est tenu comme prévu, mais cette année, il s'est produit quelque chose de stupéfiant. Pour qui débute comme moi dans le journalisme, un scoop tombé du ciel comme celui-ci était une aubaine inespérée, et j'ai bondi sur les lieux comme un Followg qui saute sur un appât.\nM. Palm, venu de l'Empire de Rosia, s'était inscrit à l'invitation d'un ami et a gagné avec son œuvre « Le Carré parfait », qui a obtenu le meilleur score de l'histoire du concours. Mais au moment même où il aurait dû fêter sa victoire, juste après avoir reçu son prix, il s'est rué sécateur en main sur l'œuvre classée deuxième. En trois coups de lame, « Chimomo dansant » est devenu « Xiaoyu tout lisse » : toutes les branches coupées, l'arbuste réduit à une sphère parfaite.\nM. Palm a donc été disqualifié et déchu de son titre pour avoir délibérément saccagé l'œuvre d'un autre concurrent.\nInterrogé ensuite sur son mobile, il a avoué être en réalité un peu maniaque…\n« C'est un ami qui m'a poussé à participer. Il m'a dit : « Taille-moi ça en carré et tu vas te faire quelques Uni. » Ce n'était pas difficile, alors j'ai vite fini, mais ce que la personne d'à côté avait taillé… je ne pouvais pas le supporter. Ces branches en trop, ça ne vous dérange pas ? Argh, j'étais si mal à l'aise que je n'arrêtais pas d'avoir des sueurs froides… »\n« Taisez-vous ! »\nEn pleine interview, l'auteur de « Chimomo dansant » est arrivé en courant.\n« C'est un Chimomo, pas un Xiaoyu ! Et ces branches n'étaient pas en trop ! C'est une représentation abstraite des tentacules du Chimomo ! »\nLa dispute enflammée a fait se retourner, l'un après l'autre, les autres concurrents et les spectateurs. Oups, on dirait qu'une nouvelle bagarre a éclaté. À ce rythme, je ne manquerai pas de matière pour le prochain numéro.\nQuoi qu'il en soit, le titre est revenu au troisième de fait : Paul, un garçon qui vit à Fleece. Son œuvre, intitulée « Art brûlant », était d'une grande originalité : il a taillé l'arbuste non pas au sécateur, mais par le feu. Les traces de brûlure qui parsèment le feuillage d'un vert luxuriant sont les cicatrices laissées par les flammes, et les branches et les feuilles restantes, qui s'élancent vers le ciel malgré ces cicatrices, montrent une vitalité indomptable qui a fortement marqué les spectateurs. Cette œuvre est sans doute l'expression la plus concrète de la douleur de grandir."}
 {"key": "68F9741E", "jp": "", "en": "Job\\xB7Logging", "fr": "Métier·Bûcheronnage"}
@@ -1693,7 +1693,7 @@
 {"key": "6F4FB3FF", "jp": "", "en": "111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111", "fr": "111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111"}
 {"key": "6F5AF718", "jp": "", "en": "Standby", "fr": "En attente"}
 {"key": "6F66D5FE", "jp": "", "en": "First Claim Free", "fr": "Première récupération gratuite"}
-{"key": "6F7765E1", "jp": "", "en": "Amber Pine Trial\\xB7Advanced", "fr": "Épreuve du Pin d'ambre·Avancé"}
+{"key": "6F7765E1", "jp": "", "en": "Amber Pine Trial\\xB7Advanced", "fr": "Épreuve d'Ambosong·Avancé"}
 {"key": "6F8E7B9D", "jp": "フン！", "en": "Hmph!", "fr": "Hmph !"}
 {"key": "6F8F5771", "jp": "", "en": "m", "fr": "m"}
 {"key": "6F912673", "jp": "", "en": "Equipment", "fr": "Équipement"}
@@ -1748,7 +1748,7 @@
 {"key": "74DECD73", "jp": "", "en": "Designate", "fr": "Désigner"}
 {"key": "750E576C", "jp": "", "en": "Spirit Trial", "fr": "Épreuve de l'esprit"}
 {"key": "7533EFC2", "jp": "戻る", "en": "Back", "fr": "Retour"}
-{"key": "7536BA42", "jp": "", "en": "TIME:'", "fr": "TEMPS :'"}
+{"key": "7536BA42", "jp": "", "en": "TIME:'", "fr": "TEMPS :"}
 {"key": "7547C4A4", "jp": "", "en": "The 3rd hit of a Normal Attack deals AoE Fire DMG and inflicts Burn on targets hit. Targets take 30% of ATK as DMG every second (8s).", "fr": "Le 3e coup de l'Attaque normale inflige des DGT de Feu de zone et inflige Brûlure aux cibles touchées. Les cibles subissent des DGT égaux à 30 % de l'ATQ chaque seconde (8 s)."}
 {"key": "757F1AB3", "jp": "", "en": "Go to Settings", "fr": "Aller aux réglages"}
 {"key": "758520CB", "jp": "", "en": "ALLIY MISSION", "fr": "MISSION ALLIÉE"}
@@ -1779,7 +1779,7 @@
 {"key": "786CCB51", "jp": "", "en": "Post Recruitment", "fr": "Publier un recrutement"}
 {"key": "78720FED", "jp": "キボレベルアップ", "en": "Kibo Level Up", "fr": "Montée de niveau des Kibo"}
 {"key": "787B5677", "jp": "性別", "en": "Gender", "fr": "Sexe"}
-{"key": "787C9A8E", "jp": "", "en": "'E\n\n\n'", "fr": "'E\n\n\n'"}
+{"key": "787C9A8E", "jp": "", "en": "'E\n\n\n'", "fr": "E\\n\\n\\n"}
 {"key": "789A9E7F", "jp": "", "en": "Gathering Know-How", "fr": "Savoir-faire de collecte"}
 {"key": "78B41BD8", "jp": "", "en": "No Job EXP", "fr": "Aucune EXP de métier"}
 {"key": "78BF126A", "jp": "装備中", "en": "Equipped", "fr": "Équipé"}
@@ -1814,7 +1814,7 @@
 {"key": "7BB3905B", "jp": "", "en": "You can also keep exploring", "fr": "Vous pouvez aussi continuer à explorer"}
 {"key": "7BB3A861", "jp": "", "en": "<color=#EF5743><size=24>1700</size>/5000</color>", "fr": "<color=#EF5743><size=24>1700</size>/5000</color>"}
 {"key": "7C02B9CE", "jp": "ワープ", "en": "Warp", "fr": "Téléportation"}
-{"key": "7C1C4CFA", "jp": "", "en": "Detailed description of the ritual vessel. A treasure from the mountain forests, guarded by the Pammy for\\\ngenerations. A treasure from the mountain forests, guarded by the Pammy for generations.", "fr": "Description détaillée du vase rituel. Un trésor des forêts de montagne, gardé par les Pammy depuis des\\\ngénérations. Un trésor des forêts de montagne, gardé par les Pammy depuis des générations."}
+{"key": "7C1C4CFA", "jp": "", "en": "Detailed description of the ritual vessel. A treasure from the mountain forests, guarded by the Pammy for\\\ngenerations. A treasure from the mountain forests, guarded by the Pammy for generations.", "fr": "Description détaillée du vase rituel. Un trésor des forêts de montagne, gardé par les Pammy depuis des générations.\\nUn trésor des forêts de montagne, gardé par les Pammy depuis des générations."}
 {"key": "7C1D8628", "jp": "", "en": "Complete all limited-time quests", "fr": "Terminer toutes les quêtes à durée limitée"}
 {"key": "7C1F079A", "jp": "", "en": "Basic Combat Techniques", "fr": "Techniques de combat de base"}
 {"key": "7C254EBF", "jp": "初期設定に戻す", "en": "Restore Defaults", "fr": "Réinitialiser"}
@@ -1866,7 +1866,7 @@
 {"key": "81233D75", "jp": "", "en": "Declined", "fr": "Refusé"}
 {"key": "81251103", "jp": "", "en": "Superior Genes", "fr": "Gènes supérieurs"}
 {"key": "81469CC7", "jp": "", "en": "Restores HP to one chosen ally equal to 30% of the user's Max HP, plus 300 HP.", "fr": "Rend à un allié choisi des PV égaux à 30 % des PV max de l'utilisateur, plus 300 PV."}
-{"key": "81785B94", "jp": "", "en": "Spirit Call\\xB7Revive", "fr": "Appel spirituel·Résurrection"}
+{"key": "81785B94", "jp": "", "en": "Spirit Call\\xB7Revive", "fr": "L'appel des esprits·Résurrection"}
 {"key": "81C14E3A", "jp": "攻撃力アップ", "en": "ATK Up", "fr": "Hausse d'ATQ"}
 {"key": "81C8E07B", "jp": "", "en": "This area is not yet unlocked", "fr": "Cette zone n'est pas encore débloquée"}
 {"key": "822FAFAA", "jp": "上限に達しました", "en": "Limit reached", "fr": "Limite atteinte"}
@@ -2112,7 +2112,7 @@
 {"key": "986FFB30", "jp": "選択済み：", "en": "Selected: ", "fr": "Sélectionné :"}
 {"key": "9875E246", "jp": "", "en": "until rewards reset", "fr": "avant la réinitialisation des récompenses"}
 {"key": "98AB49E4", "jp": "一括装備", "en": "Equip All", "fr": "Tout équiper"}
-{"key": "98C521BC", "jp": "", "en": "'Lv.60\n\n\n'", "fr": "'Niv. 60\n\n\n'"}
+{"key": "98C521BC", "jp": "", "en": "'Lv.60\n\n\n'", "fr": "Niv. 60\\n\\n\\n"}
 {"key": "98C8D052", "jp": "青ボタン", "en": "Blue Button", "fr": "Bouton bleu"}
 {"key": "98F364D4", "jp": "料理開始", "en": "Start Cooking", "fr": "Lancer la cuisson"}
 {"key": "98FB8F58", "jp": "外見変更", "en": "Change Appearance", "fr": "Changer d'apparence"}
@@ -2285,7 +2285,7 @@
 {"key": "AA9BF9C8", "jp": "プレゼントできる贈りものはありません。", "en": "You have no gifts to give.", "fr": "Vous n'avez aucun cadeau à offrir."}
 {"key": "AAA46765", "jp": "", "en": "6d 5h 32m", "fr": "6 j 5 h 32 min"}
 {"key": "AAAB9C59", "jp": "", "en": "Test Text", "fr": "Texte de test"}
-{"key": "AAAF2515", "jp": "", "en": "FOV:'", "fr": "Champ de vision :'"}
+{"key": "AAAF2515", "jp": "", "en": "FOV:'", "fr": "Champ de vision :"}
 {"key": "AAE35592", "jp": "", "en": "CRIT Rate +5%", "fr": "Taux CRIT +5 %"}
 {"key": "AAEE2921", "jp": "", "en": "Sow higher-rarity seeds first", "fr": "Semer d'abord les graines plus rares"}
 {"key": "AAEE2921+1", "jp": "", "en": "Sow higher-rarity seeds first", "fr": "Semer d'abord les graines plus rares"}
@@ -2298,7 +2298,7 @@
 {"key": "AB825E70", "jp": "称号は最大12文字", "en": "Titles can be up to 12 characters", "fr": "Titre : 12 caractères maximum"}
 {"key": "AC30C16B", "jp": "", "en": "Lv.<size=24>16</size>", "fr": "Niv.<size=24>16</size>"}
 {"key": "AC37387A", "jp": "", "en": "Species: Forest Bear", "fr": "Espèce : ours des forêts"}
-{"key": "AC3F595D", "jp": "", "en": "Innate\\xB7Thunder God", "fr": "Inné·Dieu de la Foudre"}
+{"key": "AC3F595D", "jp": "", "en": "Innate\\xB7Thunder God", "fr": "Unique·Dieu de la Foudre"}
 {"key": "AC45D51B", "jp": "", "en": "Production", "fr": "Production"}
 {"key": "AC48E202", "jp": "", "en": "Move-in Time ▲", "fr": "Date d'installation ▲"}
 {"key": "AC781A49", "jp": "", "en": "Please move the camera to the correct position.", "fr": "Placez la caméra à la bonne position."}
@@ -2362,7 +2362,7 @@
 {"key": "B2489198", "jp": "風属性", "en": "Wind", "fr": "Vent"}
 {"key": "B2598F04", "jp": "称号", "en": "Title", "fr": "Titre"}
 {"key": "B27893BF", "jp": "", "en": "Lv.60", "fr": "Niv. 60"}
-{"key": "B29BC907", "jp": "", "en": "Main\\\nStory", "fr": "Histoire\\\nprincipale"}
+{"key": "B29BC907", "jp": "", "en": "Main\\\nStory", "fr": "Histoire\\nprincipale"}
 {"key": "B2AFE1D1", "jp": "", "en": "Select Part", "fr": "Choisir une partie"}
 {"key": "B2C70337", "jp": "", "en": "Hide UI", "fr": "Masquer l'interface"}
 {"key": "B2D4A5D6", "jp": "", "en": "Enter the dungeon", "fr": "Entrer dans le donjon"}
@@ -2389,7 +2389,7 @@
 {"key": "B50339A1", "jp": "無", "en": "NONE", "fr": "AUCUN"}
 {"key": "B53171DB", "jp": "", "en": "When dispatched to the Mine, ore mining time is reduced by 5%.", "fr": "En cas d'affectation à la Mine, le temps d'extraction du minerai diminue de 5 %."}
 {"key": "B539D1CF", "jp": "アイコン", "en": "Icon", "fr": "Icône"}
-{"key": "B544585E", "jp": "", "en": "You've grown close to the Cabbirds, and they couldn't be happier. They laid a whole bunch of\\\neggs and even gave you two as a gift!\n\\\n50% chance to gain 100 Fragments and 2 random ★1-★3 Sacred Items.\n\\\n25% chance to lose 1 ★3 Sacred Item.\n\\\n25% chance that nothing happens.", "fr": "Les Cabbird se sont attachés à vous, et ils sont ravis. Ils ont pondu tout un tas\\\nd'œufs et vous en ont même offert deux !\n\\\n50 % de chances d'obtenir 100 fragments et 2 objets sacrés ★1-★3 aléatoires.\n\\\n25 % de chances de perdre 1 objet sacré ★3.\n\\\n25 % de chances que rien ne se passe."}
+{"key": "B544585E", "jp": "", "en": "You've grown close to the Cabbirds, and they couldn't be happier. They laid a whole bunch of\\\neggs and even gave you two as a gift!\n\\\n50% chance to gain 100 Fragments and 2 random ★1-★3 Sacred Items.\n\\\n25% chance to lose 1 ★3 Sacred Item.\n\\\n25% chance that nothing happens.", "fr": "Les Cabbird se sont attachés à vous, et ils sont ravis. Ils ont pondu tout un tas d'œufs et vous en ont même offert deux !\\n50 % de chances d'obtenir 100 fragments et 2 objets sacrés ★1-★3 aléatoires.\\n25 % de chances de perdre 1 objet sacré ★3.\\n25 % de chances que rien ne se passe."}
 {"key": "B568A7D0", "jp": "", "en": "Factor Details", "fr": "Détails du facteur"}
 {"key": "B58C7549", "jp": "追加", "en": "Add", "fr": "Ajouter"}
 {"key": "B5A23BFB", "jp": "青ボタンの効果音", "en": "Blue Button Sound Effect", "fr": "Effet sonore du bouton bleu"}
@@ -2539,7 +2539,7 @@
 {"key": "C247ADC7", "jp": "", "en": "Unread Mail", "fr": "Courrier non lu"}
 {"key": "C25021DA", "jp": "", "en": "Affinity ▼", "fr": "Affinité ▼"}
 {"key": "C27F0E6E", "jp": "", "en": "<size=50>Lv.</size><size=100>10</size>", "fr": "<size=50>Niv.</size><size=100>10</size>"}
-{"key": "C28CACC0", "jp": "", "en": "·Innate Factors cannot be swapped", "fr": "·Les Facteurs innés ne peuvent pas être échangés"}
+{"key": "C28CACC0", "jp": "", "en": "·Innate Factors cannot be swapped", "fr": "·Les Facteurs uniques ne peuvent pas être échangés"}
 {"key": "C29E4097", "jp": "", "en": "Synthesis", "fr": "Synthèse"}
 {"key": "C2D06DF0", "jp": "", "en": "//The 3rd hit of the Normal Attack deals AoE Fire damage and inflicts Burn on targets hit. Targets take 30% of ATK as damage every second (for 8s).", "fr": "//Le 3e coup de l'Attaque normale inflige des DGT de Feu de zone et inflige Brûlure aux cibles touchées. Les cibles subissent 30 % de l'ATQ en dégâts chaque seconde (pendant 8 s)."}
 {"key": "C2D7F1AF", "jp": "", "en": "First Time", "fr": "Première fois"}
@@ -2572,7 +2572,7 @@
 {"key": "C5C75EF1", "jp": "", "en": "Select Light", "fr": "Choisir la Lumière"}
 {"key": "C5DF2D64", "jp": "", "en": "Dish", "fr": "Plat"}
 {"key": "C5E1F01E", "jp": "", "en": "Tap to select", "fr": "Touchez pour sélectionner"}
-{"key": "C5E2B926", "jp": "", "en": "Lv.35'", "fr": "Niv. 35'"}
+{"key": "C5E2B926", "jp": "", "en": "Lv.35'", "fr": "Niv. 35"}
 {"key": "C5EA2CA1", "jp": "", "en": "Stat Info", "fr": "Infos de la statistique"}
 {"key": "C5FA2B8D", "jp": "", "en": "Select an exploration strategy.", "fr": "Choisissez une stratégie d'exploration."}
 {"key": "C61EB884", "jp": "未解放", "en": "Locked", "fr": "Verrouillé"}
@@ -2871,7 +2871,7 @@
 {"key": "E4F9E270", "jp": "", "en": "Azure Like the Starry Sky", "fr": "Azur comme le ciel étoilé"}
 {"key": "E500B4CE", "jp": "", "en": "Start Survey", "fr": "Lancer l'exploration"}
 {"key": "E52ACE0E", "jp": "", "en": "Area Boss", "fr": "Boss de zone"}
-{"key": "E5452BF7", "jp": "", "en": "Hunt\\xB7Spinetail Great Eagle", "fr": "Chasse·Grand Aigle à queue épineuse"}
+{"key": "E5452BF7", "jp": "", "en": "Hunt\\xB7Spinetail Great Eagle", "fr": "Chasse·Spitehorn"}
 {"key": "E5586CEA", "jp": "", "en": "All exchanged.", "fr": "Tout a été échangé."}
 {"key": "E5857BDA", "jp": "", "en": "BATTLE     CLEAR", "fr": "COMBAT     TERMINÉ"}
 {"key": "E5A0E335", "jp": "ルルカ", "en": "Luruka", "fr": "Luruka"}
@@ -2908,7 +2908,7 @@
 {"key": "E7CF0E00", "jp": "", "en": "Past Income", "fr": "Revenus passés"}
 {"key": "E7E35CF1", "jp": "", "en": "MI_Not Built", "fr": "MI_Non construit"}
 {"key": "E83A256E", "jp": "確認", "en": "Confirm", "fr": "Confirmer"}
-{"key": "E868DA28", "jp": "", "en": "- COMPLETED -'", "fr": "- TERMINÉ -'"}
+{"key": "E868DA28", "jp": "", "en": "- COMPLETED -'", "fr": "- TERMINÉ -"}
 {"key": "E868F29A", "jp": "", "en": "77mm", "fr": "77 mm"}
 {"key": "E869E776", "jp": "追跡解除", "en": "Stop Tracking", "fr": "Arrêter le suivi"}
 {"key": "E8746583", "jp": "", "en": "Buff Building [Waterwheel]", "fr": "Bâtiment de Renforcement [Roue à aubes]"}
@@ -2993,7 +2993,7 @@
 {"key": "F0409ECF", "jp": "", "en": "None Selected", "fr": "Aucune sélection"}
 {"key": "F047EF69", "jp": "", "en": "<color=green>12+1</color>/12", "fr": "<color=green>12+1</color>/12"}
 {"key": "F0523BF3", "jp": "", "en": "Boss", "fr": "Boss"}
-{"key": "F0591C80", "jp": "", "en": "THE CHAPTER '", "fr": "LE CHAPITRE '"}
+{"key": "F0591C80", "jp": "", "en": "THE CHAPTER '", "fr": "LE CHAPITRE"}
 {"key": "F0705F3D", "jp": "", "en": "Time Required", "fr": "Temps requis"}
 {"key": "F094E416", "jp": "", "en": "This Season's Buffs", "fr": "Renforcements de la saison"}
 {"key": "F09564C9", "jp": "", "en": "Q", "fr": "Q"}
@@ -3069,7 +3069,7 @@
 {"key": "F6C2363E", "jp": "", "en": "Skip?", "fr": "Passer ?"}
 {"key": "F6EBF8F5", "jp": "有効", "en": "Active", "fr": "Actif"}
 {"key": "F6EDFE55", "jp": "", "en": "Skill Details", "fr": "Détails de la compétence"}
-{"key": "F6F2572C", "jp": "", "en": "'UP\n\n\n'", "fr": "'HAUSSE\n\n\n'"}
+{"key": "F6F2572C", "jp": "", "en": "'UP\n\n\n'", "fr": "HAUSSE\\n\\n\\n"}
 {"key": "F6F9D7A8", "jp": "", "en": "<color=#f45757>20</color>/10", "fr": "<color=#f45757>20</color>/10"}
 {"key": "F737DC80", "jp": "", "en": "Doubled every Mon, Wed, and Fri", "fr": "Doublé les lun., mer. et ven."}
 {"key": "F760FF22", "jp": "", "en": "Earth Elemental Particles", "fr": "Particules élémentaires de Terre"}
@@ -3250,7 +3250,7 @@
 {"key": "A17B2353", "jp": "", "en": "All-Time Best", "fr": "Record absolu"}
 {"key": "A53CBD5C", "jp": "", "en": "Chiyo's stamina was restored, and some currency was obtained.", "fr": "L'endurance de Chiyo a été restaurée et de la monnaie a été obtenue."}
 {"key": "A94B60BC", "jp": "シングルモード", "en": "Single Mode", "fr": "Mode solo"}
-{"key": "AA8104FB", "jp": "", "en": "Specified Consumable Materials", "fr": "Matériaux consommables désignés"}
+{"key": "AA8104FB", "jp": "", "en": "Specified Consumable Materials", "fr": "Objets consommables"}
 {"key": "B8BACF8D", "jp": "", "en": "New Discovery", "fr": "Nouvelle découverte"}
 {"key": "E1AA8F5C", "jp": "キャラクター未所持", "en": "Character Not Owned", "fr": "Personnage non possédé"}
 {"key": "E8704720", "jp": "", "en": "Advent Day", "fr": "Jour de l'Avènement"}
