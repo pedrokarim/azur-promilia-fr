@@ -28,6 +28,7 @@ const CLIENT_FILE = join(ROOT, 'fr', 'client-3273853.jsonl');
 const FRENCH_FILE = join(ROOT, 'fr', 'strings.fr.jsonl');
 const ORPHANS_FILE = join(ROOT, 'fr', 'orphans.jsonl');
 const GLOSSARY_FILE = join(ROOT, 'fr', 'glossary.tsv');
+const GLOSSARY_EXCEPTIONS_FILE = join(ROOT, 'fr', 'glossary-exceptions.tsv');
 const DIST_DIR = join(ROOT, 'dist');
 const WORK_DIR = join(ROOT, 'work');
 
@@ -139,6 +140,28 @@ function loadGlossary() {
     .sort((a, b) => b.jp.length - a.jp.length);
 }
 
+/** Écarts au glossaire voulus, relus un par un (fr/glossary-exceptions.tsv : id, terme, raison). */
+function loadGlossaryExceptions() {
+  if (!existsSync(GLOSSARY_EXCEPTIONS_FILE)) return new Set();
+  return new Set(
+    readFileSync(GLOSSARY_EXCEPTIONS_FILE, 'utf8')
+      .split('\n')
+      .slice(1)
+      .filter((line) => line.trim())
+      .map((line) => line.split('\t').slice(0, 2).join('\t')),
+  );
+}
+
+// Les noms propres (lieux, personnages, créatures, objets…) restent imposés partout ; ces
+// catégories ne le sont que dans un libellé court.
+const LABEL_ONLY_KINDS = new Set(['stat', 'mechanic', 'rarity', 'people', 'tic']);
+
+/** Vrai si le texte japonais est un libellé (bouton, onglet, nom d'objet) et non une phrase. */
+function isLabel(jp) {
+  const text = jp.replace(/<[^>]*>/g, '').replace(/\{[^}]*\}/g, '');
+  return text.length <= 16 && !/[。！？!?\n]/.test(text);
+}
+
 const KATAKANA = /^[゠-ヿ]+$/;
 const KATAKANA_CHAR = /[゠-ヿ]/;
 
@@ -241,9 +264,14 @@ function check() {
   // Un terme validé du glossaire doit se retrouver dans la traduction : simple avertissement,
   // la phrase peut avoir une bonne raison de s'en écarter (pluriel, élision, accord).
   const glossary = loadGlossary().filter((term) => term.status === 'approved');
+  const exceptions = loadGlossaryExceptions();
   const glossaryWarnings = [];
   for (const row of french.byJp.values()) {
     for (const term of termsIn(row.jp, glossary)) {
+      // Un mot d'interface (statistique, mécanique, rareté…) n'est imposé que dans un libellé :
+      // dans une phrase, « アップ » se dit « augmente » et « 修行 » « s'entraîner ».
+      if (LABEL_ONLY_KINDS.has(term.kind) && !isLabel(row.jp)) continue;
+      if (exceptions.has(`${row.id}\t${term.jp}`)) continue;
       // La colonne fr peut lister des variantes acceptées : « Amplification | Amplif. ».
       // Apostrophe droite ou courbe : même mot. Fin de mot en -e, -s, -es ignorée : le terme
       // reste reconnu au pluriel et au féminin (« veines stellaires », « Ailée »).
@@ -263,7 +291,8 @@ function check() {
   for (const warning of glossaryWarnings) console.log(`glossaire : ${warning}`);
   if (orphans.length) console.log(`avertissement : ${orphans.length} ligne(s) orpheline(s), voir « orphans »`);
   for (const error of errors) console.log(`erreur : ${error}`);
-  console.log(errors.length ? `${errors.length} erreur(s).` : `Aucune erreur sur ${french.byJp.size} ligne(s).`);
+  const glossaryNote = `${glossaryWarnings.length} écart(s) au glossaire`;
+  console.log(errors.length ? `${errors.length} erreur(s), ${glossaryNote}.` : `Aucune erreur sur ${french.byJp.size} ligne(s), ${glossaryNote}.`);
   process.exitCode = errors.length ? 1 : 0;
 }
 
