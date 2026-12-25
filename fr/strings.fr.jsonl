@@ -80923,3 +80923,39 @@
 {"id":1695774,"jp":"やめてよ！誤解なんだったら！","fr":"Arrêtez ! C'est un malentendu, je vous dis !"}
 {"id":1695775,"jp":"シュネルフがもう泣いてしまいそうです。","fr":"Le Schnelf est au bord des larmes."}
 {"id":1695776,"jp":"ぶたれて泣いてるんだよ！","fr":"Il pleure parce qu'on l'a frappé !"}
+{"id":1695846,"jp":"刀柄黄光","fr":"Lueur jaune de la poignée du sabre"}
+{"id":1695853,"jp":"風属性被ダメージ増加","fr":"Hausse des DGT subis de Vent"}
+{"id":1695854,"jp":"木属性被ダメージ増加","fr":"Hausse des DGT subis de Bois"}
+{"id":1695855,"jp":"雷属性被ダメージ増加","fr":"Hausse des DGT subis de Foudre"}
+{"id":1695856,"jp":"光属性被ダメージ増加","fr":"Hausse des DGT subis de Lumière"}
+{"id":1695857,"jp":"地属性被ダメージ増加","fr":"Hausse des DGT subis de Terre"}
+{"id":1695858,"jp":"水属性被ダメージ増加","fr":"Hausse des DGT subis de Eau"}
+{"id":1695859,"jp":"超低確率","fr":"Probabilité très faible"}
+{"id":1695860,"jp":"妖刀である『禍津丸』は、宿主の精神と魂を喰らってその力を得ているが、宿主を失ったあとも戦闘を継続できる。刀身のあらゆる妖力を解放し、百鬼を集めて躯を形成すると、みずから構築した結界に相手を引きずり込んで、終わりなき死闘を繰り広げるのだ。","fr":"La lame maudite « Magatsumaru » puise sa puissance en dévorant l'esprit et l'âme de son hôte, mais peut continuer à combattre même après l'avoir perdu. En libérant toute la puissance démoniaque contenue dans sa lame, elle rassemble cent démons pour se façonner un corps, puis entraîne son adversaire dans une barrière magique de sa propre création pour y livrer un combat à mort sans fin."}
+{"id":1695861,"jp":"訓練を終え、千代が刀を鞘に収めると、傍らから拍手が湧き上がった……\n<color=#bd5576>（【返技】ステータスが上がります）</color>","fr":"Une fois l'entraînement terminé, Chiyo rengaine son sabre, et des applaudissements éclatent à côté d'elle…\n<color=#bd5576>(Augmente la caractéristique 【Riposte】.)</color>"}
+{"id":1695862,"jp":"冒険者ギルドで新しいクエストが出るたびに、ルビーナは獲物に大げさで複雑な名前を付ける。ルビーナいわく、これは記憶を助けるためのいい方法らしい。\n<color=#bd5576>（【居合】ステータスが上がります。『ルビーナ』との絆値を上げることができます）</color>","fr":"À chaque nouvelle quête de la Guilde des aventuriers, Ruby donne à la proie un nom grandiloquent et compliqué. D'après elle, c'est une excellente méthode pour s'en souvenir.\n<color=#bd5576>(Augmente la caractéristique 【Iai】. Peut renforcer le Lien avec « Ruby ».)</color>"}
+{"id":1695863,"jp":"エツィオはうっかり香料店の品物を壊してしまい、途方に暮れていた。そのとき、背後から大きな音が響き渡った――\n<color=#bd5576>（【心眼】、【返技】判定を含みます。『シロロ』との絆値を上げることができます）</color>","fr":"Ezio a cassé par mégarde des marchandises de la boutique d'épices et ne sait plus quoi faire. C'est alors qu'un grand fracas retentit derrière lui…\n<color=#bd5576>(Comprend des épreuves d'【Œil intérieur】 et de 【Riposte】. Peut renforcer le Lien avec « Shiroro ».)</color>"}
+{"id":1695864,"jp":"征服王の功績をフリスに広めるため、フェルグットは広場脇で演武会を開催した。\n<color=#bd5576>（【制敵】、【返技】ステータスが上がります。『シャル』との絆値を上げることができます）</color>","fr":"Pour faire connaître à Fleece les exploits du Roi conquérant, Fergut organise une démonstration martiale en bordure de la place.\n<color=#bd5576>(Augmente les caractéristiques 【Neutralisation】 et 【Riposte】. Peut renforcer le Lien avec « Shalle ».)</color>"}
+{"id":1695865,"jp":"夜市の灯りがともり、シャルは千代を連れて屋台の前に立ち、自信満々だ。\n<color=#bd5576>（【心眼】、【返技】ステータスが上がります。『シャル』との絆値を上げることができます）</color>","fr":"Les lanternes du marché nocturne s'allument. Shalle emmène Chiyo devant un stand, pleine d'assurance.\n<color=#bd5576>(Augmente les caractéristiques 【Œil intérieur】 et 【Riposte】. Peut renforcer le Lien avec « Shalle ».)</color>"}
+{"id":1695866,"jp":"シャルと特訓を重ねてきた千代だが、シャルのように軽々と大剣を振り回す怪力はいつまで経っても身につかない。千代はシャルに教えを乞うことにした。\n<color=#bd5576>（【返技】判定を含みます。『シャル』との絆値を上げることができます）</color>","fr":"Chiyo s'entraîne depuis longtemps avec Shalle, mais elle n'arrive toujours pas à manier une grande épée aussi aisément qu'elle. Elle décide de demander conseil à Shalle.\n<color=#bd5576>(Comprend une épreuve de 【Riposte】. Peut renforcer le Lien avec « Shalle ».)</color>"}
+{"id":1695867,"jp":"千代は返し技にまだ多くの戸惑いを感じていた。それを見たシャルは、自身の返し技の心得を彼女に伝授した。危険に直面したときこそ、臨機応変に対応することが重要だと。\n<color=#bd5576>（【心眼】、【返技】ステータスが上がります。『シャル』との絆値を上げることができます）</color>","fr":"Chiyo hésite encore à riposter. Shalle lui transmet son savoir-faire et lui explique combien il importe de savoir s'adapter face au danger.\n<color=#bd5576>(Augmente les caractéristiques 【Œil intérieur】 et 【Riposte】. Peut renforcer le Lien avec « Shalle ».)</color>"}
+{"id":1695868,"jp":"千代はブドウ園で狩猟中、誤ってブドウのつるを支える棚を斬り折ってしまった。\n<color=#bd5576>（【返技】、【居合】、【制敵】ステータスが上がるかもしれません）</color>","fr":"En chassant dans un vignoble, Chiyo a tranché par erreur la treille qui soutenait les vignes.\n<color=#bd5576>(Peut augmenter les caractéristiques 【Riposte】, 【Iai】 et 【Neutralisation】.)</color>"}
+{"id":1695869,"jp":"やはりやめておく……","fr":"Finalement, je laisse tomber…"}
+{"id":1695870,"jp":"千代は引き続き先へ進んだ。前方には開けた草地が広がっていて、人間の侵入に気づいた数体のオータミットが、千代をじっと見つめていた。あまり友好的ではなさそうだ……","fr":"Chiyo a poursuivi sa route jusqu'à une vaste prairie. Quelques Otamit avaient remarqué l'intrusion d'un être humain et la fixaient du regard. Ils n'avaient pas l'air très amicaux…"}
+{"id":1695871,"jp":"かなり遠回りをしたせいで、千代はいつの間にか帰り道がわからなくなっていた……幸い、キボの群れに案内されて森を出ることができた。どうやら、高級狩猟パスの救援サービスには値段以上の価値があるようだ……","fr":"À force de faire des détours, Chiyo a fini par se perdre… Heureusement, un groupe de Kibo l'a guidée hors de la forêt. Le service de secours du pass de chasse premium vaut bien plus que son prix…"}
+{"id":1695872,"jp":"アタシは先代の鷹主の娘……哀れむような目で見るのはやめて！","fr":"Je suis la fille du précédent Seigneur Faucon… arrête de me regarder avec cet air de pitié !"}
+{"id":1695873,"jp":"源千代が星極スキルを発動して「業火」を全部消費した後、すぐに「業火」を6スタック獲得する。\n星極スキルがエネミーに命中した直後に続けて放つ通常攻撃は、3段目から始まる。\n源千代の通常攻撃の3段目、4段目、5段目のダメージ倍率が100%上昇する。","fr":"Quand Minamoto Chiyo active sa Compétence Zénith stellaire et consomme tous ses cumuls de « Feu infernal », elle en regagne aussitôt 6.\nSi elle enchaîne avec une Attaque normale juste après avoir touché un ennemi avec sa Compétence Zénith stellaire, elle commence au troisième coup.\nLe multiplicateur de DGT des 3e, 4e et 5e coups de l'Attaque normale de Minamoto Chiyo augmente de 100 %."}
+{"id":1695874,"jp":"生産効率が{0}上昇する|高品質の装備を生産できる確率が上昇する","fr":"Augmente l'efficacité de production de {0}|Augmente les chances de produire de l'équipement de haute qualité"}
+{"id":1695875,"jp":"生産効率が{0}上昇し、高品質の装備を生産できる確率が上昇する","fr":"Augmente l'efficacité de production de {0} et les chances de produire de l'équipement de haute qualité"}
+{"id":1695876,"jp":"対応する生産設備に派遣すると、高品質の装備を生産できる確率が上昇する。","fr":"L'Affectation à l'installation de production correspondante augmente les chances de produire de l'équipement de haute qualité."}
+{"id":1695877,"jp":"高品質装備の確率上昇","fr":"Chances accrues de produire de l'équipement de haute qualité"}
+{"id":1695878,"jp":"環境照明","fr":"Éclairage ambiant"}
+{"id":1695879,"jp":"キャラ照明","fr":"Éclairage du personnage"}
+{"id":1695880,"jp":"照明調整","fr":"Réglage de l'éclairage"}
+{"id":1695881,"jp":"獲得可能な報酬（獲得時消費：{0}）","fr":"Récompenses disponibles (coût de récupération : {0})"}
+{"id":1695882,"jp":"獲得可能な報酬（初回は原初の潮消費なし）","fr":"Récompenses disponibles (première récupération sans dépenser de Marée originelle)"}
+{"id":1695883,"jp":"低品質食材優先","fr":"Priorité aux ingrédients de basse qualité"}
+{"id":1695884,"jp":"高品質食材優先","fr":"Priorité aux ingrédients de haute qualité"}
+{"id":1695885,"jp":"お困りの際は\nカスタマーサポートまで\nお問い合わせください。","fr":"En cas de problème,\ncontacte le service\nd'assistance."}
+{"id":1695886,"jp":"派遣したキボの職種評価","fr":"Aptitude du Kibo en Affectation"}
+{"id":1695887,"jp":"このページでは、職種評価の装備品質への影響を確認できます。派遣したキボの「鍛造」の職種評価が高いほど、鍛造した装備の平均品質が高くなります。","fr":"Tu peux voir ici comment l'aptitude influe sur la qualité de l'équipement. Plus l'aptitude en Forge du Kibo en Affectation est élevée, meilleure est la qualité moyenne de l'équipement forgé."}

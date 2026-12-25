@@ -5,7 +5,7 @@
 {"key": "23A2CAF5", "jp": "初期祭器の選択", "fr": "Choisir la relique sacrée de départ"}
 {"key": "28AD6986", "jp": "使用すると<color=#EF903D>【カエル】</color>が\n<color=#EF903D>【芽吹の谷】</color>に大量出現する", "fr": "Une fois utilisé, des <color=#EF903D>[Grenouilles]</color> apparaissent\nen grand nombre dans la <color=#EF903D>[Vallée des Bourgeons]</color>"}
 {"key": "2AEEB134", "jp": "リリカには大きな計画がある――自分の農産物展に芽吹の\n谷の良質な農産物をすべて並べるだけでなく、来場者が欲しい\nと思ったらすぐに買えるようにするのだ！ そのために販売用の\n農産物を懸命に集め始めたが、成果はほとんど上がっていない", "fr": "Lyrica a un grand projet : elle ne veut pas seulement exposer\nles meilleurs produits de la Vallée des Bourgeons à sa propre foire, elle veut\nque les visiteurs puissent acheter sur place tout ce qui leur plaît ! Pour cela, elle s'est\ndémenée pour réunir des produits à vendre, mais presque sans résultat"}
-{"key": "2F114899", "jp": "神獣·霊蝶のタイトル", "fr": "Titre Bête divine·Papillon spirituel"}
+{"key": "2F114899", "jp": "神獣·モルフォーレ", "fr": "Bête divine · Morphoflore"}
 {"key": "2FD59848", "jp": "孵化時に輝くキボが生まれる確率が上昇", "fr": "Augmente les chances de faire éclore un Kibo brillant"}
 {"key": "33642D1C", "jp": "同名の星ランク未強化装備", "fr": "Équipement du même nom dont le rang stellaire n’a pas été amélioré"}
 {"key": "3489DDC5", "jp": "お試しプレイ終了後に獲得可能", "fr": "Disponible à la fin de la partie d’essai"}
@@ -49,3 +49,12 @@
 {"key": "F7DE3418", "jp": "継承を行う同名装備を選択してください。", "fr": "Sélectionnez un équipement du même nom pour le transfert."}
 {"key": "F9AB6596", "jp": "物理防御力", "fr": "DÉF physique"}
 {"key": "ADF6C034", "jp": "都市の吟遊詩人ルーキー", "fr": "Jeune barde de la ville"}
+{"key": "394520BC", "jp": "キャラ照明", "fr": "Éclairage du personnage"}
+{"key": "3EFC50E5", "jp": "プレビュー", "fr": "Aperçu"}
+{"key": "5642EFEA", "jp": "プレビュー", "fr": "Aperçu"}
+{"key": "8C3FE87C", "jp": "畑仕事を終了", "fr": "Terminer le travail aux champs"}
+{"key": "99310552", "jp": "関連機能へ", "fr": "Accéder à la fonction associée"}
+{"key": "B0037214", "jp": "環境照明", "fr": "Éclairage ambiant"}
+{"key": "E03200A6", "jp": "強化", "fr": "Améliorer"}
+{"key": "E7C23911", "jp": "照明調整", "fr": "Réglage de l'éclairage"}
+{"key": "EC7C194A", "jp": "低品質食材優先", "fr": "Priorité aux ingrédients de basse qualité"}
