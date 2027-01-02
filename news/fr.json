@@ -1,21 +1,21 @@
 [
   {
-    "category": "event",
-    "title": "Escouade d’éclaireurs Kibo",
-    "body": "Période : du 3 décembre 2026 à 5 h 00 au 17 décembre 2026 à 4 h 59 (UTC+9).\n\nCondition : avoir terminé le chapitre 1 de l’histoire principale, « Premier passage dans la Vallée des Bourgeons », jusqu’à l’étape « Avancer ».\n\nPendant l’événement, termine les missions de recherche de chaque jour pour obtenir des récompenses.\n\nRécompenses : « Œuf de l’aube », « Gros fruit de veine source », « Fruit étoilé bien mûr » et d’autres objets.",
-    "source": "https://pjs-static.azurpromilia.jp/project-3/announcement/prod/ff78a77c17b36bf3daced3424b2891a2/index.html"
+    "category": "system",
+    "title": "Maintenance du 5 janvier",
+    "body": "Le 5 janvier 2027, le jeu sera inaccessible de 1 h à 7 h à Paris (9 h à 15 h au Japon). La maintenance pourrait se prolonger.\n\nAvant de mettre le jeu à jour, ferme le jeu et clique sur « Désinstaller » dans le patcher. Relance ensuite le lanceur officiel pour installer la version 1.1. Attends la sortie du patcher compatible avec la 1.1 avant de réinstaller la traduction.\n\nSi tu as créé ton compte avant le 5 janvier à 1 h (heure de Paris) et débloqué la messagerie du jeu, tu recevras 300 cristaux d’arc-en-ciel secrets. La distribution commence après la maintenance et se termine au début de celle du 26 janvier. Le courrier reste valable 30 jours.",
+    "source": "https://azurpromilia.jp/news/5595"
   },
   {
-    "title": "Pacte des fleurs de pêcher",
-    "body": "Du 26 novembre 2026, après l’ouverture des serveurs, au 17 décembre 2026 à 4 h 59 (UTC+9).\n\nPendant cette Observation, tu peux obtenir Tushan Xiaoyu, un personnage 5 étoiles disponible pour une durée limitée (classe Assaut · Vent et Lumière). Les chances d’obtenir Maple (classe Amplification · Lumière et Bois) et Anais (classe Soutien · Lumière et Terre), deux personnages 4 étoiles, augmentent fortement.\n\nLe compteur qui garantit un personnage 5 étoiles est commun aux Observations des cordes stellaires et se reporte sur les prochaines. Chaque autre catégorie d’Observation a son propre compteur.\n\nConsulte les détails de l’Observation dans le jeu.",
-    "source": "https://pjs-static.azurpromilia.jp/project-3/announcement/prod/ec4c698e8c0335131d63711a2a307fee/index.html",
-    "category": "event"
+    "category": "game",
+    "title": "Prétélécharger la version 1.1",
+    "body": "Le prétéléchargement est facultatif. La mise à jour remplacera une grande partie des fichiers du jeu. Prévois donc un téléchargement volumineux.\n\nTu peux continuer à jouer après le prétéléchargement. Le jeu conserve une partie des fichiers actuels et occupe donc temporairement plus de place. Il supprimera les fichiers inutiles une fois la mise à jour terminée.",
+    "source": "Annonce de prétéléchargement en jeu, version 36941668"
   },
   {
     "category": "event",
-    "title": "Brume de fleurs au cœur",
-    "body": "Période : du 26 novembre 2026, après l’ouverture des serveurs, au 17 décembre 2026 à 4 h 59 (UTC+9).\n\nPendant cette Observation, tu peux obtenir deux Anima disponibles pour une durée limitée : « Danse des fleurs » (5 étoiles, Assaut) et « Le cœur épris d’un fragile papier » (4 étoiles, Assaut). Les chances d’obtenir « Une star en devenir » (4 étoiles, Amplification) et « Même pas mal~♪ » (4 étoiles, Soutien) augmentent fortement.\n\n« Brume de fleurs au cœur » est une Observation du Lien des cœurs. Le compteur qui garantit une Anima 5 étoiles est commun aux Observations du Lien des cœurs et se reporte sur les prochaines. Il n’est pas partagé avec les autres catégories d’Observation.\n\nConsulte les détails de l’Observation dans le jeu.",
-    "source": "https://pjs-static.azurpromilia.jp/project-3/announcement/prod/6de918ddad8104f5b882099da0373dc0/index.html"
+    "title": "Version 1.1 : bataille de boules de neige",
+    "body": "Dans cette bataille à huit, chacun joue pour soi. Tu peux inviter tes amis à rejoindre la même partie. Ramasse des étoiles sur la glace pour gagner l’énergie nécessaire à l’invocation de ton Kibo.\n\nUn autre événement te confie un restaurant. À toi de choisir le menu, de faire les provisions et de répartir le travail entre les employés.\n\nLe chapitre 3 de l’histoire principale et trois nouvelles zones arrivent aussi le 5 janvier. Tu pourras décorer une partie de ta ferme.",
+    "source": "https://azurpromilia.jp/news/5595"
   },
   {
     "category": "system",
@@ -88,12 +88,6 @@
     "title": "Liens scellés sous les fleurs",
     "body": "Période : du 26 novembre 2026, après le lancement du jeu, au 5 janvier 2027 à 4 h 59 (UTC+9).\n\nCondition de déblocage : terminer « L’ombre qui approche » du premier chapitre de l’histoire principale.\n\nPrésentation : durant cette période, aide Tushan Xiaoyu à développer sa puissance spirituelle, son courage, ses liens et sa perspicacité. Vis différentes aventures à ses côtés et démasque puis terrasse le responsable qui perturbe les liens entre les habitants de Fleece.\n\nTes choix d’entraînement détermineront la fin de l’histoire. Tu obtiendras des récompenses en fonction de tes scores aux épreuves.\n\nRécompenses : « Une journée paisible » (Anima 4 étoiles), Traces immaculées, Cristaux d’arc-en-ciel secrets, Fragments de lumière filante et bien plus encore.\n\nLes Fragments de lumière filante peuvent être échangés contre des récompenses au Comptoir Lumière des étoiles.\n\nPour plus d’informations, consulte les détails de l’événement en jeu.",
     "source": "https://pjs-static.azurpromilia.jp/project-3/announcement/prod/8ec25ca5b39b72827149d0bf9ca93d14/index.html"
-  },
-  {
-    "category": "event",
-    "title": "Nouveautés de la boutique du 26 novembre",
-    "body": "Cher Starborn,\n\nDe nouveaux articles sont disponibles dans la boutique !\n\nNouvelles tenues de personnages\n\n« Tushan Xiaoyu – Festin du lapin rose »\nPériode promotionnelle : du 26 novembre 2026, après le lancement du jeu, au 17 décembre 2026 à 4 h 59 (UTC+9).\nPrix promotionnel : 2 180 arcs-en-ciel stellaires ou 3 480 yens en achat direct.\nPrix normal : 2 580 arcs-en-ciel stellaires ou 4 180 yens en achat direct.\nPériode de vente : du 26 novembre 2026, après le lancement du jeu, au 5 janvier 2027 à 4 h 59 (UTC+9).\n\nTu peux consulter la tenue achetée dans le menu des tenues du personnage, même si tu ne possèdes pas encore Tushan Xiaoyu.\n\n« Abby – Ode aux rêves de plumes »\nPériode promotionnelle : du 26 novembre 2026, après le lancement du jeu, au 17 décembre 2026 à 4 h 59 (UTC+9).\nPrix promotionnel : 2 180 arcs-en-ciel stellaires ou 3 480 yens en achat direct.\nPrix normal : 2 580 arcs-en-ciel stellaires ou 4 180 yens en achat direct.\nPériode de vente : à partir du lancement du jeu, le 26 novembre 2026.\n\nTu peux consulter la tenue achetée dans le menu des tenues du personnage, même si tu ne possèdes pas encore Abby.\n\nNouveaux meubles de vœux stellaires\n\n« Tushan Xiaoyu – Pavillon fleuri du printemps revenu »\nPrix : 1 180 arcs-en-ciel stellaires ou 1 890 yens en achat direct.\nPériode de vente : du 26 novembre 2026, après le lancement du jeu, au 5 janvier 2027 à 4 h 59 (UTC+9).\n\n« Metsa – Jardin secret émeraude »\nPrix : 1 180 arcs-en-ciel stellaires ou 1 890 yens en achat direct.\nPériode de vente : à partir du lancement du jeu, le 26 novembre 2026.\n\nNouvelle tenue de Starborn\n\n« Serment de la nuit scintillante »\nPrix : 1 180 arcs-en-ciel stellaires ou 1 890 yens en achat direct.\nPériode de vente : à partir du lancement du jeu, le 26 novembre 2026.\n\nNouvelles apparences de Kibo\n\n« Morphore – Entrée joyeuse »\n« Tauric – Confrontation ardente »\n« Croneck – Élégance nocturne »\n« Mastiva – Vitalité débordante »\nPrix unitaire : 380 arcs-en-ciel stellaires ou 650 yens en achat direct.\nPériode de vente : à partir du lancement du jeu, le 26 novembre 2026.\n\n« Elekicutter – Fantaisie pixellisée »\nPrix : 380 arcs-en-ciel stellaires ou 650 yens en achat direct.\nPériode de vente : à partir du lancement du jeu, le 26 novembre 2026.",
-    "source": "https://pjs-static.azurpromilia.jp/project-3/announcement/prod/b86ef4c124ea51f1ff0d0ef23067a928/index.html"
   },
   {
     "category": "event",
