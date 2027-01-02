@@ -48,10 +48,10 @@ jobs:
               except (URLError, TimeoutError):
                   raise SystemExit("Discord est inaccessible.") from None
 
+          info = discord(Request(webhook_url))
+          if info.get("channel_id") != os.environ["CHANNEL_ID"] or info.get("id") != webhook_url.split("/")[-2]:
+              raise SystemExit("Salon ou identité du webhook inattendus.")
           if os.environ["GITHUB_EVENT_NAME"] == "workflow_dispatch":
-              info = discord(Request(webhook_url))
-              if info.get("channel_id") != os.environ["CHANNEL_ID"]:
-                  raise SystemExit("Le webhook pointe vers un autre salon.")
               print("Webhook vérifié. Aucun message envoyé.")
               raise SystemExit(0)
 
@@ -78,6 +78,8 @@ jobs:
               method="POST",
           )
           posted = discord(request)
+          if posted.get("webhook_id") != info["id"] or posted.get("author", {}).get("id") != info["id"]:
+              raise SystemExit("Auteur inattendu pour l’annonce Discord.")
           if posted.get("channel_id") != os.environ["CHANNEL_ID"] or role not in posted.get("mention_roles", []):
               raise SystemExit("L’annonce a été envoyée, mais le salon ou le rôle signalé est inattendu.")
           print("Annonce envoyée au salon Azur Promilia.")
